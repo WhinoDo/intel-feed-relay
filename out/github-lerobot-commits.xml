@@ -4,7 +4,35 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-11-27T15:53:00Z</ns0:updated>
+  <ns0:updated>2026-11-30T14:39:04Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/aa2cdaeffedf0919f8a9e3ca26fa21d5fdbb3cea</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/aa2cdaeffedf0919f8a9e3ca26fa21d5fdbb3cea" />
+    <ns0:title>
+        feat(envhub): serve a repository from its own simulator image (#5508)
+    </ns0:title>
+    <ns0:updated>2026-11-30T14:39:04Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(envhub): serve a repository from its own simulator image (#5508)
+
+* feat(envhub): serve a repository from its own simulator image
+
+* fix(envhub): keep a simulator image&amp;#39;s installed packages when adding the server
+
+* fix(envhub): preserve custom image execution context
+
+* fix(envhub): keep in-tree server pins, ranges only for a repository&amp;#39;s image
+
+* test(envhub): check the server&amp;#39;s requirement ranges hold its pins
+
+* ci(envhub): build the server on a repository&amp;#39;s own image&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/712d75a8ae62b1ddb9219992ad10c118241eb13a</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/712d75a8ae62b1ddb9219992ad10c118241eb13a" />
@@ -579,22 +607,6 @@ seeds from --seed and the batch layout. Readers of existing keys see no
 change.
 
 Refs #5418&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/7c5c71fd160111f723461479ebfcbb698cecd644</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7c5c71fd160111f723461479ebfcbb698cecd644" />
-    <ns0:title>
-        fix(env-server): keep Zenoh syntax compatible with Python 3.11 (#5397)
-    </ns0:title>
-    <ns0:updated>2026-11-19T11:32:36Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(env-server): keep Zenoh syntax compatible with Python 3.11 (#5397)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
