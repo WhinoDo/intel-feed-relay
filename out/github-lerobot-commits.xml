@@ -4,7 +4,426 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-02T03:34:32Z</ns0:updated>
+  <ns0:updated>2026-12-02T22:35:24Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609" />
+    <ns0:title>
+        fix(ci): wait for the published release to reach the index before tes…
+    </ns0:title>
+    <ns0:updated>2026-12-02T22:35:24Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): wait for the published release to reach the index before testing it (#5595)
+
+The test-release job installs the version build-and-publish just uploaded,
+but the index can take a minute or two to serve it (v0.7.0 and v0.6.0-rc1
+both failed with &amp;quot;no version of lerobot[all]&amp;quot; and passed on re-run).
+
+Poll every 20s for up to 3 minutes until uv can resolve lerobot==VERSION,
+then install. --refresh-package bypasses uv&amp;#39;s cached index page, which PyPI
+marks max-age=600 and would otherwise make retries replay the stale miss.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/e9cb9f9cb494931e3c99182bc43ae098003fa1d9</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e9cb9f9cb494931e3c99182bc43ae098003fa1d9" />
+    <ns0:title>
+        refactor(vla_jepa): use shared flow-matching helpers (#4861)
+    </ns0:title>
+    <ns0:updated>2026-12-02T18:19:25Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/99832715?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>AlejandroParedesLT</ns0:name>
+      <ns0:uri>https://github.com/AlejandroParedesLT</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(vla_jepa): use shared flow-matching helpers (#4861)
+
+* refactor(vla_jepa): use shared flow-matching helpers
+
+- forward: build x_t and target with make_flow_matching_inputs (NOISE_AT_ZERO)
+- predict_action: replace the Euler loop with euler_integrate (step_aware)
+- config: reject num_inference_timesteps &amp;lt; 1
+- tests: bit-parity against the pre-refactor code
+
+* test(vla_jepa): drop pre-refactor parity tests
+
+The copies of the old forward/predict_action were only there to prove the
+refactor is bit-identical; they would be confusing once merged.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/51d8341111b07a7a57e5b27efd8bdea993aa50dd</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/51d8341111b07a7a57e5b27efd8bdea993aa50dd" />
+    <ns0:title>
+        feat(rewards): visualize reward scores (#5457)
+    </ns0:title>
+    <ns0:updated>2026-12-02T14:19:13Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/13318497?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>s1lent4gnt</ns0:name>
+      <ns0:uri>https://github.com/s1lent4gnt</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(rewards): visualize reward scores (#5457)
+
+* refactor(rewards): expose typed semantic prediction APIs
+
+- add capability protocols and typed progress predictions
+- migrate RoboMeter, SARM, TOPReward, and classifier consumers
+- move thresholding and output selection to callers
+- add validation, parity coverage, and API documentation
+
+* fix(rewards): guard optional dataset scoring imports
+
+* fix(rewards): isolate legacy scoring dependencies
+
+* refactor(rewards): minimize native API migration and use explicit errors
+
+- replace runtime assertions with explicit typed exceptions
+- preserve SARM inference comments and established variable names
+- keep legacy SARM NumPy compatibility through predict_progress
+- restore no_grad behavior for RoboMeter and TOPReward
+- clarify capability contracts and reward-model migration docs
+
+* fix(rewards): repair SARM docs and remove pandas dependency
+
+- close the programmatic inference code block correctly
+- keep SARM parquet generation Arrow-native
+- preserve deterministic ordering and summary statistics
+
+* refactor(rewards): remove implicit eval and no-grad from prediction APIs
+
+* refactor(rewards): name the shared prediction module after what it holds and drop the unused protocol
+
+* refactor(rewards): tidy RoboMeter&amp;#39;s prediction docs and its RA-BC script&amp;#39;s dependency guards
+
+* refactor(rewards): use the AGENTS.md dependency guards in SARM&amp;#39;s RA-BC script
+
+Drop the None fallbacks, the _require_dataset_dependencies() helper and the ImportError checks that can&amp;#39;t fire; call require_package() where datasets, av and pyarrow are used, as in RoboMeter&amp;#39;s script.
+
+* refactor(rewards): drop TOPReward&amp;#39;s unreleased success_threshold and tidy its loading and RA-BC script
+
+TOPReward isn&amp;#39;t in any release yet, so remove the success_threshold field that compute_log_probability() ignores, along with the script&amp;#39;s threshold, its tests and docs; the default was -inf, so the script&amp;#39;s output is unchanged. Drop the second config.json download in from_pretrained(), which the config loader already does, use the AGENTS.md dependency guards in the RA-BC script, mark its end-to-end test as dataset, and write compute_log_probability()&amp;#39;s docstring in LeRobot&amp;#39;s format.
+
+* refactor(rewards): tidy TOPReward&amp;#39;s loading and RA-BC script
+
+* refactor(rewards): type and document the classifier&amp;#39;s predict_reward()
+
+* refactor(train): reword the zero-shot reward model training error
+
+* refactor(rewards): put loading first in the reward model card and fill in its repo id
+
+* docs(rewards): fix RoboMeter&amp;#39;s code fences and tidy the reward docs
+
+* test(rewards): tidy the reward model tests
+
+* refactor(rewards): drop the reward models&amp;#39; compatibility fields and methods
+
+* revert(rewards): keep the reward models&amp;#39; compatibility fields and methods
+
+* fix(rewards): keep TOPReward&amp;#39;s video prompts and one-frame clips working on transformers 5.22
+
+* fix(rewards): make compute_reward() raise an error naming each model&amp;#39;s own method
+
+* fix(rewards): raise when a config sets RoboMeter&amp;#39;s reward_output to success or a finite TOPReward success_threshold
+
+* fix(rewards): deprecate SARM&amp;#39;s calculate_rewards() in favor of predict_progress()
+
+* refactor(rewards): add resumable offline dataset scoring
+
+Make offline reward scoring a LeRobotDataset feature. Reward models
+supply frame scorers; the dataset owns episode iteration, storage,
+resume, reading, and Hub upload. The source dataset is never modified.
+
+Datasets:
+- Add lerobot.datasets.scores with FrameSignals, SignalDescriptor, the
+  FrameScorer protocol, and DatasetScoreStorage.
+- Add LeRobotDataset.add_score, read_score (returns datasets.Dataset),
+  list_scores, get_score_descriptors, get_score_provenance, and
+  push_score_to_hub. Sidecars live under reward_signals/ (SCORES_DIR).
+- Stage per-episode parts with a manifest of score name, provenance, and
+  episode list, so interrupted runs resume and changed runs are refused;
+  publish atomically with one row group per episode.
+- Keep reading older progress_sparse/progress_dense sidecars.
+
+Rewards:
+- Add make_frame_scorer() with naming-convention dispatch.
+- Add RobometerFrameScorer, emitting reward.robometer.progress and
+  reward.robometer.success_probability.
+- Make make_robometer_pre_post_processors() the only RoboMeter
+  preprocessing path, without implicit batching or frame truncation.
+- Record the loaded checkpoint path and revision in
+  PreTrainedRewardModel.from_pretrained() so provenance is correct.
+
+Training, CLI, and docs:
+- RA-BC reads a named dataset score via score_name/signal_name, and
+  make_sample_weighter() takes the dataset; legacy rabc_* train configs
+  are migrated.
+- Add the lerobot-score CLI with optional Hub upload.
+- Point the SARM/TOPReward scripts and examples at reward_signals/.
+- Document the offline scoring workflow.
+
+* refactor(datasets): tag score files as lerobot.scores and drop a stray blank line
+
+* refactor(rewards): keep only the scored camera in RoboMeter&amp;#39;s frame scorer and fix its processor docstring
+
+* refactor(rewards): keep lerobot-score model-agnostic and drop the RA-BC config migration
+
+* refactor(rewards): drop RoboMeter&amp;#39;s max_frames now that its processor keeps every frame
+
+* fix(rewards): truncate RoboMeter frame-step indices as upstream does
+
+* feat(rewards): score datasets with TOPReward through lerobot-score
+
+* refactor(rewards): leave RoboMeter&amp;#39;s model code as #4553 has it and stop its scorer cropping prefixes
+
+* fix(rewards): apply TOPReward&amp;#39;s success_threshold in its frame scorer as the old script did
+
+* fix(rewards): give the frame scorers&amp;#39; processors a flat batch, as real pipelines expect
+
+* feat(rewards): score datasets with SARM through lerobot-score and keep its stage plots as visualize_sarm
+
+* test(rewards): skip the score tests without the dataset extra and port the FastWAM RA-BC test to scores
+
+* refactor(datasets): drop the old progress-file reader and add merge_scores() for parallel scoring
+
+* refactor(examples): score with add_score() and merge_scores() in the SLURM example and read scores in the progress video example
+
+* test(rewards): cover RA-BC&amp;#39;s missing-signal error; docs: pass a dataset root when scoring
+
+* fix(rewards): download only the selected episodes in lerobot-score
+
+* fix(rewards): store TOPReward&amp;#39;s default success_threshold as None in its score provenance
+
+* fix(train): keep loading old RA-BC training configs, dropping their progress-file fields
+
+* refactor(rewards): drop the TOPReward scorer&amp;#39;s success_threshold, which configs can no longer set
+
+* refactor(rewards): standardize prediction methods and output types
+
+* docs(rewards): disable autograd in inference examples
+
+* feat(datasets): add resumable annotations and selective frame reads
+
+* feat(rewards): add dataset scoring orchestration
+
+* refactor(rewards): adopt scorer contracts and batched frame reads
+
+* refactor(rewards): migrate consumers to annotation tables
+
+* refactor(datasets): remove legacy score storage APIs
+
+* fix(rewards): validate alignment, resume overwrites and retain tasks
+
+* refactor(robometer): remove obsolete reward output option
+
+* refactor(robometer): remove unused success threshold
+
+* refactor(rewards): remove outdated inference mode instructions from predict_progress()
+
+* refactor(topreward): remove obsolete success threshold
+
+* fix(rewards): handle config overrides during model loading
+
+* fix(topreward): preserve video metadata during preprocessing
+
+* refactor(tests): enhance progress assertions and add gradient checks in reward tests
+
+* fix(rewards): reject misaligned sparse annotations
+
+* fix(rewards): track task settings when resuming scoring
+
+* fix(rewards): correct scoring and training examples
+
+* refactor(datasets): drop get_frames and read scorer frames through dataset[i]
+
+Reading one camera of a 300-frame episode with get_frames was 1.3x to 1.5x
+faster than a dataset[i] loop, about 0.3 s per episode, which does not
+justify a new public LeRobotDataset method.
+
+- Remove LeRobotDataset.get_frames and DatasetReader.get_frames.
+- RoboMeter and TOPReward scorers read frames and the task from dataset[i].
+- SARM scorer reads image, state and task in one pass over the episode.
+- Update scorer test fakes and the dataset and scoring docs.
+
+* refactor(datasets): rename the annotation store to scores
+
+* docs(datasets): describe scores as named Parquet files, not tables
+
+* feat(scores): enhance score upload to update dataset version tag
+
+* nit(docs): Replace both separators with plain ASCII hyphens
+
+* refactor(rewards): defer custom task key forwarding
+
+* refactor(scoring): rename functions to private scope for clarity
+
+* refactor(sarm): move prediction visualization to examples
+
+* fix(datasets): validate score resume ranges and reject hidden names
+
+* fix(scores): remove the redundant identity JSON round trip and metadata replacement
+
+* refactor(logging): replace basicConfig with init_logging for improved logging setup
+
+* feat(score-config): enhance reward model loading with YAML and CLI overrides
+
+* refactor(scores): improve ScoreWriter finalization and error handling
+
+* refactor(rewards): reuse JSON loading utility and config registry
+
+* feat(scores): read named scores only when requested
+
+* feat(scores): load selected episodes with memory-mapped datasets
+
+* test(scores): cover existing scores after appending episodes
+
+* fix(scores): merge scores across appended dataset episodes
+
+* refactor(rewards): move scoring options into reward model configs
+
+* refactor(rewards): resolve reward model classes by config_class
+
+* fix(rewards): document the prediction contract and fix SARM inference examples
+
+- Document what `ProgressOutput.progress[:, t]` means and that choosing
+  which frames to read is model-specific.
+- State that prediction inputs must be on the model&amp;#39;s device, fix the
+  RoboMeter docs example accordingly, and move SARM `lengths` to the
+  video&amp;#39;s device.
+- Put the SARM preprocessor in eval mode in the docs and model card
+  snippets, so inference does not apply rewind or language perturbation.
+- Rewrite the SARM `predict_progress` docstring in the repository style and
+  add missing `Raises:` sections.
+
+* fix(rewards): make lerobot-score resume- and merge-safe and faster
+
+- Save model-specific scoring options (`num_subsampled_frames`,
+  `head_mode`, `stride`, `num_samples`) with checkpoints like other config
+  fields, instead of dropping them from config.json while
+  train_config.json kept them.
+- Move the scoring batch size from the RoboMeter and SARM configs to
+  `lerobot-score --batch_size`, passed through `make_frame_scorer`; it
+  changes speed and memory, not scores.
+- Default `--dataset_root` to `$HF_LEROBOT_HOME/&amp;lt;repo_id&amp;gt;`, as other
+  dataset-writing commands do, and fail on existing scores before loading
+  the model or downloading videos.
+- SARM scores with the normalization statistics saved with the checkpoint
+  (`policy_preprocessor.json`), as lerobot-eval does, so appending
+  episodes no longer changes the scores of existing episodes. The SARM
+  visualizer loads the same preprocessor.
+- Record every model setting that can change the scores in the
+  provenance, so resume and merge reject runs with different settings
+  such as `frame_gap` or `frame_pooling`.
+- Reject infinite RA-BC progress values, warn about selected episodes
+  without scores, and read the score columns in NumPy format
+  (1M frames: 15 s -&amp;gt; 1.6 s).
+- Merge scores by row group instead of rescanning every file per episode
+  (4000 episodes: 37 s -&amp;gt; 0.6 s).
+- Require TOPReward `num_samples &amp;gt;= 2`; one prefix gives no signal.
+- The SLURM example refuses to merge when a worker&amp;#39;s episodes are missing.
+- Fix docs and docstrings: RoboMeter scoring command, score download
+  behaviour, missing `Args:` sections, lazy logging arguments, and
+  &amp;quot;Parquet file&amp;quot; instead of &amp;quot;sidecar&amp;quot;.
+
+* feat(rewards): save SARM&amp;#39;s predicted subtask as a labeled signal
+
+* feat(examples): render reward scores and subtasks over episode videos
+
+Make examples/dataset/create_progress_videos.py the one place to render
+reward progress videos, for every model scored with lerobot-score:
+
+- Draw any signals over an episode&amp;#39;s camera video: the full-episode curve,
+  the curve so far, a marker with the current value, the task, the model
+  and the LeRobot logo. The y-axis follows each signal&amp;#39;s descriptor, so
+  remaining-time scores plot in seconds.
+- Show categorical signals, such as SARM&amp;#39;s predicted subtask, as text under
+  the task and as a colored strip under the plot, next to the episode&amp;#39;s
+  annotated subtasks, with SARM&amp;#39;s ground-truth progress when annotations
+  exist.
+- Decode with LeRobot&amp;#39;s video decoder, so AV1 datasets work; default to the
+  scored camera; check every input before downloading videos; write a
+  1080p BT.709 H.264 MP4 and, with --webp, an animated preview.
+
+Remove examples/rewards/visualize_sarm.py: visualize SARM by scoring with
+lerobot-score and rendering with the example.
+
+* fix(rewards): guard SARM&amp;#39;s matplotlib import and address review
+
+- Import matplotlib in SARM&amp;#39;s RA-BC script only when it plots, so its test
+  runs without matplotlib.
+- Use relative imports inside the RoboMeter and TOPReward packages.
+- Move local test imports to the top and merge TOPReward&amp;#39;s missing-input
+  tests into one parametrized test.
+
+* fix(scores): reject repeated frame indices within an episode
+
+* fix(scores): reject scores whose rows no longer match the dataset&amp;#39;s episodes
+
+* fix(rewards): allow NaN only in signals whose descriptor sets allow_nan
+
+* fix(scores): raise clear errors for unsupported dataset types
+
+Writing scores requires a LeRobotDataset: a StreamingLeRobotDataset raised
+an AttributeError and now raises a TypeError. Reading or writing scores with
+a MultiLeRobotDataset raises a TypeError, since scores belong to one dataset.
+The snapshot-cache error names the root to load the dataset with instead.
+
+* feat(scores): add branch, tag_version and overwrite to push_scores_to_hub
+
+push_scores_to_hub takes branch and tag_version like
+LeRobotDataset.push_to_hub, and replaces scores already on the Hub only with
+overwrite=True. It still uploads only the score file, leaving the dataset
+card unchanged. lerobot-score forwards --overwrite and, with --push_to_hub,
+checks the Hub before loading the model.
+
+* feat(examples): convert old RA-BC progress files to named scores
+
+* refactor(rewards): say scores instead of reward scores in RA-BC errors
+
+* test(scores): score a noncontiguous episode selection
+
+* refactor(rewards): leave repeated frame indices to ScoreWriter
+
+* fix(docs): update dataset_repo_id and clarify progress video instructions
+
+* fix(scores): say how to get scores that are missing locally and on the Hub
+
+load_scores and load_scores_info raised pyarrow&amp;#39;s &amp;quot;Failed to open local
+file&amp;quot; when the named scores did not exist, for example when training RA-BC
+on a dataset that only has an old sarm_progress.parquet. They now raise a
+FileNotFoundError that names where they looked, including the Hub revision,
+and points to lerobot-score and the progress file converter.
+
+* refactor(rewards): name score signals &amp;lt;model&amp;gt;.&amp;lt;signal&amp;gt; next to each model&amp;#39;s config
+
+* refactor: import the scores API and RewardModelConfig from their packages
+
+* feat(lerobot-score): use the dataset flags of other dataset commands and forward push options
+
+* refactor(rewards): share interpolate_progress between the SARM and TOPReward scorers
+
+* docs(rewards): warn about the removed RA-BC scripts and fix the SARM visualizer&amp;#39;s imports
+
+* test(fastwam): give the RA-BC weighter&amp;#39;s fake dataset an episodes attribute
+
+* docs(rewards): list SARM stage signals and use --root in the scoring examples
+
+* feat(rewards): plot scores in lerobot-dataset-viz and share episode score loading
+
+* docs(rewards): call one score file &amp;quot;a score&amp;quot;, run the examples with uv run and import logging at module level
+
+* refactor(rewards): share episode score loading, rename the video script to create_score_videos.py and use &amp;quot;a score&amp;quot; for one score file
+
+* test(rewards): give the RoboMeter scoring tests a VLM config so they run without transformers&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/3c3b04281cfd5caad30f9c4431bfbd25f98ae166</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3c3b04281cfd5caad30f9c4431bfbd25f98ae166" />
@@ -881,99 +1300,6 @@ units.&lt;/pre&gt;
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(processor): match Hub artifacts independently of their filename suffix (#5452)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/c5a8bed13f67c192f84d2b00e8429afd85745e1a</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/c5a8bed13f67c192f84d2b00e8429afd85745e1a" />
-    <ns0:title>
-        fix(act): build the inference latent in the weights' dtype (#5191)
-    </ns0:title>
-    <ns0:updated>2026-11-24T10:35:58Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/170045716?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>arun-elr</ns0:name>
-      <ns0:uri>https://github.com/arun-elr</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(act): build the inference latent in the weights&amp;#39; dtype (#5191)
-
-* fix(act): build the inference latent in the weights&amp;#39; dtype
-
-ACT created its zero latent as float32 whatever the model dtype, so a
-half precision ACT (policy.half() or bfloat16) failed with a dtype
-mismatch in the first linear layer, and its ONNX export did not load in
-ONNX Runtime. Float32 outputs are unchanged.
-
-(cherry picked from commit 004d8bfb3efcd613f0c723f168cd0bf3c6333ce6)
-
-* test(act): cover the image-input path in float16 and bfloat16
-
-Co-authored-by: JonnyFaeth &amp;lt;210794222+JonnyFaeth@users.noreply.github.com&amp;gt;
-
-* test(act): drop extra image/action-queue test
-
----------
-
-Co-authored-by: JonnyFaeth &amp;lt;210794222+JonnyFaeth@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/cc69168f28410da7654e0f81381dec2efb1bb5bb</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/cc69168f28410da7654e0f81381dec2efb1bb5bb" />
-    <ns0:title>
-        fix(train): reduce policy sub-losses by name across ranks (#5460)
-    </ns0:title>
-    <ns0:updated>2026-11-24T07:14:24Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>zhangyue19921010</ns0:name>
-      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): reduce policy sub-losses by name across ranks (#5460)
-
-* fix(train): reduce policy sub-losses by name across ranks
-
-* fix(train): preserve caller reductions for late logging meters
-
-* fix(train): keep local meter values when policy keys overlap
-
----------
-
-Co-authored-by: Haoming Song &amp;lt;haomingsong24@gmail.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/c2a086e24fa20911bf060ee5cffbc0e1dbfd96ad</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/c2a086e24fa20911bf060ee5cffbc0e1dbfd96ad" />
-    <ns0:title>
-        fix(configs): validate eval.n_episodes and eval.batch_size in EvalCon…
-    </ns0:title>
-    <ns0:updated>2026-11-23T16:39:22Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/128605647?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>theguysudo</ns0:name>
-      <ns0:uri>https://github.com/theguysudo</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(configs): validate eval.n_episodes and eval.batch_size in EvalConfig (#5465)
-
-* fix(configs): validate eval.n_episodes and eval.batch_size in EvalConfig
-
-EvalConfig.__post_init__ accepted non-positive n_episodes and negative
-batch_size, which failed much later with a misleading &amp;#39;n_envs must be
-at least 1&amp;#39; error from make_env, or a raw ZeroDivisionError from direct
-callers of eval_policy (elapsed / n_episodes).
-
-Raise ValueError for n_episodes &amp;lt; 1 and batch_size &amp;lt; 0 at config
-construction. batch_size=0 remains a valid auto-tuning sentinel.
-
-Fixes #5463
-
-* Remove the extra tests per review
-
-Keep just the two validations in EvalConfig.__post_init__.&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>

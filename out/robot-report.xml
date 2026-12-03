@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Tue, 01 Dec 2026 20:43:08 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 22:37:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,152 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>SafeWorld collaborates with NVIDIA to further safety testing for robotics</title>
+		<link>https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/</link>
+					<comments>https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/#respond</comments>
+		
+		<dc:creator>Brianna Wessling</dc:creator>
+		<pubDate>Wed, 02 Dec 2026 22:37:42 +0000</pubDate>
+				<category>Artificial Intelligence</category>
+		<category>Artificial Intelligence / Cognition</category>
+		<category>Design / Development</category>
+		<category>Nvidia</category>
+		<category>SafeWorld</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590398</guid>
+
+					<description>&lt;p&gt;With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"&gt;SafeWorld collaborates with NVIDIA to further safety testing for robotics&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div id="attachment_590399" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured.jpg"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590399" class="size-full wp-image-590399" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured.jpg" alt="A graphic showing the NVIDIA and SafeWorld logos. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/Safeworld-NVIDIA-featured-368x238.jpg 368w" sizes="(max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590399" class="wp-caption-text"&gt;SafeWorld provides automated, generative 3D simulation tools that enable hardware makers and deployers to validate AI-driven machines. | Source: SafeWorld&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;SafeWorld yesterday announced it is deepening its integration with NVIDIA to advance robot safety. The company unveiled a safety-testing workflow built on NVIDIA Isaac Sim, along with a public physical AI safety benchmark built on NVIDIA Isaac Lab-Arena.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;span class="TextRun SCXW6780592 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW6780592 BCX0"&gt;With the release, SafeWorld hopes to create better safety policies for the new wave of agentic robots. &lt;/span&gt;&lt;/span&gt;&lt;span class="TextRun SCXW6780592 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW6780592 BCX0"&gt;NVIDIA &lt;/span&gt;&lt;span class="NormalTextRun SpellingErrorV2Themed SCXW6780592 BCX0"&gt;OpenShell&lt;/span&gt;&lt;span class="NormalTextRun SCXW6780592 BCX0"&gt; sets the guardrails on what a &lt;/span&gt;&lt;span class="NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW6780592 BCX0"&gt;robot&amp;#8217;s&lt;/span&gt;&lt;span class="NormalTextRun SCXW6780592 BCX0"&gt;&lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noopener"&gt; AI&lt;/a&gt; agent can do, and &lt;/span&gt;&lt;span class="NormalTextRun SpellingErrorV2Themed SCXW6780592 BCX0"&gt;SafeWorld&amp;#8217;s&lt;/span&gt;&lt;span class="NormalTextRun SCXW6780592 BCX0"&gt; safety harness tests in simulation how well it stays inside them.&lt;/span&gt;&lt;/span&gt;&lt;span class="EOP SCXW6780592 BCX0" data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;“Every robot software update raises a practical question: what could go wrong, and how do we test for it before deployment?” said Ding Zhao, the co-founder of SafeWorld and a robotics professor at CMU. “Working with &lt;a href="https://www.therobotreport.com/tag/nvidia/" target="_blank" rel="noopener"&gt;NVIDIA&lt;/a&gt;, we’re connecting repeatable safety testing with controls on agent behavior, helping improve safety for the next billion machines.”&lt;/p&gt;
+&lt;p&gt;Oakland, Calif.-based SafeWorld &lt;a href="https://www.therobotreport.com/safeworld-emerges-stealth-build-deploy-robot-safety-simulation-technologies/" target="_blank" rel="noopener"&gt;emerged&lt;/a&gt; from stealth earlier this year with $12.2 million in seed funding. It aims to make it easier for robotics companies to build safe systems. The &lt;a href="https://www.therobotreport.com/tag/safeworld/" target="_blank" rel="noopener"&gt;company&lt;/a&gt; currently has customers in industrial,&amp;nbsp;&lt;a href="https://www.therobotreport.com/category/markets-industries/manufacturing/" target="_blank" rel="noopener"&gt;manufacturing&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.therobotreport.com/category/markets-industries/logistics-warehousing-asrs/" target="_blank" rel="noopener"&gt;logistics&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.therobotreport.com/category/markets-industries/construction-demolition" target="_blank" rel="noopener"&gt;construction&lt;/a&gt;, and even some&amp;nbsp;&lt;a href="https://www.therobotreport.com/tag/household" target="_blank" rel="noopener"&gt;home&lt;/a&gt; use cases.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;h2&gt;SafeWorld aims to make safety testing easier for end-users&lt;/h2&gt;
+&lt;p&gt;&lt;span class="TextRun SCXW255347085 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SpellingErrorV2Themed SCXW255347085 BCX0"&gt;SafeWorld&amp;#8217;s &lt;/span&gt;&lt;span class="NormalTextRun SCXW255347085 BCX0"&gt;safety-testing workflow lets the people responsible for safety, not just simulation engineers, test robots before every software release. &lt;/span&gt;&lt;/span&gt;&lt;span class="TextRun SCXW213457033 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW213457033 BCX0"&gt;A plant manager or safety lead can describe a risk in plain English, such as “the lights go out” or “a worker walks past at full speed.”&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span class="TextRun SCXW36501561 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW36501561 BCX0"&gt;The result is safety evidence from hundreds of thousands of simulated tests, where a handful of physical trials used to be the norm. SafeWorld built the workflow on NVIDIA &lt;a href="https://developer.nvidia.com/isaac/sim" target="_blank" rel="noopener"&gt;Isaac Sim&lt;/a&gt; and &lt;a href="https://developer.nvidia.com/isaac/lab" target="_blank" rel="noopener"&gt;Isaac Lab&lt;/a&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;“Today it’s hard for customers to verify how a robot’s autonomy stack will behave in their own workplace, so we’re giving them tools to test the situations they actually encounter,” Kyle Wong, SafeWorld&amp;#8217;s co-founder and CEO, told&amp;nbsp;&lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;span class="TextRun SCXW36501561 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW36501561 BCX0"&gt;Beyond generating tests at scale, SafeWorld is developing methods to establish the credibility of simulation results by calibrating robot behavior against real-world operational performance.&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;Safety benchmarks to help developers find safety gaps&lt;/h2&gt;
+&lt;div id="attachment_589832" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured.jpg"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-589832" class="size-full wp-image-589832" src="https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured.jpg" alt="A robot arm picking a box from a conveyor belt." width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/10/anyware-safeworld-featured-368x238.jpg 368w" sizes="(max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-589832" class="wp-caption-text"&gt;SafeWorld said its platform can work in a range of industries with a range of robot embodiments, including robots arms, humanoids, mobile robots, and more. | Source: SafeWorld&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;Built on NVIDIA &lt;a href="https://developer.nvidia.com/isaac/lab-arena" target="_blank" rel="noopener"&gt;Isaac Lab-Arena&lt;/a&gt;, SafeWorld designed its public benchmark to measure how effectively AI-powered robots complete tasks while operating safely around people.&lt;/p&gt;
+&lt;p&gt;The benchmark evaluates robot performance across safety-critical scenarios, with planned metrics including task completion, human detection, and stopping performance. It draws from industry safety standards and real-world hazards.&lt;/p&gt;
+&lt;p&gt;The initial suite will focus on repeatable human-robot interaction tests that developers can use to identify safety gaps and measure improvements across software releases.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;“Our benchmarks today cover robots operating in warehouses, offices, and homes with pets, and we hope to release more benchmarks with industry partners,” Wong said. “We’re making the benchmark easy to use from the design stage, when developers still have time to change how the robot behaves based on what they learn.”&amp;nbsp;&lt;/p&gt;
+&lt;h2&gt;SafeWorld has plans to further collaborate with NVIDIA&lt;/h2&gt;
+&lt;div style="width: 740px;" class="wp-video"&gt;&lt;video class="wp-video-shortcode" id="video-590398-1" width="740" height="416" preload="metadata" controls="controls"&gt;&lt;source type="video/mp4" src="https://www.therobotreport.com/wp-content/uploads/2026/10/output_progressive_2d69179e-46f2-469d-bbfb-1d08190be002.mp4?_=1" /&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/10/output_progressive_2d69179e-46f2-469d-bbfb-1d08190be002.mp4"&gt;https://www.therobotreport.com/wp-content/uploads/2026/10/output_progressive_2d69179e-46f2-469d-bbfb-1d08190be002.mp4&lt;/a&gt;&lt;/video&gt;&lt;/div&gt;
+&lt;p&gt;The company is also working with NVIDIA to explore how its robotics benchmark can align with the broader NVIDIA Halos safety evaluation approach. Over time, SafeWorld plans to expand the benchmark with additional human behaviors, operating environments, and standards-inspired evaluations.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;In addition to the benchmark, SafeWorld’s safety harness now integrates inside NVIDIA &lt;a href="https://www.nvidia.com/en-us/solutions/ai/agent-safety/?ncid=pa-srch-goog-993044&amp;amp;_bt=832176408638&amp;amp;_bk=nvidia%20openshell&amp;amp;_bm=p&amp;amp;_bn=g&amp;amp;_bg=201919064563&amp;amp;gad_source=1&amp;amp;gad_campaignid=24514229933&amp;amp;gbraid=0AAAAAD4XAoFI2vFfFvyW7J82UNfAdvAiZ&amp;amp;gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIpsCxQjZlqx-xdFoEiklpAh-NwhkOQip7Ru0NDHTVxdzirktjS3XFUaAj94EALw_wcB" target="_blank" rel="noopener"&gt;OpenShell&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;SafeWorld’s harness detects and evaluates risk by generating risk variations from real robot data in simulation. At the same time, OpenShell strictly enforces policies on files and network access to sandbox the agent.&amp;nbsp;This layered approach blocks unsafe commands at the top of the stack while allowing normal actions to carry on.&lt;/p&gt;
+&lt;p&gt;“NVIDIA has been a leader in autonomy safety through its Halos initiative, and we’re excited to build on that work to make safety testing more accessible across physical AI,” Wong said.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"&gt;SafeWorld collaborates with NVIDIA to further safety testing for robotics&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		<enclosure url="https://www.therobotreport.com/wp-content/uploads/2026/10/output_progressive_2d69179e-46f2-469d-bbfb-1d08190be002.mp4" length="14864089" type="video/mp4" />
+
+			</item>
+		<item>
+		<title>Enchanted Tools enters liquidation, seeks buyer</title>
+		<link>https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/</link>
+					<comments>https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/#respond</comments>
+		
+		<dc:creator>Steve Crowe</dc:creator>
+		<pubDate>Wed, 02 Dec 2026 17:34:07 +0000</pubDate>
+				<category>Financial</category>
+		<category>News</category>
+		<category>Enchanted Tools</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590404</guid>
+
+					<description>&lt;p&gt;Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/"&gt;Enchanted Tools enters liquidation, seeks buyer&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Evolution of the Mirokaï" width="740" height="416" src="https://www.youtube.com/embed/oQzaJDc8cqE?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://www.therobotreport.com/tag/enchanted-tools"&gt;Enchanted Tools&lt;/a&gt; said several strategic investors had shown strong commitment to the funding round, but the company was unable to close it. The notice did not identify the investors or say how much the company had sought to raise. Enchanted Tools closed a €15 million ($16.3M) seed round in February 2022, according to Crunchbase.&lt;/p&gt;
+&lt;p&gt;Enchanted Tools has opened a call for bids to buy the company, with submissions due Dec. 11. It said it is looking for a buyer that can take over and develop its team, technology, and products. The company also said it had prospective customers ready to deploy Mirokaï after successful trials. It did not name those customers or say how many robots they planned to deploy.&lt;/p&gt;
+&lt;p&gt;The liquidation comes less than six months after Enchanted Tools unveiled a new generation of Mirokaï. The robot paired an animated face and two arms with a rolling spherical base. Enchanted Tools designed it to greet and assist people in settings such as hospitals, hotels, airports, and stores.&lt;/p&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Bossa Nova Robotics mObi ballbot prototype unveiled" width="740" height="416" src="https://www.youtube.com/embed/rirR7cFGfZM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Mirokaï balanced on a single rolling sphere, allowing it to move in any direction without turning first. An early commercial example of this approach came in 2012, when Bossa Nova Robotics introduced mObi at RoboBusiness, an event now produced by &lt;em&gt;The Robot Report&lt;/em&gt;. mObi used technology pioneered by Carnegie Mellon University roboticist Ralph Hollis in his Ballbot. Enchanted Tools applied the same principle to a service robot designed to greet and assist people in hospitals, hotels, airports, and stores.&lt;/p&gt;
+&lt;p&gt;The June redesign tucked cables inside the robot, added guards around joints to reduce pinch risks, and revised the internal hardware to improve stability. It also introduced a charging station that the robot could dock with on its own. Enchanted Tools said it had improved perception, navigation, and audio, and that the robot could recognize speech in 50 languages and track participants during an interaction.&lt;/p&gt;
+&lt;p&gt;&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-590406" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM.png" alt="" width="1126" height="1382" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM.png 1126w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM-244x300.png 244w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM-834x1024.png 834w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM-122x150.png 122w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM-768x943.png 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM-194x238.png 194w" sizes="auto, (max-width: 1126px) 100vw, 1126px" /&gt;&lt;/p&gt;
+&lt;p&gt;Enchanted Tools said Mirokaï prototypes were already in use in Europe, the U.S., Japan, and Saudi Arabia. The company positioned the new model as a way to move beyond those early trials, including in elder care and pediatrics.&lt;/p&gt;
+&lt;p&gt;Jérôme Monceaux and Samuel Benveniste founded Enchanted Tools in 2021. He previously co-founded &lt;a href="https://www.therobotreport.com/tag/aldebaran/"&gt;Aldebaran&lt;/a&gt; and helped create its Nao and Pepper robots.&lt;/p&gt;
+&lt;div id="attachment_590405" style="width: 834px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590405" class="size-full wp-image-590405" src="https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience.jpg" alt="Mirokai robot from Enchanted Tools." width="824" height="549" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience.jpg 824w, https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience-357x238.jpg 357w" sizes="auto, (max-width: 824px) 100vw, 824px" /&gt;&lt;p id="caption-attachment-590405" class="wp-caption-text"&gt;Mirokai robot from Enchanted Tools.&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/"&gt;Enchanted Tools enters liquidation, seeks buyer&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>RealSense left one big company. Why is it joining another?</title>
+		<link>https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/</link>
+					<comments>https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/#respond</comments>
+		
+		<dc:creator>Steve Crowe</dc:creator>
+		<pubDate>Wed, 02 Dec 2026 13:00:33 +0000</pubDate>
+				<category>Cameras / Imaging / Vision</category>
+		<category>Financial</category>
+		<category>Mergers &amp; Acquisitions</category>
+		<category>News</category>
+		<category>Sensors / Sensing Systems</category>
+		<category>Technologies</category>
+		<category>cognex</category>
+		<category>RealSense</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590402</guid>
+
+					<description>&lt;p&gt;Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/"&gt;RealSense left one big company. Why is it joining another?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;p&gt;&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-590403" src="https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image.jpg" alt="" width="1000" height="667" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image-357x238.jpg 357w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /&gt;&lt;/p&gt;
+&lt;p&gt;When &lt;a href="https://www.therobotreport.com/after-intel-exit-realsense-maps-its-own-future-in-3d-vision/"&gt;RealSense spun out of Intel&lt;/a&gt; in July 2025, one of the benefits was getting to make its own decisions. The depth-camera team had spent years inside a chipmaker whose biggest bets were elsewhere. As an independent company, RealSense could set its own priorities and move at the pace of its robotics customers.&lt;/p&gt;
+&lt;p&gt;Less than 17 months later, RealSense has a corporate parent again. Cognex today closed its roughly $500 million cash acquisition of RealSense, bringing the maker of 3D depth cameras into an established industrial machine vision business. The deal raises a question that would have sounded familiar at the time of the spinout. How much freedom will RealSense have to run its own business?&lt;/p&gt;
+&lt;p&gt;Nadav Orbach, founder and CEO of RealSense, acknowledged the irony in an interview with &lt;em&gt;The Robot Report&lt;/em&gt;. He said the team had &lt;a href="https://www.therobotreport.com/intel-provides-update-about-realsense/"&gt;nearly been shut down at Intel&lt;/a&gt; before persuading the company to let it spin out. What mattered, in his view, was where RealSense fit among its parent’s priorities.&lt;/p&gt;
+&lt;p&gt;“At Intel, back in the day, we were a rounding error,” Orbach said. He added that RealSense gives Cognex a way into robotic perception, a market it had been watching for years.&lt;/p&gt;
+&lt;h2&gt;RealSense abandons IPO plans&lt;/h2&gt;
+&lt;p&gt;Orbach said RealSense had been preparing for a possible IPO in 2028. The company had begun work on audited financials, turned profitable in 2026, and expected to generate more than $90 million in revenue for the year, he said in November. That was above the $80 million to $90 million range Cognex gave when it announced the acquisition in September.&lt;/p&gt;
+&lt;p&gt;“The plan was to go all the way to IPO,” Orbach said. He said RealSense hadn’t put itself up for sale and that Cognex approached it. Before agreeing to sell, he spent time with Cognex president and CEO Matthew Moschner and his team in Massachusetts, examining how the companies’ product plans lined up and how RealSense would fit inside the organization.&lt;/p&gt;
+&lt;p&gt;There’s also a personal financial dimension to the decision. A roughly $500 million cash sale could mean multimillion-dollar payouts for founders who held meaningful stakes in RealSense. That’s a substantial upside to weigh against the possibility of slower decisions under another corporate parent. How much Orbach and other founders stand to receive remains unclear.&lt;/p&gt;
+&lt;div align="center"&gt;&lt;iframe loading="lazy" title="Let’s Build an Embodied AI Robot Together!" width="740" height="416" src="https://www.youtube.com/embed/GLy2TSVpcPY?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;pre&gt;&lt;/pre&gt;
+&lt;p&gt;Cognex brings a sales and support network that RealSense would have had to build out on its own. Orbach said the two already serve some of the same customers, often in different parts of the same facility. A warehouse might use Cognex cameras to read barcodes on a conveyor and RealSense depth cameras to help a mobile robot detect obstacles or a robotic arm locate an item to pick.&lt;/p&gt;
+&lt;p&gt;Moschner said Cognex had much of the expertise it would need to build a depth camera, including optics, embedded systems, and vision software. But its products were designed for repetitive inspection and measurement tasks, where the target and working distance are often tightly controlled. Perception for a moving robot can require a wider field of view, longer range, and the ability to handle changing light. Moschner said building a competitive product line and developer ecosystem could have taken years and pulled resources away from Cognex’s existing businesses.&lt;/p&gt;
+&lt;h2&gt;How much autonomy will RealSense keep?&lt;/h2&gt;
+&lt;p&gt;RealSense will be wholly owned by Cognex and retain its brand. Orbach said it will operate as its own business unit, keep its functions together, and report directly to Moschner. He also said the companies had made few changes to RealSense’s product roadmap during integration planning.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;“We are going to give them quite a bit of autonomy,” Moschner told &lt;em&gt;The Robot Report&lt;/em&gt;. He said Cognex already gives engineering teams at different sites responsibility for distinct areas of development, a structure he sees as a fit for RealSense’s engineering team in Haifa, Israel.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://investor.cognex.com/news/news-details/2023/Cognex-To-Acquire-Moritex-Corporation-A-Global-Leader-In-Machine-Vision-Optics-Components-And-Advanced-Imaging-Solutions/default.aspx" target="_blank"&gt;Cognex’s 2023 acquisition&lt;/a&gt; of Japanese optics supplier Moritex, valued at about $270 million, shows how closely it can bring an acquired technology into its existing business. By June 2025, Cognex said Moritex supplied about 95% of the standalone lenses it sold, and Moritex engineers were helping develop Cognex vision systems. With RealSense, Cognex is buying its way into a new market as well as acquiring technology. Moschner says he plans to keep the RealSense team together and give it room to run its own business.&lt;/p&gt;
+&lt;p&gt;RealSense spent less than 17 months on its own. In that time, it turned profitable, began preparing for an IPO, and drew a $500 million offer from a company that had been watching it since its Intel days.&lt;/p&gt;
+&lt;p&gt;At Intel, RealSense had to make the case for why its camera business belonged. At Cognex, robotic perception is the reason for the deal. Orbach is betting that being central to his new owner’s plans will help RealSense reach more customers while giving his team the freedom to make decisions as quickly as it did on its own.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/"&gt;RealSense left one big company. Why is it joining another?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Top 10 robotics stories of November 2026</title>
 		<link>https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/</link>
 					<comments>https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/#respond</comments>
@@ -53,13 +199,13 @@
 										<ns3:encoded>&lt;p&gt;November 2026 brought a lot of big developments in the robotics industry. A prominent, U.S.-based humanoid developer debuted on the Nasdaq, while another large acquisition was blocked by Chinese regulators.&lt;/p&gt;
 &lt;p&gt;Here are the 10 most popular articles on&amp;nbsp;&lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt; from the past month. Subscribe to &lt;a href="https://www.therobotreport.com/the-robot-report-enewsletter/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&amp;nbsp;newsletter&lt;/a&gt;&amp;nbsp;and listen to&amp;nbsp;&lt;a href="https://www.therobotreport.com/category/podcast/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&amp;nbsp;&lt;/em&gt;Podcast&lt;/a&gt;&amp;nbsp;to stay up to date on the latest robotics news.&lt;/p&gt;
 &lt;hr&gt;
-&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership.jpg"&gt;&lt;img fetchpriority="high" decoding="async" class="wp-image-587219 size-medium alignleft" src="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-300x169.jpg" alt="Robot arms use AI in production. ABB Robotics has integrated NVIDIA Omniverse libraries into RobotStudio." width="300" height="169" srcset="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-768x432.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-368x207.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership.jpg 1000w" sizes="(max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;10. Industry experts discuss China blocking SoftBank acquisition of ABB Robotics&lt;/h4&gt;
+&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership.jpg"&gt;&lt;img loading="lazy" decoding="async" class="wp-image-587219 size-medium alignleft" src="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-300x169.jpg" alt="Robot arms use AI in production. ABB Robotics has integrated NVIDIA Omniverse libraries into RobotStudio." width="300" height="169" srcset="https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-768x432.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-368x207.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership.jpg 1000w" sizes="auto, (max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;10. Industry experts discuss China blocking SoftBank acquisition of ABB Robotics&lt;/h4&gt;
 &lt;p&gt;ABB Robotics &lt;a href="https://www.therobotreport.com/chinese-regulators-block-softbanks-5-4b-acquisition-of-abb-robotics/" target="_blank" rel="noopener"&gt;confirmed&lt;/a&gt;&amp;nbsp;to&amp;nbsp;&lt;em&gt;The Robot Report&lt;/em&gt; that China’s Office of the Working Mechanism for Foreign Investment Security Review has blocked SoftBank Group Corp.’s planned acquisition of ABB Robotics. Regulators had expressed concern that data for training artificial intelligence models could be transferred overseas. &lt;a href="https://www.therobotreport.com/industry-experts-discuss-china-blocking-softbank-acquisition-abb-robotics/" target="_blank" rel="noopener"&gt;Read More&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured.jpg"&gt;&lt;img decoding="async" class="wp-image-590138 size-medium alignright" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-300x195.jpg" alt="Agility Robotics' Digit 5 robots working in a manufacturing facility." width="300" height="195" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-368x238.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured.jpg 1000w" sizes="(max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;9. Agility Robotics begins trading on Nasdaq&lt;/h4&gt;
+&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" class="wp-image-590138 size-medium alignright" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-300x195.jpg" alt="Agility Robotics' Digit 5 robots working in a manufacturing facility." width="300" height="195" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured-368x238.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/11/Agility_Digit5_04-featured.jpg 1000w" sizes="auto, (max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;9. Agility Robotics begins trading on Nasdaq&lt;/h4&gt;
 &lt;p&gt;Agility Robotics began trading on the Nasdaq Stock Market under the ticker “AGLT,” after the company completed its merger with special-purpose acquisition company, or SPAC, Churchill Capital Corp XI. Agility’s stock opened at $11.26 per share, which was above the $10 per share price used in the &lt;a href="https://www.therobotreport.com/tag/spac/" target="_blank" rel="noopener"&gt;SPAC&lt;/a&gt; deal. &lt;a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/" target="_blank" rel="noopener"&gt;Read More&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy.jpg"&gt;&lt;img decoding="async" class="wp-image-590221 size-medium alignleft" src="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-300x194.jpg" alt="Serve has launched its AV Delivery Developer Portal to enable anyone to call robots from its delivery fleet." width="300" height="194" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-300x194.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-368x238.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy.jpg 770w" sizes="(max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;8. Serve Robotics opens robot delivery network for others to build on&lt;/h4&gt;
+&lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy.jpg"&gt;&lt;img loading="lazy" decoding="async" class="wp-image-590221 size-medium alignleft" src="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-300x194.jpg" alt="Serve has launched its AV Delivery Developer Portal to enable anyone to call robots from its delivery fleet." width="300" height="194" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-300x194.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy-368x238.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/11/serve-map-copy.jpg 770w" sizes="auto, (max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;8. Serve Robotics opens robot delivery network for others to build on&lt;/h4&gt;
 &lt;p&gt;Serve Robotics launched the AV Delivery Developer Portal, which it said gives developers, businesses, hobbyists, and AI assistants the opportunity to programmatically summon its sidewalk delivery robots. The company said its public application programming interface, or API, allows others to work with its autonomous robot fleet. &lt;a href="https://www.therobotreport.com/serve-robotics-opens-robot-delivery-network-for-others-to-build-on/" target="_blank" rel="noopener"&gt;Read More&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5.jpg"&gt;&lt;img loading="lazy" decoding="async" class="wp-image-590076 size-medium alignright" src="https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5-300x194.jpg" alt="Agility Robotics' Digit 5 humanoid robot at work in a warehouse." width="300" height="194" srcset="https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5-300x194.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5-368x238.jpg 368w, https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5.jpg 770w" sizes="auto, (max-width: 300px) 100vw, 300px" /&gt;&lt;/a&gt;7. Churchill Capital XI shareholders approve $2.5B Agility Robotics humanoid SPAC&lt;/h4&gt;
@@ -140,7 +286,7 @@
 &lt;p&gt;The &lt;a href="https://www.proception.ai/product/pro-hand/gen2" target="_blank" rel="noopener"&gt;ProHand Gen 2&lt;/a&gt; features six times the thermal margin of its predecessor, according to Proception. The company also said it has tested the hands for 2 million cycles. To address the challenge of tendons stretching over time, Proception uses an automated calibration process. When triggered, the hand moves its fingers to mechanical limits to reestablish their positions.&lt;/p&gt;
 &lt;p&gt;Proception sources its tendon materials from U.S.-based polymer suppliers and works with other suppliers on motors, actuation, metal structures, and printed circuit boards. Final assembly, testing, and calibration take place at its headquarters in California.&lt;/p&gt;
 &lt;div align="center"&gt;
-&lt;div style="width: 740px;" class="wp-video"&gt;&lt;video class="wp-video-shortcode" id="video-590391-1" width="740" height="416" preload="metadata" controls="controls"&gt;&lt;source type="video/mp4" src="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4?_=1" /&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4"&gt;https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4&lt;/a&gt;&lt;/video&gt;&lt;/div&gt;
+&lt;div style="width: 740px;" class="wp-video"&gt;&lt;video class="wp-video-shortcode" id="video-590391-2" width="740" height="416" preload="metadata" controls="controls"&gt;&lt;source type="video/mp4" src="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4?_=2" /&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4"&gt;https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4&lt;/a&gt;&lt;/video&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;h2&gt;Learning from human demonstration&lt;/h2&gt;
 &lt;p&gt;In addition to developing dexterous manipulation hardware, Proception is working to address another bottleneck in robotics: collecting high-quality training data.&lt;/p&gt;
@@ -801,165 +947,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>How does Orchard AI fit into John Deere’s technology portfolio?</title>
-		<link>https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/</link>
-					<comments>https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/#respond</comments>
-		
-		<dc:creator>Brianna Wessling</dc:creator>
-		<pubDate>Mon, 23 Nov 2026 20:29:55 +0000</pubDate>
-				<category>Agriculture</category>
-		<category>Artificial Intelligence</category>
-		<category>Artificial Intelligence / Cognition</category>
-		<category>Design / Development</category>
-		<category>Financial</category>
-		<category>Markets / Industries</category>
-		<category>Mergers &amp; Acquisitions</category>
-		<category>News</category>
-		<category>John Deere</category>
-		<category>Orchard AI</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590346</guid>
-
-					<description>&lt;p&gt;John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/"&gt;How does Orchard AI fit into John Deere&amp;#8217;s technology portfolio?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;div id="attachment_590359" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590359" class="size-full wp-image-590359" src="https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured.jpg" alt="A John Deere tractor moving through a field. " width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/orchard-ai-tractor-featured-368x238.jpg 368w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590359" class="wp-caption-text"&gt;John Deere said Orchard AI&amp;#8217;s plant-level crop insights will bring more precision to its technology. | Source: John Deere&lt;/p&gt;&lt;/div&gt;&lt;/p&gt;
-&lt;p&gt;John Deere has acquired Orchard AI, a San Francisco-based company that develops crop intelligence systems for high-value crop growers.&amp;nbsp;Orchard AI uses vehicle-mounted, AI-powered &lt;a href="https://www.therobotreport.com/category/technologies/cameras-imaging-vision/" target="_blank" rel="noopener"&gt;cameras&lt;/a&gt; to capture data for every individual tree, vine, or plant across a farm.&lt;/p&gt;
-&lt;p&gt;The system analyzes hundreds of images per tree, giving growers a detailed view of crop conditions. It also gives accurate yield estimates, precise fruit counts, fruit size and color data, canopy measurements, and more.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://www.orchard.ai/" target="_blank" rel="noopener"&gt;company&lt;/a&gt; also offers its FruitScope software platform, which enables growers to visualize and use this data to make more informed farm management decisions.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;We started Orchard AI to give our growers the crop intelligence they need to help them farm more profitably and sustainably than ever before,&amp;#8221; said Charlie Wu, the CEO of Orchard AI. &amp;#8220;Everything that we do is in service of our growers, and joining John Deere lets us accelerate our mission. Together, we aim to bring the benefits of &lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noopener"&gt;AI&lt;/a&gt;-powered crop intelligence to every grower across the globe.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;p&gt;John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season. The company plans to combine Orchard AI’s plant-level crop insights with its own expertise in precision &lt;a href="https://www.therobotreport.com/category/markets-industries/ag/" target="_blank" rel="noopener"&gt;agriculture&lt;/a&gt;, equipment, and farm technology.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&amp;#8220;Everything we do starts with helping our customers succeed,&amp;#8221; said Tim Marquis, the director of Farm Systems Innovation at &lt;a href="https://www.therobotreport.com/tag/john-deere" target="_blank" rel="noopener"&gt;John Deere&lt;/a&gt;. &amp;#8220;This acquisition connects crop-level intelligence with John Deere technology and equipment that can precisely execute the work in the field. By bringing these capabilities together, we have an opportunity to help growers make more informed decisions across their operations and get more value from the technology they already rely on.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="See &amp;amp; Spray - Blue River Technology&amp;amp;apos;s precision weed control machine" width="740" height="416" src="https://www.youtube.com/embed/XH-EFtTa6IU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;h2&gt;Inside John Deere&amp;#8217;s growing technology portfolio&lt;/h2&gt;
-&lt;p&gt;By combining Orchard AI&amp;#8217;s crop intelligence with Deere&amp;#8217;s equipment and technology., the company said growers can better understand what their trees need and act at the right time. This acquisition is part of John Deere&amp;#8217;s increasing focus on integrating advanced technologies into its portfolio.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;John Deere&amp;#8217;s recent journey in acquiring robotics and AI companies started in 2017 when it &lt;a href="https://www.therobotreport.com/startup-blue-river-technology-sells-deere-305-million/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; Blue River Technology for $305 million. Blue River Technology developed computer vision and machine learning technology that enables agricultural sprayers to identify weeds and selectively apply herbicides.&lt;/p&gt;
-&lt;p&gt;A few years later, it &lt;a href="https://www.therobotreport.com/john-deere-acquiring-bear-flag-robotics-250m/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; Bear Flag Robotics for $250 million. Bear Flag retrofitted autonomy stacks onto existing tractors. The company used cameras, lidar, and radar technology to give tractors redundant, 360-degree situational awareness on farms.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;In January 2022, John Deere &lt;a href="https://www.therobotreport.com/rbr50-company-2022/john-deere-launches-8r-autonomous-tractor/" target="_blank" rel="noopener"&gt;unveiled&lt;/a&gt; its first fully autonomous tractor, which incorporated some of the technologies it acquired over the years. The machine combined Deere&amp;#8217;s 8R tractor, TruSet-enabled chisel plow, and GPS guidance system with new advanced technologies, Deere said at the time.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;After releasing its autonomous tractor, John Deere continued making acquisitions to fill out its technology stack. It &lt;a href="https://www.therobotreport.com/john-deere-acquires-light-camera-based-perception-platform/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; intellectual property from Light, which specializes in depth sensing and camera-based perception for autonomous vehicles, in May 2022.&lt;/p&gt;
-&lt;p&gt;In 2023, John Deere &lt;a href="https://www.therobotreport.com/john-deere-acquires-sparkais-human-in-the-loop-tech/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; SparkAI, a New York-based startup that developed human-in-the-loop technology to help robots resolve edge cases in real-time.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Most recently, the company &lt;a href="https://www.therobotreport.com/john-deere-forms-joint-venture-with-guss-automation/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; GUSS Automation, a developer of autonomous sprayers, in 2025. The companies had already been working together for years, with John Deere being an exclusive provider of GUSS sprayers. The acquisition indicated John Deere&amp;#8217;s interest in high-value crops, such as orchards and vineyards, which GUSS specializes in.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/"&gt;How does Orchard AI fit into John Deere&amp;#8217;s technology portfolio?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Special Report: Engineering Focus on Motion Control</title>
-		<link>https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/</link>
-					<comments>https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/#respond</comments>
-		
-		<dc:creator>The Robot Report Staff</dc:creator>
-		<pubDate>Mon, 23 Nov 2026 15:16:26 +0000</pubDate>
-				<category>eBooks</category>
-		<category>Motion Control</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590321</guid>
-
-					<description>&lt;p&gt;The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/"&gt;Special Report: Engineering Focus on Motion Control&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div data-olk-copy-source="MessageBody"&gt;&lt;img loading="lazy" decoding="async" class=" wp-image-590328 alignright" src="https://www.therobotreport.com/wp-content/uploads/2026/11/ROBO-EngineeringFocus-on-MotionControl-Report-FC-1-232x300.jpg" alt="" width="276" height="349"&gt;Motion control is at the heart of every robotic system. From industrial robotic arms and autonomous mobile robots (AMRs) to humanoids, the ability to move with precision, efficiency, and reliability is critical to successful development and deployment.&lt;/div&gt;
-&lt;div data-olk-copy-source="MessageBody"&gt;&amp;nbsp;&lt;/div&gt;
-&lt;div&gt;Developers must balance increasingly complex requirements around torque, speed, accuracy, weight, power consumption, and cost. Advances in motors, actuators, gearboxes, sensors, and software are helping engineers address these challenges and unlock new capabilities.&lt;/div&gt;
-&lt;div&gt;&amp;nbsp;&lt;/div&gt;
-&lt;div&gt;In its latest Engineering Focus on Motion Control report, &lt;i&gt;The Robot Report&lt;/i&gt; examines the technologies, engineering challenges, and industry developments shaping the next generation of robotic systems.&lt;/div&gt;
-&lt;div&gt;&amp;nbsp;&lt;/div&gt;
-&lt;div&gt;This free, 32-page report features technical insights, industry analysis, and practical engineering guidance on topics including:&lt;/div&gt;
-&lt;ul data-spread="false"&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Designing motion control systems for humanoid robots&lt;/div&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Advances in open-source motion planning software&lt;/div&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Using motion-capture data to train robots&lt;/div&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Selecting the right motion control architecture&lt;/div&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Manufacturing gearboxes for humanoids at scale&lt;/div&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;div role="presentation"&gt;Choosing brushless DC motors for robotic arms and mobile robots&lt;/div&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div&gt;The report also features insights from leading motion control technology providers on force sensing, dexterous manipulation, compact actuators, custom gearboxes, and the advantages and disadvantages of building versus buying motion control systems.&lt;/div&gt;
-&lt;div&gt;&amp;nbsp;&lt;/div&gt;
-&lt;div&gt;Whether you&amp;#8217;re designing a new robotic platform, optimizing an existing system, or evaluating components for your next project, this report can help you make more informed engineering decisions and navigate the rapidly evolving motion control market.&lt;/div&gt;
-&lt;div&gt;&amp;nbsp;&lt;/div&gt;
-&lt;div&gt;Fill out the form to download your free copy of Engineering Focus on Motion Control from &lt;i&gt;The Robot Report&lt;/i&gt; today.&lt;/div&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/"&gt;Special Report: Engineering Focus on Motion Control&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>NVIDIA reinstates Jensen Huang after 11-day absence</title>
-		<link>https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/</link>
-					<comments>https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/#respond</comments>
-		
-		<dc:creator>Steve Crowe</dc:creator>
-		<pubDate>Mon, 23 Nov 2026 14:20:46 +0000</pubDate>
-				<category>Artificial Intelligence</category>
-		<category>News</category>
-		<category>Nvidia</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590323</guid>
-
-					<description>&lt;p&gt;The NVIDIA board reversed its decision following discussions with Huang and senior U.S. government officials, amid growing pressure from the White House, investors and technology executives.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"&gt;NVIDIA reinstates Jensen Huang after 11-day absence&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;img loading="lazy" decoding="async" class="aligncenter wp-image-590324 size-full" src="https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns.jpg" alt="" width="800" height="450" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns.jpg 800w, https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns-768x432.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/nvidia-jensen-returns-368x207.jpg 368w" sizes="auto, (max-width: 800px) 100vw, 800px" /&gt;&lt;/p&gt;
-&lt;p&gt;So much for robotics being in its &lt;a href="https://www.therobotreport.com/robotics-enters-its-post-jensen-huang-era/"&gt;post-Jensen Huang era&lt;/a&gt;. Just 11 days after his resignation amid allegations of personal misconduct and concerns about potential national security risks involving China, NVIDIA has reinstated Jensen Huang as president and CEO.&lt;/p&gt;
-&lt;p&gt;The company announced today that its board of directors &lt;a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" target="_blank" rel="noopener"&gt;unanimously voted to bring Huang back&lt;/a&gt;. Huang also returns to NVIDIA&amp;#8217;s board, effective immediately.&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://www.therobotreport.com/tag/nvidia"&gt;NVIDIA&lt;/a&gt; said the board was satisfied with Huang&amp;#8217;s candor and ability to lead the company. It also consulted with senior U.S. government officials before determining that his reinstatement poses no national security risk.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,&amp;#8221; said Harvey Jones, NVIDIA&amp;#8217;s board chair.&lt;/p&gt;
-&lt;p&gt;The decision marks a dramatic reversal for NVIDIA. During the company&amp;#8217;s earnings call on Nov. 17, Jones explicitly ruled out bringing Huang back, saying the board had unanimously accepted his resignation and did not intend to reinstate him. Just six days later, the board unanimously voted to restore Huang to the position he had held since co-founding NVIDIA in 1993.&lt;/p&gt;
-&lt;p&gt;The reversal followed growing pressure from President Donald Trump, NVIDIA employees, investors and prominent technology executives. Trump publicly supported Huang&amp;#8217;s potential return on Nov. 16, saying he would not object to his reinstatement. On Sunday, Nov. 22, Trump again urged NVIDIA&amp;#8217;s board to bring Huang back.&lt;/p&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;p&gt;Meanwhile, a &amp;#8220;Stand With Jensen&amp;#8221; petition attracted more than 200,000 signatures, including support from current and former NVIDIA employees, investors and technology leaders such as Elon Musk and Epic Games CEO Tim Sweeney.&lt;/p&gt;
-&lt;p&gt;NVIDIA also faced considerable financial uncertainty following Huang&amp;#8217;s departure, with its market value falling sharply and questions emerging about who could replace an executive who had led the company for more than three decades.&lt;/p&gt;
-&lt;p&gt;It remains unclear precisely what persuaded the board to reverse course. NVIDIA did not identify which government officials were consulted or disclose what information they provided. The company also did not say whether the public campaign influenced its decision.&lt;/p&gt;
-&lt;p&gt;Colette Kress, who served as interim CEO following Huang&amp;#8217;s resignation, will continue in her role as chief financial officer. Jones will remain board chair.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;I am honored to return to NVIDIA and lead one of the most consequential technology companies in the world at the beginning of a new industrial revolution,&amp;#8221; Huang said. &amp;#8220;I take this responsibility with the greatest humility and renewed commitment.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;Huang also thanked NVIDIA&amp;#8217;s board, employees, shareholders and his family for their support, adding, &amp;#8220;I can&amp;#8217;t wait to get back to work.&amp;#8221;&lt;/p&gt;
-&lt;h2&gt;National security investigation continues&lt;/h2&gt;
-&lt;p&gt;Huang&amp;#8217;s reinstatement does not end the scrutiny surrounding his departure. NVIDIA said an independent board committee will continue investigating reports that Huang was targeted by a foreign intelligence effort.&lt;/p&gt;
-&lt;p&gt;The committee has retained independent counsel, and Huang has committed to cooperating fully with the investigation. NVIDIA also recently established a National Security and Export Control Committee composed entirely of independent directors. The committee will oversee trade compliance and national security risks, with support from legal counsel and national security specialists.&lt;/p&gt;
-&lt;p&gt;The company did not provide a timeline for completing its internal investigation.&lt;/p&gt;
-&lt;h2&gt;Huang&amp;#8217;s return brings back robotics&amp;#8217; biggest champion&lt;/h2&gt;
-&lt;p&gt;Huang&amp;#8217;s return also restores one of the robotics industry&amp;#8217;s most visible advocates to the helm of a company that has become increasingly important to robot development.&lt;/p&gt;
-&lt;p&gt;As &lt;a href="https://www.therobotreport.com/robotics-enters-its-post-jensen-huang-era/"&gt;&lt;em&gt;The Robot Report&lt;/em&gt; previously examined&lt;/a&gt;, Huang has spent years promoting robotics and physical AI as major long-term opportunities. He has regularly featured robots in NVIDIA&amp;#8217;s keynote presentations and helped bring greater attention to the industry&amp;#8217;s potential.&lt;/p&gt;
-&lt;p&gt;Under his leadership, NVIDIA expanded its robotics portfolio with technologies including Isaac Sim, Isaac Lab, GR00T foundation models, Isaac ROS and Jetson computing platforms.&lt;/p&gt;
-&lt;p&gt;NVIDIA has also invested in and partnered with robotics developers, including humanoid companies, as it works to establish its technology as a foundation for robot training, simulation and deployment.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"&gt;NVIDIA reinstates Jensen Huang after 11-day absence&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
