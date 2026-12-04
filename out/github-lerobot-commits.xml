@@ -4,7 +4,25 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-02T22:35:24Z</ns0:updated>
+  <ns0:updated>2026-12-03T17:35:32Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/56d1c5b1829bb3f06e719f1bd80441bb117de77d</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/56d1c5b1829bb3f06e719f1bd80441bb117de77d" />
+    <ns0:title>
+        feat(robots): add optional joint_limits to omx_follower (#5606)
+    </ns0:title>
+    <ns0:updated>2026-12-03T17:35:32Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/8281485?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>langpeu</ns0:name>
+      <ns0:uri>https://github.com/langpeu</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(robots): add optional joint_limits to omx_follower (#5606)
+
+OMX uses factory calibration (range 0-4095) and extended position mode, so nothing limits the follower joints to the arm&amp;#39;s mechanical range. Add an optional joint_limits config that clips goal positions in send_action, like openarm_follower. Defaults to None (no change).&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609" />
@@ -1284,22 +1302,6 @@ units.&lt;/pre&gt;
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): unwrap the policy before building the sample weighter (#5499)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/7173d41517307fceb3fdddcd2a1b684a93774de7</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7173d41517307fceb3fdddcd2a1b684a93774de7" />
-    <ns0:title>
-        fix(processor): match Hub artifacts independently of their filename s…
-    </ns0:title>
-    <ns0:updated>2026-11-24T16:15:46Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>zhangyue19921010</ns0:name>
-      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(processor): match Hub artifacts independently of their filename suffix (#5452)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
