@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Fri, 04 Dec 2026 23:44:13 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 16:02:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,70 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>How to choose the right perception for mobile robots</title>
+		<link>https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/</link>
+					<comments>https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/#respond</comments>
+		
+		<dc:creator>David Chen</dc:creator>
+		<pubDate>Sat, 05 Dec 2026 16:01:05 +0000</pubDate>
+				<category>Autonomous Mobile Robots (AMRs)</category>
+		<category>Cameras / Imaging / Vision</category>
+		<category>News</category>
+		<category>Robots / Platforms</category>
+		<category>Sensors / Sensing Systems</category>
+		<category>Technologies</category>
+		<category>Orbbec</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590421</guid>
+
+					<description>&lt;p&gt;Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/"&gt;How to choose the right perception for mobile robots&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div id="attachment_590422" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590422" class="size-full wp-image-590422" src="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg" alt="An image showing where the lidar on an automated forklift can detect objects. " width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-368x238.jpg 368w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590422" class="wp-caption-text"&gt;3D lidar can provide a greater range for large warehouses. | Source: Orbbec&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;Mobile robot perception is a system design decision. A warehouse vehicle traveling through open aisles needs different information from a robot approaching a charging dock or positioning a gripper. Range and field of view are part of that choice, alongside lighting, target surfaces, available computing resources, and the consequences of missed or incorrect measurements.&lt;/p&gt;
+&lt;p&gt;These operating conditions determine where 3D lidar, a depth camera, or a combination can offer the greatest practical value.&lt;/p&gt;
+&lt;h2&gt;Start with range and field of view&lt;/h2&gt;
+&lt;p&gt;For robots traveling across large warehouses or outdoor yards, a 3D &lt;a href="https://www.therobotreport.com/tag/lidar/" target="_blank" rel="noopener"&gt;lidar&lt;/a&gt; with sufficient range and angular resolution can provide early obstacle observations and broad coverage for localization. Many rotating units offer 360° horizontal coverage. Other architectures provide different coverage patterns. This matters when the robot’s speed, sensing and control latency, and braking distance require information well ahead of the vehicle. Use the detection range for the relevant target reflectivity and lighting conditions, rather than the headline maximum range.&lt;/p&gt;
+&lt;p&gt;A depth &lt;a href="https://www.therobotreport.com/category/technologies/cameras-imaging-vision/" target="_blank" rel="noopener"&gt;camera&lt;/a&gt; for robotics is often attractive for docking, pallet approach, grasping, and detection of small obstacles near the vehicle, where dense surface geometry helps distinguish shapes and estimate position. These uses depend on sufficient valid depth samples and acceptable uncertainty at the working distance. Check minimum range and vertical coverage as well: a camera mounted high on the chassis can leave nearby floor obstacles outside its view.&lt;/p&gt;
+&lt;p&gt;An autonomous mobile robot (&lt;a href="https://www.therobotreport.com/category/robots-platforms/amrs/" target="_blank" rel="noopener"&gt;AMR&lt;/a&gt;) already using a 2D navigation scanner may need additional coverage for raised forks, low debris, or objects outside the scan plane. A &lt;a href="https://www.orbbec.com/blog/integrated-3d-vision-systems/" target="_blank" rel="noopener"&gt;3D vision camera&lt;/a&gt; can fill that gap when its placement and usable depth range cover those objects. Size the coverage and point spacing around the smallest relevant obstacle and the required detection distance.&lt;/p&gt;
+&lt;p&gt;&lt;iframe title="Addverb × Orbbec | Smarter Warehouse Automation with Femto Bolt" width="740" height="416" src="https://www.youtube.com/embed/wV4jsmD52Kc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;h2&gt;Account for light, surfaces, and weather&lt;/h2&gt;
+&lt;p&gt;Sunlight changes optical sensing conditions. Strong ambient infrared reduces projected-pattern contrast in structured-light systems and increases the background signal seen by time-of-flight (ToF) receivers. As the useful return becomes harder to distinguish, effective range can shrink and depth noise can rise; saturation can produce missing measurements. This is important for robots working at open loading docks or moving between indoor and outdoor areas.&lt;/p&gt;
+&lt;p&gt;For active stereo, sunlight reduces the contribution of projected texture. Natural scene texture can still support matching, while low-texture targets may lose valid depth. Passive stereo avoids dependence on a projector but remains affected by glare, overexposure, and insufficient contrast. Good daylight can improve its images; bright sun and deep shadow in the same view can challenge exposure and dynamic range.&lt;/p&gt;
+&lt;p&gt;Lidar also has environment-dependent limits. Low-reflectivity targets return less signal, while strong retroreflectors can produce measurement artifacts in some designs. Rain, fog, and dense dust attenuate useful returns and create backscatter, potentially shortening usable range or adding unwanted detections. Shiny and transparent surfaces deserve attention for both sensor families because reflected or transmitted light may not represent the surface the robot needs to detect.&lt;/p&gt;
+&lt;p&gt;Loading-dock transitions, reflective floors, low-reflectivity totes, and dusty work areas therefore belong in the operating requirements. Identify whether the likely consequence is reduced range, missing depth, or false geometry. That distinction determines whether placement, exposure control, filtering, another sensing modality, or a change in operating behavior addresses the problem.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;h2&gt;Size, power, and the host compute budget&lt;/h2&gt;
+&lt;p&gt;On a compact AMR, sensor dimensions and mounting position affect aisle clearance and the robot’s profile. A compact camera may fit a forward docking view conveniently; a single sensor with broad surrounding coverage may avoid installing several cameras around the chassis. Compare the size, power, cabling, and processing of the complete arrangement needed to cover the task.&lt;/p&gt;
+&lt;p&gt;Onboard depth processing becomes especially valuable when the host GPU and its memory are already needed for detection, segmentation, or other robot models. An integrated camera that computes depth internally can remove the stereo-matching workload and associated working buffers of a host-based stereo pipeline, reducing competition for resources used by inference.&lt;/p&gt;
+&lt;p&gt;This advantage deserves particular attention when several camera streams would otherwise share one GPU, or when additional depth computation would force an upgrade to a larger, hotter, more expensive host. It can justify a sensor with a higher purchase price. The benefit depends on which processing actually moves into the camera. Point-cloud filtering and application models may still run on the host. Compare total system power and latency at the required resolution and update rate.&lt;/p&gt;
+&lt;h2&gt;When fusion earns its complexity&lt;/h2&gt;
+&lt;p&gt;A mobile manipulator that crosses a large warehouse and then picks from a shelf may benefit from broad &lt;a href="https://www.orbbec.com/products/lidar/" target="_blank" rel="noopener"&gt;lidar&lt;/a&gt; coverage for travel and a &lt;a href="https://www.orbbec.com/blog/future-of-robotics-stereo-vision-technology/" target="_blank" rel="noopener"&gt;&lt;span class="s1"&gt;stereo vision camera&lt;/span&gt;&lt;/a&gt; or ToF camera positioned for detailed grasp geometry. A robot with an existing navigation sensor may instead add a &lt;a href="https://www.orbbec.com/blog/depth-cameras-mobile-robots-real-world-integration/" target="_blank" rel="noopener"&gt;depth camera&lt;/a&gt; specifically to detect obstacles above or below its scan plane. Each arrangement addresses a different gap.&lt;/p&gt;
+&lt;p&gt;Fusion also deserves consideration when one sensor meets the nominal range requirement but misses a critical object class, degrades in part of the operating environment, or needs to be complemented with RGB appearance information. A second sensor adds value when its measurements cover that weakness and the system can recognize unreliable data. Shared problems, such as a difficult glass surface or dense fog, still need attention. Two sensors do not automatically provide independent redundancy.&lt;/p&gt;
+&lt;p&gt;That benefit has to justify extrinsic calibration, time synchronization, processing, and maintenance of multiple data streams. Define the gap the added sensor must close and the behavior expected when a stream degrades. Navigation and obstacle-avoidance sensing should also be distinguished from protective safety functions, which require appropriate sensing and control architecture.&lt;/p&gt;
+&lt;div align="center"&gt;&lt;iframe loading="lazy" title="Pulsar MH24 ｜Compact Multi-Line 3D LiDAR for Scalable Robotics Deployment" width="740" height="416" src="https://www.youtube.com/embed/HR55ct9nf2Q?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;h2&gt;Sensor decisions get more expensive at scale&lt;/h2&gt;
+&lt;p&gt;Fleet economics should include the sensor arrangement and the host it requires. For example, a $300 difference per robot becomes $60,000 across 200 robots. A more expensive sensor may still make economic sense if onboard processing avoids a host upgrade, or if better coverage reduces the number of devices needed. Compare those savings with integration, maintenance, and downtime costs.&lt;/p&gt;
+&lt;p&gt;Serviceability matters when robots operate across multiple sites or lack local specialists. Evaluate environmental ratings, expected service life, cleaning, replacement access, and the required recovery procedure. A replacement unit’s factory calibration and its installed pose relative to the robot are separate issues. Repeatable mounting and a clear procedure for checking installation geometry can reduce the effort needed to return a robot to service.&lt;/p&gt;
+&lt;p&gt;Long-term component availability matters once a platform is in production. If a design is locked to a sensor with an uncertain supply chain, it carries risk that only multiplies as the fleet grows.&lt;/p&gt;
+&lt;h2&gt;Making the call&lt;/h2&gt;
+&lt;p&gt;Consider broad-coverage lidar when travel speed and open spaces demand observations far ahead of the robot. Consider dense depth cameras for docking, manipulation, and nearby obstacles that need detailed geometry. Where robot models already consume much of the GPU and memory budget, evaluate onboard depth processing before selecting a larger host. Combine sensors when their complementary measurements close a defined perception gap. Match each choice to the operating conditions and the total cost of deploying it.&lt;/p&gt;
+&lt;h2&gt;About the Author&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen.png"&gt;&lt;img loading="lazy" decoding="async" class="alignleft wp-image-588215 size-thumbnail" src="https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen-150x150.png" alt="David Chen, Orbbec" width="150" height="150" srcset="https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen-150x150.png 150w, https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen-300x300.png 300w, https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen-239x238.png 239w, https://www.therobotreport.com/wp-content/uploads/2026/05/David-Chen.png 707w" sizes="auto, (max-width: 150px) 100vw, 150px" /&gt;&lt;/a&gt;David Chen, Ph.D., is the VP of engineering at &lt;a href="https://www.therobotreport.com/tag/orbbec/" target="_blank" rel="noopener"&gt;Orbbec&lt;/a&gt;. Since 2009, Chen has been developing RGB+Depth cameras, with over ten products successfully launched globally during his tenure at Orbbec, which began in 2013. In 2022, as Orbbec transitioned from a startup to a publicly-traded company, Chen led collaborations with industry giants like Microsoft and Nvidia, resulting in the mass production of flagship products like the Femto Mega camera.&lt;/p&gt;
+&lt;p&gt;Based in North America, Chen manages operations, global sales, partner development, and technical support, alongside his primary role in product design and development.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/"&gt;How to choose the right perception for mobile robots&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Put the right intelligence in the right place</title>
 		<link>https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/</link>
 					<comments>https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/#respond</comments>
@@ -44,10 +108,10 @@
 					<description>&lt;p&gt;This week's guest, Nagesh Puppala, is GM of Physical AI &amp;#038; Robotics at Intel Corporation, where he leads strategy and execution.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/"&gt;Put the right intelligence in the right place&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;p&gt;&lt;iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2450324868&amp;amp;color=%23ff5500&amp;amp;auto_play=false&amp;amp;hide_related=false&amp;amp;show_comments=true&amp;amp;show_user=true&amp;amp;show_reposts=false&amp;amp;show_teaser=true" width="100%" height="166" frameborder="no" scrolling="no"&gt;&lt;/iframe&gt;&lt;/p&gt;
+										<ns3:encoded>&lt;p&gt;&lt;iframe loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2450324868&amp;amp;color=%23ff5500&amp;amp;auto_play=false&amp;amp;hide_related=false&amp;amp;show_comments=true&amp;amp;show_user=true&amp;amp;show_reposts=false&amp;amp;show_teaser=true" width="100%" height="166" frameborder="no" scrolling="no"&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;"&gt;&lt;a style="color: #cccccc; text-decoration: none;" title="The Robot Report Podcast" href="https://soundcloud.com/robot-report-podcast" target="_blank" rel="noopener"&gt;The Robot Report Podcast&lt;/a&gt; · &lt;a style="color: #cccccc; text-decoration: none;" title="Put the right intelligence in the right place" href="https://soundcloud.com/robot-report-podcast/put-the-right-intelligence-in" target="_blank" rel="noopener"&gt;Put the right intelligence in the right place&lt;/a&gt;&lt;/div&gt;
 &lt;p&gt;In Episode 273 of &lt;a href="https://www.therobotreport.com/category/podcast/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt; Podcast&lt;/a&gt;, we talk with &lt;span class="TextRun SCXW251838578 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW251838578 BCX2"&gt;Nagesh Puppala, the general manager of Physical AI &amp;amp; Robotics at Intel Corporation.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;div id="attachment_590423" style="width: 290px" class="wp-caption alignleft"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590423" class="size-full wp-image-590423" src="https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg" alt="headshot of nagesh puppala." width="280" height="350" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg 280w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-240x300.jpg 240w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-120x150.jpg 120w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-190x238.jpg 190w" sizes="(max-width: 280px) 100vw, 280px" /&gt;&lt;p id="caption-attachment-590423" class="wp-caption-text"&gt;Nagesh Puppala is General Manager of Robotics at Intel Corporation.&lt;/p&gt;&lt;/div&gt;
+&lt;div id="attachment_590423" style="width: 290px" class="wp-caption alignleft"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590423" class="size-full wp-image-590423" src="https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg" alt="headshot of nagesh puppala." width="280" height="350" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg 280w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-240x300.jpg 240w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-120x150.jpg 120w, https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala-190x238.jpg 190w" sizes="auto, (max-width: 280px) 100vw, 280px" /&gt;&lt;p id="caption-attachment-590423" class="wp-caption-text"&gt;Nagesh Puppala is General Manager of Robotics at Intel Corporation.&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;Nagesh Puppala works within Intel’s Client Computing Group, where he leads strategy and execution to accelerate growth, strengthen industry leadership, and scale the business.&lt;/p&gt;
 &lt;p&gt;With more than 25 years of leadership experience, he has a strong track record of identifying market inflection points, defining strategy, and building platform businesses that align technical innovation with commercial impact.&lt;/p&gt;
 &lt;p&gt;Known for bridging business strategy and technical execution, Puppala has led teams across engineering, product marketing, strategy, and platform development. He has built modular, standards-based platforms, fostered ecosystem partnerships, and helped bring practical, scalable solutions to market.&lt;/p&gt;
@@ -86,7 +150,7 @@
 &lt;hr /&gt;
 
 &lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
 
 &lt;hr /&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/"&gt;Put the right intelligence in the right place&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
@@ -841,133 +905,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>GXO doubling down on robotics in 2027</title>
-		<link>https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/</link>
-					<comments>https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/#respond</comments>
-		
-		<dc:creator>Brianna Wessling</dc:creator>
-		<pubDate>Fri, 27 Nov 2026 13:56:43 +0000</pubDate>
-				<category>Artificial Intelligence / Cognition</category>
-		<category>Automated Warehouse</category>
-		<category>Autonomous Mobile Robots (AMRs)</category>
-		<category>Design / Development</category>
-		<category>Humanoids</category>
-		<category>Logistics</category>
-		<category>Markets / Industries</category>
-		<category>News</category>
-		<category>Robots / Platforms</category>
-		<category>GXO Logistics</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590364</guid>
-
-					<description>&lt;p&gt;GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/"&gt;GXO doubling down on robotics in 2027&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;
-&lt;div id="attachment_13449" style="width: 1034px" class="wp-caption alignnone"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-13449" class="wp-image-13449" src="https://www.automatedwarehouseonline.com/wp-content/uploads/2026/11/GXO-robots-featured-1024x665.jpg" alt="Some of the robots GXO is testing or using in its facilities, including Apptronik's Apollo humanoid, the Exotec ASRS, Dexory's inventory robot, and Agility's Digit humanoid." width="1024" height="665"&gt;&lt;p id="caption-attachment-13449" class="wp-caption-text"&gt;Some of the robots GXO is testing or using in its facilities, including Apptronik&amp;#8217;s Apollo humanoid, the Exotec ASRS, Dexory&amp;#8217;s inventory robot, and Agility&amp;#8217;s Digit humanoid. | Source: Apptronik, Exotec, Dexory, and Agility Robotics&lt;/p&gt;&lt;/div&gt;
-&lt;/figure&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;GXO Logistics plans to accelerate deployments of adaptive technologies across the U.S. in 2027. The phased rollout will start at GXO&amp;#8217;s priority sites and continue over the next 12 months.&lt;/p&gt;
-&lt;p&gt;
-
-&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;The deployment will include:&lt;/p&gt;
-&lt;p&gt;
-
-&lt;/p&gt;
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Pallet &lt;a href="https://www.therobotreport.com/category/robots-platforms/amrs/" target="_blank" rel="noreferrer noopener"&gt;AMRs&lt;/a&gt; to automate repetitive material transport and improve warehouse and production flow.&lt;/li&gt;
-
-
-
-&lt;li&gt;Robotic arms deployable across multiple applications including inbound unloading and packing solutions.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noreferrer noopener"&gt;AI-&lt;/a&gt;enabled vision technologies to enable hands-free data capture, improving productivity and inventory checks.&lt;/li&gt;
-
-
-
-&lt;li&gt;Flexible and scalable automated sortation systems.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;
-
-&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;“Today’s supply chains require solutions that are efficient and adaptable,” said Michael Jacobs, CEO of the Americas &amp;amp; Asia Pacific at &lt;a href="https://www.therobotreport.com/tag/gxo-logistics/" target="_blank" rel="noreferrer noopener"&gt;GXO&lt;/a&gt;. “This deployment underscores our commitment to helping customers modernize their operations with technologies that can deliver immediate value while positioning them for long-term growth. By leveraging advanced automation and vision-enabled solutions across multiple industries, we are enabling safer, smarter and more responsive operations across our footprint.”&lt;/p&gt;
-&lt;p&gt;
-
-&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;GXO said it expects the deployments to help sites increase efficiency, optimize labor resources, and enhance service levels. The company didn&amp;#8217;t disclose which providers it would be sourcing these robots from, but let&amp;#8217;s take a look at the existing technologies in its portfolio.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;!-- /wp:post-content --&gt;
-
-&lt;!-- wp:heading --&gt;
-&lt;h2 class="wp-block-heading"&gt;GXO continues investing in humanoids&lt;/h2&gt;
-&lt;!-- /wp:heading --&gt;
-
-&lt;!-- wp:image {"id":13355,"sizeSlug":"full","linkDestination":"none","align":"center"} --&gt;
-&lt;figure class="wp-block-image aligncenter size-full"&gt;
-&lt;div id="attachment_13355" style="width: 1010px" class="wp-caption alignnone"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-13355" class="wp-image-13355" src="https://www.automatedwarehouseonline.com/wp-content/uploads/2026/11/apptronik-featured.jpg" alt="An Apptronik Apollo robot holding a box in a warehouse." width="1000" height="649"&gt;&lt;p id="caption-attachment-13355" class="wp-caption-text"&gt;Apollo features an expressive LED mouth, coordinated lighting, speech, and listening capabilities to make interactions feel natural. | Source: Apptronik&lt;/p&gt;&lt;/div&gt;
-&lt;/figure&gt;
-&lt;!-- /wp:image --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;Earlier this month, GXO shared it is &lt;a href="https://www.automatedwarehouseonline.com/gxo-to-deploy-up-to-1000-apollo-humanoids-from-apptronik-in-the-next-four-years/" target="_blank" rel="noreferrer noopener" data-type="post" data-id="13351"&gt;expanding&lt;/a&gt; its partnership with Apptronik. The partners are working toward a global rollout of up to 1,000 &lt;a href="https://apptronik.com/apollo/apollo-2" target="_blank" rel="noopener"&gt;Apollo&lt;/a&gt;&amp;nbsp;&lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/" target="_blank" rel="noopener"&gt;humanoids&lt;/a&gt; over the next four years. Jeff Cardenas, co-founder and CEO of Apptronik, &lt;a href="https://www.youtube.com/watch?v=EBL1buyyAfI" target="_blank" rel="noopener"&gt;said&lt;/a&gt; in an interview with investment firm RoboStrategy that, when the company started working with GXO in 2024, it tested a range of tasks to see what Apollo would be best at. Eventually, the companies landed on logistics tasks, like kitting.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;We measured the performance of the model against a benchmark, which is basically a human benchmark, and we showed that the model could perform 96% efficient for those tasks,&amp;#8221; Cardenas said.&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;Under the agreement, Apptronik said that it and GXO will expand joint trials of Apollo in live operations across a range of warehouse workflows. These include goods-to-person (G2P) and&amp;nbsp;person-to-goods&amp;nbsp;picking, case and tote movement,&amp;nbsp;packing, and&amp;nbsp;sortation.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;Where humanoids are at today is we&amp;#8217;re proving out the KPIs,&amp;#8221; Cardenas said. &amp;#8220;Can we actually do these tasks with an ROI that makes sense? Then, once you do that, you really get into site acceptance testing, where you can start to go from a handful of robots to the 1,000 units that we&amp;#8217;re excited to deploy.&amp;#8221;&amp;nbsp;&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;This fall, GXO also &lt;a href="https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/" target="_blank" rel="noreferrer noopener"&gt;expanded&lt;/a&gt; its deployments with &lt;a href="https://www.therobotreport.com/tag/agility-robotics" target="_blank" rel="noopener"&gt;Agility Robotics&lt;/a&gt;, another humanoid developer. GXO said it plans to deploy Agility&amp;#8217;s Digit humanoids in its North Carolina and Tennessee sites. GXO first &lt;a href="https://www.therobotreport.com/agility-robotics-digit-humanoid-lands-first-official-job/" target="_blank" rel="noopener"&gt;deployed&lt;/a&gt; Digit in late 2023 at a facility in Flowery Branch, Ga. Since then, Digit has moved more than 100,000 totes at the Flowery Branch facility, demonstrating its ability to perform repetitive material handling tasks in an active logistics environment.&amp;nbsp;&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph /--&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;GXO is also &lt;a href="https://www.therobotreport.com/gxo-begins-operational-testing-of-reflex-robotics-humanoid/" target="_blank" rel="noopener"&gt;testing&lt;/a&gt; Reflex from &lt;a href="https://www.therobotreport.com/tag/reflex-robotics/" target="_blank" rel="noreferrer noopener"&gt;Reflex Robotics&lt;/a&gt;, but hasn&amp;#8217;t given an update on if it plans to expand those tests.&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;In the company’s second-quarter&amp;nbsp;&lt;a href="https://www.fool.com/earnings/call-transcripts/2026/08/11/gxo-gxo-q2-2026-earnings-call-transcript/" target="_blank" rel="noopener"&gt;earnings call&lt;/a&gt; in August, GXO CEO Patrick Kelleher acknowledged humanoids had not yet produced a return on investment (ROI).&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:heading --&gt;
-&lt;h2 class="wp-block-heading"&gt;What other technology providers does GXO work with?&lt;/h2&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="Autoload: GXO &amp;amp; Grupa Żywiec" width="740" height="416" src="https://www.youtube.com/embed/CGZAsuTQ1-g?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;!-- /wp:heading --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;Outside of humanoids, GXO has deployed a range of other kinds of automation in its facilities. For example, the company has &lt;a href="https://www.automatedwarehouseonline.com/gxo-partners-exotec-automate-fashion-fulfillment-guess-netherlands/" target="_blank" rel="noreferrer noopener" data-type="post" data-id="12752"&gt;deployed&lt;/a&gt; Exotec Skypod system at its facility supporting global fashion brand Guess. Skypod is an automated storage and retrieval system (ASRS) that unified picking and packing.&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;Earlier this year, GXO &lt;a href="https://gxo.com/news_article/gxo-introduces-europes-first-autoload-system/" target="_blank" rel="noreferrer noopener"&gt;deployed&lt;/a&gt; the Autoload system in Europe for Grupa Żywiec in Elbląg, one of the leading beer producers. GXO said the technology increases throughput, enhances workplace safety and elevates operational standards. The system automated trailer loading and unloading, replacing traditional forklift operations.&amp;nbsp;&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;p&gt;In 2025, the company &lt;a href="https://www.automatedwarehouseonline.com/dexorys-inventory-robot-passes-gxos-pilot-program/" target="_blank" rel="noreferrer noopener" data-type="post" data-id="8514"&gt;deployed&lt;/a&gt; &lt;a href="https://www.therobotreport.com/tag/dexory/" target="_blank" rel="noopener"&gt;Dexory&amp;#8217;s&lt;/a&gt; automatic inventory robot at its site in Oosterhout, Netherlands. It also had plans to expand deployments to the U.S. and the rest of Europe. &lt;a href="https://www.dexory.com/solutions" target="_blank" rel="noopener"&gt;DexoryView&lt;/a&gt;&amp;nbsp;automates manual cycle counts and stock checks, which it said can help its customers save over 70% of labor time.&lt;/p&gt;
-&lt;!-- /wp:paragraph --&gt;
-
-&lt;!-- wp:paragraph --&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/"&gt;GXO doubling down on robotics in 2027&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
