@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Sat, 05 Dec 2026 16:02:53 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 22:14:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,116 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>AMD acquires robotics simulation developer Robotec.ai</title>
+		<link>https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/</link>
+					<comments>https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/#respond</comments>
+		
+		<dc:creator>Steve Crowe</dc:creator>
+		<pubDate>Mon, 07 Dec 2026 22:08:42 +0000</pubDate>
+				<category>Financial</category>
+		<category>Mergers &amp; Acquisitions</category>
+		<category>News</category>
+		<category>Software</category>
+		<category>Software / Simulation</category>
+		<category>AMD</category>
+		<category>Robotec</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590428</guid>
+
+					<description>&lt;p&gt;The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"&gt;AMD acquires robotics simulation developer Robotec.ai&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://www.therobotreport.com/wp-content/uploads/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d-e1796681252184.avif" alt="" width="1000" height="563" class="aligncenter size-full wp-image-590429" /&gt;&lt;/p&gt;
+&lt;p&gt;Chipmaker Advanced Micro Devices (AMD) has acquired Robotec.ai, a Warsaw, Poland-based developer of simulation software for robots. AMD did not disclose the terms of the deal.&lt;/p&gt;
+&lt;p&gt;Robotec.ai’s tools let developers test how robots behave in virtual environments. Engineers can also connect a physical controller to the simulator and feed it simulated sensor data to see how it responds. AMD said it plans to use the software to help robotics teams compare how their code runs on different AMD processors before they commit to a design.&lt;/p&gt;
+&lt;p&gt;The companies have previously worked together. For example, &lt;a href="https://www.robotec.ai/case-studies/advancing-physical-ai-with-amd-and-liquid-ai" target="_blank"&gt;Robotec.ai worked with AMD and Liquid AI&lt;/a&gt; on a warehouse robotics demo. Robotec.ai built a virtual warehouse where a simulated mobile manipulator could inspect for spills and blocked exits. The robot’s software, including Liquid AI’s vision-language model, ran on a physical mini PC powered by an AMD Ryzen AI processor.&lt;/p&gt;
+&lt;p&gt;“Joining AMD lets us bring our simulation stack and expertise to a far broader community of developers,” said Michal Niezgoda, co-founder and CEO of Robotec.ai.&lt;/p&gt;
+&lt;p&gt;AMD introduced its &lt;a href="https://www.therobotreport.com/amd-unveils-kria-module-real-time-control-unified-memory-robots/"&gt;Kria AI Robotics Developer Platform&lt;/a&gt; in July. Built around the Ryzen AI Embedded X100 processor, the platform combines AI acceleration with programmable hardware so developers can prototype tasks such as processing camera data and controlling motors in real time. AMD said it expected the platform to be generally available in the fourth quarter of 2026.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;h2&gt;AMD builds on World Labs acquisition&lt;/h2&gt;
+&lt;p&gt;The announcement comes three weeks after AMD closed its acquisition of World Labs, the AI research company co-founded by Fei-Fei Li. The all-stock deal was valued at about $8.2 billion when it was announced in September. Li joined AMD as executive vice president and chief scientist, reporting to CEO Lisa Su.&lt;/p&gt;
+&lt;p&gt;World Labs develops AI models that generate interactive 3D environments. In one demonstration, a developer used its Marble tool to turn Google Street View imagery into a virtual scene. The MuJoCo physics engine then simulated a Unitree G1 humanoid walking through it.&lt;/p&gt;
+&lt;p&gt;The two acquisitions expand AMD’s presence in robotics software, where rival chipmaker &lt;a href="http://www.therobotreport.com/tag/nvidia"&gt;NVIDIA&lt;/a&gt; already offers Isaac Sim for simulation and synthetic data generation, Isaac Lab for training robots, and Cosmos world models for augmenting training data. NVIDIA said earlier this year that World Labs was using Isaac Sim to validate its generative world models.&lt;/p&gt;
+&lt;p&gt;AMD has yet to announce plans to integrate Marble with Robotec.ai’s software. For robotics developers, the payoff would be a shorter path from creating a virtual test environment to seeing how their software performs on the hardware they plan to ship.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"&gt;AMD acquires robotics simulation developer Robotec.ai&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>Inside Motional’s road to driverless robotaxis with Uber</title>
+		<link>https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/</link>
+					<comments>https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/#respond</comments>
+		
+		<dc:creator>Brianna Wessling</dc:creator>
+		<pubDate>Mon, 07 Dec 2026 18:53:47 +0000</pubDate>
+				<category>Artificial Intelligence</category>
+		<category>Artificial Intelligence / Cognition</category>
+		<category>Automotive</category>
+		<category>Design / Development</category>
+		<category>Markets / Industries</category>
+		<category>News</category>
+		<category>Robots / Platforms</category>
+		<category>Self-Driving Vehicles</category>
+		<category>Motional</category>
+		<category>uber</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590417</guid>
+
+					<description>&lt;p&gt;Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"&gt;Inside Motional’s road to driverless robotaxis with Uber&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div id="attachment_590420" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured.jpg"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-590420" class="size-full wp-image-590420" src="https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured.jpg" alt="Motional's robotaxi driving at sunset in Las Vegas. " width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured-368x238.jpg 368w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590420" class="wp-caption-text"&gt;The IONIQ 5 robotaxi was co-developed by Motional and Hyundai Motor Group. | Source: Motional&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;Motional launched its first fully driverless commercial robotaxi service on Uber in Las Vegas. Motional said it has logged more than 1 million miles of autonomous driving in Las Vegas, including some with safety operators aboard.&lt;/p&gt;
+&lt;p&gt;Uber riders can now be matched with &lt;a href="https://www.therobotreport.com/tag/motional"&gt;Motional’s&lt;/a&gt; all-electric IONIQ 5 &lt;a href="https://www.therobotreport.com/category/robots-platforms/self-driving-vehicles/"&gt;robotaxis&lt;/a&gt; for trips between hundreds of destinations. The service covers designated casino pickup zones along the Strip, curbside locations downtown, and other shopping, dining, and entertainment destinations.&lt;/p&gt;
+&lt;p&gt;“Vegas is a great place for ride-hail service because there are so many tourists. A lot of people come to Vegas and don’t want to rent a car,” &lt;a href="https://www.therobotreport.com/motional-names-major-president-ceo-of-self-driving-car-business/"&gt;Laura Major&lt;/a&gt;, president and CEO of Motional, told &lt;em&gt;The Robot Report&lt;/em&gt;. “For us, it made a great starting point to focus on an urban area that has a lot of density, a lot of traffic, and pedestrians.”&lt;/p&gt;
+&lt;p&gt;Motional joins &lt;a href="https://www.therobotreport.com/tag/zoox"&gt;Zoox&lt;/a&gt; in offering fully driverless rides through Uber in Las Vegas. The Amazon subsidiary launched its public Las Vegas service through its own app in September 2025 and added its purpose-built robotaxis to Uber on Nov. 16, 2026.&lt;/p&gt;
+&lt;h2&gt;A four-year road to driverless service&lt;/h2&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Motional Driverless Robotaxis on Uber in Las Vegas" width="740" height="416" src="https://www.youtube.com/embed/fSGVcDM1qr0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Motional and Uber &lt;a href="https://www.therobotreport.com/motional-lyft-begin-autonomous-rides-in-las-vegas/"&gt;began offering supervised robotaxi rides&lt;/a&gt; to the public in Las Vegas in December 2022. Motional had targeted 2023 for its first fully driverless commercial passenger service in the city. In May 2024, the company announced it would pause commercial deployments and focus on developing its autonomous driving technology.&lt;/p&gt;
+&lt;p&gt;“We were running a supervised pilot previously, and we were building up to taking the safety driver out in that 2023 timeframe,” Major said. “We, at that point, made an active decision to actually pause the commercial activities and refocus on the technology because there were a tremendous amount of breakthroughs that were happening in the AI space.”&lt;/p&gt;
+&lt;p&gt;Major said advances in generative AI and large language models prompted Motional to rethink its autonomous driving architecture and adopt what she described as an &lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/"&gt;AI-first approach&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;“We saw a really big opportunity to move from something that could achieve an initial safe driverless capability to something that could set us up to not just get that first step done, but also have a path to a scalable and profitable solution,” Major said.&lt;/p&gt;
+&lt;p&gt;Motional and Uber resumed public robotaxi rides in Las Vegas in March 2026 with onboard safety drivers.&lt;/p&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Anticipating a Red-Light Runner for a Smoother, Safer Ride" width="740" height="416" src="https://www.youtube.com/embed/u0GJ-o__s7w?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2&gt;Why Motional is using Uber to reach riders&lt;/h2&gt;
+&lt;p&gt;Customers who request UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric within the service area may be matched with a Motional robotaxi at no extra charge. The &lt;a href="https://www.therobotreport.com/tag/uber"&gt;Uber&lt;/a&gt; app notifies riders of the match and lets them accept it or switch to a ride with a human driver. Riders can increase their chances of a match through the app’s Ride Preferences settings.&lt;/p&gt;
+&lt;p&gt;“We saw this opportunity to make an extraordinary ride available in a part of people’s ordinary lives,” Major said. “They just open the app that they’re using for ride-hail services. If our car can be matched to meet their needs, it’ll be matched.”&lt;/p&gt;
+&lt;p&gt;“We don’t want to just target early adopters and people who seek this out. We want to make this available to mainstream users and really have people who might not know what a robotaxi is get that experience of a safe and comfortable ride where they’re in control,” Major said.&lt;/p&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Patient and Seamless Lane Change in Action" width="740" height="416" src="https://www.youtube.com/embed/MUZb-j2MtZE?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2&gt;How do robotaxis earn public trust?&lt;/h2&gt;
+&lt;p&gt;Major said Motional’s safety case rests on three priorities. The company must follow responsible practices across the organization, including in design and testing, build a resilient vehicle architecture, and ensure the robotaxi drives competently.&lt;/p&gt;
+&lt;p&gt;According to Motional, independent assessor TÜV SÜD &lt;a href="https://motional.com/news/put-test-motional-completes-independent-and-partner-safety-reviews-advance-driverless" target="_blank" rel="noopener"&gt;confirmed the company’s safety&lt;/a&gt; case program conforms to the Automated Vehicle Safety Consortium’s Best Practice for Safety Case Assessment (AVSC-D-04-2025). TÜV SÜD also reviewed the structure of Motional’s driverless safety case and its supporting evidence. Motional conducted separate readiness reviews with Hyundai Motor Group, which co-developed the robotaxi, and with Uber, its ride-hailing partner.&lt;/p&gt;
+&lt;p&gt;“We feel that trust needs to be earned, so we really focus on that,” Major said. “That’s why we publish our safety framework white paper, why we share the TÜV SÜD assessment results, and why we work with them in the first place.”&lt;/p&gt;
+&lt;p&gt;When a robotaxi encounters an unusual situation, remote assistance staff can provide guidance or confirm a route, according to Motional’s safety framework. The onboard driving system controls steering and braking, handles collision avoidance, and can reject the guidance.&lt;/p&gt;
+&lt;p&gt;“We focus on not just creating a driverless capability, but really creating a driverless capability that achieves the safety standards and is set up to create a profitable service,” Major said.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"&gt;Inside Motional’s road to driverless robotaxis with Uber&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>How to choose the right perception for mobile robots</title>
 		<link>https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/</link>
 					<comments>https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/#respond</comments>
@@ -40,14 +150,14 @@
 					<description>&lt;p&gt;Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/"&gt;How to choose the right perception for mobile robots&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;div id="attachment_590422" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590422" class="size-full wp-image-590422" src="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg" alt="An image showing where the lidar on an automated forklift can detect objects. " width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-368x238.jpg 368w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590422" class="wp-caption-text"&gt;3D lidar can provide a greater range for large warehouses. | Source: Orbbec&lt;/p&gt;&lt;/div&gt;
+										<ns3:encoded>&lt;div id="attachment_590422" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590422" class="size-full wp-image-590422" src="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg" alt="An image showing where the lidar on an automated forklift can detect objects. " width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured-368x238.jpg 368w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590422" class="wp-caption-text"&gt;3D lidar can provide a greater range for large warehouses. | Source: Orbbec&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;Mobile robot perception is a system design decision. A warehouse vehicle traveling through open aisles needs different information from a robot approaching a charging dock or positioning a gripper. Range and field of view are part of that choice, alongside lighting, target surfaces, available computing resources, and the consequences of missed or incorrect measurements.&lt;/p&gt;
 &lt;p&gt;These operating conditions determine where 3D lidar, a depth camera, or a combination can offer the greatest practical value.&lt;/p&gt;
 &lt;h2&gt;Start with range and field of view&lt;/h2&gt;
 &lt;p&gt;For robots traveling across large warehouses or outdoor yards, a 3D &lt;a href="https://www.therobotreport.com/tag/lidar/" target="_blank" rel="noopener"&gt;lidar&lt;/a&gt; with sufficient range and angular resolution can provide early obstacle observations and broad coverage for localization. Many rotating units offer 360° horizontal coverage. Other architectures provide different coverage patterns. This matters when the robot’s speed, sensing and control latency, and braking distance require information well ahead of the vehicle. Use the detection range for the relevant target reflectivity and lighting conditions, rather than the headline maximum range.&lt;/p&gt;
 &lt;p&gt;A depth &lt;a href="https://www.therobotreport.com/category/technologies/cameras-imaging-vision/" target="_blank" rel="noopener"&gt;camera&lt;/a&gt; for robotics is often attractive for docking, pallet approach, grasping, and detection of small obstacles near the vehicle, where dense surface geometry helps distinguish shapes and estimate position. These uses depend on sufficient valid depth samples and acceptable uncertainty at the working distance. Check minimum range and vertical coverage as well: a camera mounted high on the chassis can leave nearby floor obstacles outside its view.&lt;/p&gt;
 &lt;p&gt;An autonomous mobile robot (&lt;a href="https://www.therobotreport.com/category/robots-platforms/amrs/" target="_blank" rel="noopener"&gt;AMR&lt;/a&gt;) already using a 2D navigation scanner may need additional coverage for raised forks, low debris, or objects outside the scan plane. A &lt;a href="https://www.orbbec.com/blog/integrated-3d-vision-systems/" target="_blank" rel="noopener"&gt;3D vision camera&lt;/a&gt; can fill that gap when its placement and usable depth range cover those objects. Size the coverage and point spacing around the smallest relevant obstacle and the required detection distance.&lt;/p&gt;
-&lt;p&gt;&lt;iframe title="Addverb × Orbbec | Smarter Warehouse Automation with Femto Bolt" width="740" height="416" src="https://www.youtube.com/embed/wV4jsmD52Kc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Addverb × Orbbec | Smarter Warehouse Automation with Femto Bolt" width="740" height="416" src="https://www.youtube.com/embed/wV4jsmD52Kc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;h2&gt;Account for light, surfaces, and weather&lt;/h2&gt;
 &lt;p&gt;Sunlight changes optical sensing conditions. Strong ambient infrared reduces projected-pattern contrast in structured-light systems and increases the background signal seen by time-of-flight (ToF) receivers. As the useful return becomes harder to distinguish, effective range can shrink and depth noise can rise; saturation can produce missing measurements. This is important for robots working at open loading docks or moving between indoor and outdoor areas.&lt;/p&gt;
 &lt;p&gt;For active stereo, sunlight reduces the contribution of projected texture. Natural scene texture can still support matching, while low-texture targets may lose valid depth. Passive stereo avoids dependence on a projector but remains affected by glare, overexposure, and insufficient contrast. Good daylight can improve its images; bright sun and deep shadow in the same view can challenge exposure and dynamic range.&lt;/p&gt;
@@ -56,7 +166,7 @@
 &lt;hr /&gt;
 
 &lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
 
 &lt;hr /&gt;
 &lt;h2&gt;Size, power, and the host compute budget&lt;/h2&gt;
@@ -778,134 +888,6 @@
 					
 					<ns4:commentRss>https://www.therobotreport.com/china-imposes-export-controls-on-robotics/feed/</ns4:commentRss>
 			<ns5:comments>1</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Why humanoids need more than position feedback</title>
-		<link>https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/</link>
-					<comments>https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/#respond</comments>
-		
-		<dc:creator>Kyle R. Stone</dc:creator>
-		<pubDate>Mon, 30 Nov 2026 18:22:07 +0000</pubDate>
-				<category>Humanoids</category>
-		<category>News</category>
-		<category>Robots / Platforms</category>
-		<category>Sensors / Sensing Systems</category>
-		<category>Technologies</category>
-		<category>Texas Instruments</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590311</guid>
-
-					<description>&lt;p&gt;Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/"&gt;Why humanoids need more than position feedback&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div id="attachment_590313" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590313" class="size-full wp-image-590313" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured.jpg" alt="A diagram of a humanoid robot with arrows pointing to the elbows, wrists, knees, and ankles, the typical placements for FaT sensors. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured-368x238.jpg 368w" sizes="auto, (max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590313" class="wp-caption-text"&gt;Typical torque and force sensor placement in a humanoid robot. | Source: Texas Instruments&lt;/p&gt;&lt;/div&gt;
-&lt;p data-pm-slice="1 1 []"&gt;When a humanoid lifts an unfamiliar object, steps onto uneven terrain, or physically interacts with a human, knowing the position of its joints isn&amp;#8217;t enough. The robot also needs to understand the forces acting on its body and respond accordingly.&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;Direct force and torque sensing can help &lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/"&gt;humanoids&lt;/a&gt; detect external loads, adapt to shifting payloads, and maintain balance. It can also support functional safety measures, such as power and force limiting, addressed by standards including &lt;a href="https://webstore.ansi.org/standards/iso/iso13849ansib1126functional?ad_acct=0000&amp;amp;gad_source=1&amp;amp;gad_campaignid=22318459439&amp;amp;gbraid=0AAAAAD_gXFXEnBJ3MKXJjQhmHU-GOhvTw&amp;amp;gclid=Cj0KCQiA_P_XBhDvARIsALHjSUUPt-hVdAsrsDr_j9PlI8hAbtJao8N8L4k-xQh-3_v4TCiO4b68Q2EaApaiEALw_wcB" target="_blank" rel="noopener"&gt;ISO 13849&lt;/a&gt; and &lt;a href="https://www.iso.org/standard/62996.html" target="_blank" rel="noopener"&gt;ISO/TS 15066&lt;/a&gt;.&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;For humanoid developers, the challenge is accurately measuring these forces and integrating that feedback into real-time control systems. Traditional position feedback alone cannot account for unpredictable physical interactions, making joint-specific force sensing an important design consideration.&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;Why position feedback falls short&lt;/b&gt;&lt;/h2&gt;
-&lt;p class="p1"&gt;Position feedback sensors provide valuable state feedback, but they’re usually blind to external mechanical loads. When lifting an unmodeled payload, the center-of-mass shift alters torque across the kinematic chain (shoulder, elbow, wrist). Without direct force feedback, rotor inertia and gearbox friction (especially in high-ratio planetary or strain-wave drives) obscure external loads. This could result in current-based estimation that’s too sluggish or imprecise for fast impedance adjustment.&lt;/p&gt;
-&lt;p class="p1"&gt;In bipedal locomotion, ground reaction forces fluctuate on submillisecond timescales. When stepping onto uneven terrain or encountering unexpected obstacles, the real-time controller needs to be able to detect contact forces within a few hundred microseconds to adjust balance loops. Direct force and torque sensing provides direct, unfiltered measurement of the actual mechanical load.&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;How to measure microvolt-level strain signals&lt;/b&gt;&lt;/h2&gt;
-&lt;div id="attachment_590314" style="width: 696px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590314" class="size-full wp-image-590314" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3.jpg" alt="A diagram of a Wheatstone bridge. " width="686" height="723" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3.jpg 686w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3-285x300.jpg 285w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3-142x150.jpg 142w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_3-226x238.jpg 226w" sizes="auto, (max-width: 686px) 100vw, 686px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590314" class="wp-caption-text"&gt;An example of a Wheatstone bridge. | Source: Texas Instruments&lt;/p&gt;&lt;/div&gt;
-&lt;p class="p1"&gt;Resistive and silicon-based strain gauges are a common way for measuring mechanical load. These strain sensors attach directly to a mechanical structure and slightly change resistance as the structure bends, stretches, compresses, or twists under various loads. Arranged in a Wheatstone bridge, these mechanical deformations translate into differential output voltages.&lt;/p&gt;
-&lt;p class="p1"&gt;Full-scale bridge outputs are typically in the low millivolt range. Depending on gauge sensitivity, excitation voltage and applied load, signals can range from a few microvolts at low loads to several millivolts at full scale. This wide dynamic range puts rigorous demands on the precision analog front end (AFE) and its feature set.&lt;/p&gt;
-&lt;p class="p1"&gt;Error sources such as input-referred noise, voltage offset, gain error and thermal drift can quickly corrupt load calculations. The various components in the analog signal chain (for example, the amplifier, reference, power supply stability, and ADC) can also affect the accuracy of the signal chain. Designing reliable electrical torque and force feedback loops requires high-resolution (24-bit) delta-sigma precision analog-to-digital converters (ADCs) paired with chopped or auto-zeroed front ends that offer high common-mode rejection and sub-microvolt offset drift over operating temperature&lt;b&gt;.&lt;/b&gt;&lt;b&gt;&lt;/b&gt;&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;Closing the real-time torque loop&lt;/b&gt;&lt;/h2&gt;
-&lt;p class="p1"&gt;Integrating force feedback into inner current and velocity loops enables active compliance. The signal chain digitizes strain measurements at high bandwidth, allowing real-time microcontrollers to modulate pulse-width modulation (PWM) drive stages dynamically.&lt;/p&gt;
-&lt;p class="p1"&gt;In robotic manipulation, position feedback confirms that an &lt;a href="https://www.therobotreport.com/category/technologies/grippers-end-effectors/" target="_blank" rel="noopener"&gt;end effector&lt;/a&gt; has reached a target coordinate, but force sensing dictates dynamic grasp stability when maintaining margins across variable friction surfaces without overloading contact interfaces. The controller increases motor torque until reaching a programmed force threshold, modulating drive effort dynamically as external loads fluctuate. The same closed-loop impedance control stabilizes bipedal locomotion over shifting terrain.&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;Sensing needs across humanoid joints&lt;/b&gt;&lt;/h2&gt;
-&lt;p class="p1"&gt;Sensing requirements vary across the joints in a humanoid. Hands and fingers need to detect very small force changes across a large array to reliably handle delicate objects without dropping or damaging them, which requires different sensing methodologies, such as capacitive- or magnetic-based tactile arrays.&lt;/p&gt;
-&lt;p class="p1"&gt;At the wrist, elbow and shoulder, the forces can be larger and can quickly change as the robot lifts or moves an object. The hips and knees need to handle much higher loads because they support the robot’s weight, plus any additional weight that might be added, while also controlling balance and movement. Force measurements taken at the feet of the robot can help determine how weight is distributed, and whether the robot has stable contact with the ground.&lt;/p&gt;
-&lt;p class="p1"&gt;Some applications also require torque and force measurements in multiple directions. Multiaxis force-and-torque sensors measure forces in the X, Y and Z directions, along with rotational moments around each axis. This gives the controller a full six degrees of freedom of force/torque vector at the joint or end effector.&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;Understanding simultaneous vs. multiplexed sampling AFEs&lt;/b&gt;&lt;/h2&gt;
-&lt;p class="p1"&gt;Multiaxis sensing introduces strict phase-alignment requirements. If sensor channels are multiplexed sequentially through a single ADC, time skew between axis conversions can distort the computed force vector during rapid motion.&lt;/p&gt;
-&lt;p class="p1"&gt;Simultaneous-sampling ADCs resolve this by capturing all measurement channels on a shared conversion clock, eliminating interchannel phase delay and preserving vector calculation accuracy in six-axis load cells. In space-constrained single-axis actuators or distributed sensor pods with lower dynamic bandwidth requirements, multiplexed ADCs with integrated programmable gain amplifiers (PGAs) and internal references offer higher channel density and smaller footprint. System architects must balance bandwidth (with signal bandwidths in the 10kHz to 30 kHz range Nyquist theory says sampling rate should be at twice the signal bandwidth) and phase synchronization against board space and component count.&lt;/p&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;Using ratiometric measurement&lt;/b&gt;&lt;/h2&gt;
-&lt;p class="p1"&gt;Output from Wheatstone bridges scale proportionally with excitation voltage, so any instability or drift in the bridge supply would directly create a measurement error.&lt;/p&gt;
-&lt;p class="p1"&gt;Designers can use a ratiometric measurement architecture (Figure 3) to help eliminate this error source by deriving the ADC reference voltage directly from the bridge excitation supply. When excitation voltage fluctuates, the sensor output and ADC reference shift in exact proportion, causing supply variations to cancel out of the conversion result. While designers still need to manage sensor thermal drift, mechanical hysteresis and lead resistance, ratiometric conversion reduces error from supply instability without requiring ultraprecise, high-cost discrete voltage references.&lt;/p&gt;
-&lt;div id="attachment_590315" style="width: 2570px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-scaled.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590315" class="size-full wp-image-590315" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-scaled.jpg" alt="A diagram showing single-channel ratiometric foil strain gauge configuration with an ADC.&amp;nbsp;" width="2560" height="1846" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-scaled.jpg 2560w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-300x216.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-1024x738.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-150x108.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-768x554.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-1536x1107.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-2048x1477.jpg 2048w, https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-article_2-330x238.jpg 330w" sizes="auto, (max-width: 2560px) 100vw, 2560px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590315" class="wp-caption-text"&gt;Single-channel ratiometric foil strain gauge configuration with an ADC.&amp;nbsp;| Source: Texas Instruments&lt;/p&gt;&lt;/div&gt;
-&lt;h2 class="p1"&gt;&lt;b&gt;The value of force sensing in humanoids&lt;/b&gt;&lt;/h2&gt;
-&lt;p data-pm-slice="1 1 []"&gt;Humanoid developers should consider force and torque sensing requirements early in the design process. Different joints and applications will require different levels of sensitivity, accuracy, and responsiveness, influencing everything from actuator design to control system architecture.&lt;/p&gt;
-&lt;p&gt;Understanding these requirements can help developers determine where direct force and torque sensing offers the greatest benefit while balancing system-level considerations such as cost, weight, power consumption, and mechanical complexity.&lt;/p&gt;
-&lt;p&gt;Ultimately, a humanoid&amp;#8217;s ability to operate in unstructured environments depends not only on how precisely it can move, but also on how accurately it can measure and respond to the forces it encounters.&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023.jpg"&gt;&lt;img loading="lazy" decoding="async" class="wp-image-590312 size-thumbnail alignleft" src="https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-120x150.jpg" alt="Kyle Stone." width="120" height="150" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-120x150.jpg 120w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-240x300.jpg 240w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-819x1024.jpg 819w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-768x960.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-1229x1536.jpg 1229w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023-190x238.jpg 190w, https://www.therobotreport.com/wp-content/uploads/2026/11/Head_Shot_6_26_2023.jpg 1638w" sizes="auto, (max-width: 120px) 100vw, 120px" /&gt;&lt;/a&gt;About the Author&lt;/h3&gt;
-&lt;p&gt;Kyle R. Stone is a product marketing manager at &lt;a href="https://www.therobotreport.com/tag/texas-instruments/" target="_blank" rel="noopener"&gt;Texas Instruments&lt;/a&gt;, where he focuses on precision analog-to-digital converters (ADCs). He has extensive experience working with a broad range of sensor technologies and signal chain architectures, including current sensors, magnetic sensors, temperature sensors, and ultra-precision ADCs. His work centers on enabling accurate analog-to-digital conversion for applications requiring precise measurement, monitoring, and control across diverse sensor interfaces.&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/"&gt;Why humanoids need more than position feedback&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Can robots help America build nuclear reactors faster?</title>
-		<link>https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/</link>
-					<comments>https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/#respond</comments>
-		
-		<dc:creator>Brianna Wessling</dc:creator>
-		<pubDate>Mon, 30 Nov 2026 17:35:20 +0000</pubDate>
-				<category>Arms / Manipulators</category>
-		<category>Artificial Intelligence</category>
-		<category>Artificial Intelligence / Cognition</category>
-		<category>Design / Development</category>
-		<category>Energy / Solar / Renewables</category>
-		<category>Industrial Robots</category>
-		<category>Markets / Industries</category>
-		<category>News</category>
-		<category>Oil and Gas</category>
-		<category>Robots / Platforms</category>
-		<category>Technologies</category>
-		<category>Everstar</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590366</guid>
-
-					<description>&lt;p&gt;The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/"&gt;Can robots help America build nuclear reactors faster?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div id="attachment_590367" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590367" class="size-full wp-image-590367" src="https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured.jpg" alt="A mockup of a Titan factory from Everstar. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured-368x238.jpg 368w" sizes="auto, (max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590367" class="wp-caption-text"&gt;Everstar&amp;#8217;s Titan project aims to build an AI and robotic-powered forge for building nuclear reactors. | Source: Everstar&lt;/p&gt;&lt;/div&gt;
-&lt;p&gt;In the U.S., it can take longer than a decade to build a new nuclear reactor. In China, the same work can be done in just five or six years. The disparity in construction timelines is reflected in the number of reactors built. Since 2013, the U.S. has built just two nuclear reactors, while China has built 13.&lt;/p&gt;
-&lt;p&gt;So, how can the U.S. accelerate nuclear reactor construction to stay competitive and keep up with rising &lt;a href="https://www.therobotreport.com/category/markets-industries/energy-solar-renewables/" target="_blank" rel="noopener"&gt;energy&lt;/a&gt; demand from data centers? Kevin Kong, CEO and founder of Everstar, said the answer lies in robotics and &lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noopener"&gt;AI&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;“China showed that American nuclear reactors can become stupid cheap with the right focus and discipline and state-level execution. What was a very big problem for them initially, now they’ve gotten down to a straightforward construction timeline done in $2.5 billion per reactor. If you copy that to America, it’s cheaper than natural gas and coal,” Kong told&amp;nbsp;&lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;. “To make things that are competitive with Chinese labor effective here in America, it takes a lot of robotics and automation.&amp;#8221;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Founded in 2024, &lt;a href="https://everstar.ai/" target="_blank" rel="noopener"&gt;Everstar&lt;/a&gt; has two primary offerings. The first is Gordian, a neural architecture designed to shorten regulatory timelines for nuclear projects. The company is also developing Titan, a nuclear manufacturing initiative that leverages robotics, sensor integration, and computer vision.&amp;nbsp;&lt;/p&gt;
-&lt;h2&gt;2 of the biggest challenges with nuclear manufacturing&lt;/h2&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="Gordian Anvil: Robo-welding - Autonomous Manufacturing" width="740" height="416" src="https://www.youtube.com/embed/bpi052o-anc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;p&gt;Kong said there are currently two primary challenges facing nuclear manufacturing in the U.S.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;“One, we’re talking about very large parts. Nuclear reactors are often bigger than a school bus,” Kong said. “When you start looking at parts that are larger than a car, you start having to move more dynamically.”&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;Unlike on an automotive production line where a robot might repeat the same pick-and-place motion thousands of times, handling large nuclear components requires more dynamic, coordinated movements.&lt;/p&gt;
-&lt;p&gt;“You need to have robots collaboratively work together in a much more dynamic setting. Welding becomes a bigger challenge because it’s not fixed, small, rotary motions,&amp;#8221; Kong said. &amp;#8220;Now, it&amp;#8217;s deformations across a much larger plane. You need to do things and jump on top of parts like humans can, so things get very interesting and hard to automate in the heavy industry setting.”&lt;/p&gt;
-&lt;p&gt;The second challenge in nuclear is meeting the nuclear industry&amp;#8217;s strict safety standards. “If you screw [nuclear] up, it’s civilizational-level mistakes and the entire industry could be held back by decades,” Kong said.&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;To help address the regulatory challenges, Everstar developed Gordian. The reasoning model can sift through millions of documents to help nuclear reactor developers navigate the regulatory approval process.&lt;/p&gt;
-&lt;h2&gt;What does it take to weld school-bus sized parts?&lt;/h2&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="Fastest Nuclear Fab Ever: Robo-welding AP1000 CA-03 Structural Module (Timelapse)" width="740" height="416" src="https://www.youtube.com/embed/w-CXEpdl5c4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;Kong pointed out that ultra-large forges, which produce critical components for nuclear reactors, currently operate only in Japan and South Korea. This means the U.S. is limited by the number of components, such as reactor pressure vessels and steam generators, that these facilities can produce each year. Kong said robotics can make these forges easier to establish and operate, eventually enabling domestic production.&lt;/p&gt;
-&lt;p&gt;“We need to weld consistently. We need to perform the highest grade welds and make them stand up to any tolerance of heat pressures, whatever logistical scenario that might come up,&amp;#8221; he said. &amp;#8220;We need to consistently build high quality products. You cannot do that in an industry that’s starved of skilled welders, and we’re starved of skilled welders in every industry right now.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;The nuclear industry is struggling to attract skilled welders. To perform these welds, Everstar currently relies primarily on third-party robotics suppliers for its robot arms.&lt;/p&gt;
-&lt;p&gt;“There’s enough problems for us to solve, we don’t want to invent new problems,” Kong said. “We need to develop our own hardware for additional degrees of freedom. We can get big arms, that’s no problem, but we need those big arms to reach a little higher. It can’t just reach six feet up; it’s got to reach 10-12 feet up. Now you need another base that can adjust hydraulically up and down.”&lt;/p&gt;
-&lt;p&gt;Everstar is developing hardware in-house to provide these additional degrees of freedom, including rails, overhead cranes, vertical cranes, and hydraulic positioners.&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;h2&gt;Early customer deployments&lt;/h2&gt;
-&lt;p&gt;Kong said Everstar has started to gain traction with customers.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;“Our first customer is a nuclear fabricator. We are working with a paying customer to develop what is a lighter nuclear fabrication [application]. It’s not heavy-duty reactors or very thick plates with the most stringent quality standards. That’s not where we start. We do the crawl, walk, run, and fly versions of this,” Kong said. “The crawl version is we are building a nuclear waste container box.”&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Everstar is working with the U.S. Department of Energy (DOE) to manufacture nuclear waste container boxes. Kong said the application is not safety-critical and does not involve working on a live reactor, making it an ideal starting point for the company.&lt;/p&gt;
-&lt;p data-pm-slice="1 1 []"&gt;Everstar is also taking on complex welding applications in other industries.&lt;/p&gt;
-&lt;p&gt;“We’re doing process pipes for a fabricator in the South, and similar pipes for oil and gas,&amp;#8221; Kong said. &amp;#8220;These are the next step up, where it’s going to be used in real scenarios.&amp;#8221;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/"&gt;Can robots help America build nuclear reactors faster?&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
 		
 		
 			</item>
