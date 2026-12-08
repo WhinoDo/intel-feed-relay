@@ -4,7 +4,180 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-08T09:41:23Z</ns0:updated>
+  <ns0:updated>2026-12-08T16:45:47Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15" />
+    <ns0:title>
+        feat(ci): publish the CPU/GPU images on the Hub and cache CI image bu…
+    </ns0:title>
+    <ns0:updated>2026-12-08T16:45:47Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(ci): publish the CPU/GPU images on the Hub and cache CI image builds there (#5618)
+
+* ci: pilot HF registry build caching for simulation benchmarks
+
+* docs: clarify container opt-in and credential requirements
+
+* ci: allow a dedicated HF registry cache credential
+
+* ci(benchmark): cache simulator and policy builds in the Hub container registry, drop the pilot setup
+
+* ci: build GPU test images on the test runner, publish cpu/gpu images to the Hub with inline cache, log in with trusted publishers
+
+* tmp: let this branch write the benchmark cache (revert before merge)
+
+* feat(ci): publish release images as cr.hf.co/lerobot/lerobot:&amp;lt;version&amp;gt;-cpu and -gpu
+
+* Revert the temporary benchmark cache write from this branch
+
+* tmp: publish only to the Hub container registry from this branch (revert before merge)
+
+* fix(ci): pass CI and GITHUB_ACTIONS to the GPU test container
+
+* Revert the temporary Hub-only publish from this branch
+
+* ci: tag the Hub images nightly-&amp;lt;variant&amp;gt;, latest-&amp;lt;variant&amp;gt; and &amp;lt;version&amp;gt;-&amp;lt;variant&amp;gt;
+
+* ci: mention the latest tags in the release job comment
+
+* ci: simplify the Hub image tags and the GPU test container
+
+* ci: publish only the nightly to lerobot-images, log out of the registry and clean up the GPU test container&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/5a1a303a91d7cddc81cbd0f1ba5a3fdc0ddfc6d4</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/5a1a303a91d7cddc81cbd0f1ba5a3fdc0ddfc6d4" />
+    <ns0:title>
+        fix(deps): raise the Requests minimum to 2.32.5 (#5652)
+    </ns0:title>
+    <ns0:updated>2026-12-08T16:25:42Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(deps): raise the Requests minimum to 2.32.5 (#5652)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/c3aea914c5c510352a6551104bf3835527fdbe22</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/c3aea914c5c510352a6551104bf3835527fdbe22" />
+    <ns0:title>
+        chore(deps): support pandas 3.1 (#5656)
+    </ns0:title>
+    <ns0:updated>2026-12-08T16:03:18Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): support pandas 3.1 (#5656)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/5ed2c594db79478bfd4d97caf85b3f85df24cb81</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/5ed2c594db79478bfd4d97caf85b3f85df24cb81" />
+    <ns0:title>
+        chore(deps): allow OpenAI Python SDK 3 (#5655)
+    </ns0:title>
+    <ns0:updated>2026-12-08T14:59:43Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): allow OpenAI Python SDK 3 (#5655)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/bf60b035accbc9e6fc4a733aa135770e02e06dfd</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/bf60b035accbc9e6fc4a733aa135770e02e06dfd" />
+    <ns0:title>
+        chore(deps): update Rerun and Foxglove SDK bounds (#5654)
+    </ns0:title>
+    <ns0:updated>2026-12-08T14:59:20Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): update Rerun and Foxglove SDK bounds (#5654)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/bf561eab0481484b1ebcd25d2012a0d8059594f0</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/bf561eab0481484b1ebcd25d2012a0d8059594f0" />
+    <ns0:title>
+        fix(fastwam): mask padded video frames in the training loss (#5632)
+    </ns0:title>
+    <ns0:updated>2026-12-08T12:57:08Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/45922320?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hiteshK03</ns0:name>
+      <ns0:uri>https://github.com/hiteshK03</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(fastwam): mask padded video frames in the training loss (#5632)
+
+Delta-timestamp loading pads the camera frames past the end of an
+episode and flags them in `observation.images.&amp;lt;camera&amp;gt;_is_pad`, but
+`FastWAMPolicy` stacked the cameras into the video without passing the
+flags on, so the video loss was also computed on the padded frames. The
+core model already accepts a per-frame `image_is_pad` and drops fully
+padded latent steps from the video loss; the policy now builds it from
+the cameras&amp;#39; flags when it stacks the video (unless the batch already
+has one).
+
+Signed-off-by: Hitesh Kandala &amp;lt;45922320+hiteshK03@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/8be1b36536059d989a59d72fea78c96158cad2ce</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8be1b36536059d989a59d72fea78c96158cad2ce" />
+    <ns0:title>
+        chore(deps): widen dependency compatibility ranges (#5642)
+    </ns0:title>
+    <ns0:updated>2026-12-08T11:43:50Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): widen dependency compatibility ranges (#5642)
+
+* chore(deps): raise five dependency ceilings
+
+* chore(deps): widen OpenCV and NumPy compatibility&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/552fdaabccca072a12204a12fa245a4e3ee14a5e</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/552fdaabccca072a12204a12fa245a4e3ee14a5e" />
+    <ns0:title>
+        chore(robots): purge reachy2 (#5651)
+    </ns0:title>
+    <ns0:updated>2026-12-08T10:52:17Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(robots): purge reachy2 (#5651)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/94d823a06f649a2164ec5e9722385043aa579cdf</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/94d823a06f649a2164ec5e9722385043aa579cdf" />
@@ -987,340 +1160,6 @@ Co-authored-by: Yida Weng &amp;lt;84164537+YidaWeng@users.noreply.github.com&amp
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): bump rerun-sdk to &amp;gt;=0.38.1,&amp;lt;0.45.0 (#5294)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/f27279a502a60a7b8f45809aed7d60af55cd5361</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/f27279a502a60a7b8f45809aed7d60af55cd5361" />
-    <ns0:title>
-        ci(benchmark): cache the simulator base stage, build the policy image…
-    </ns0:title>
-    <ns0:updated>2026-12-01T16:54:52Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;ci(benchmark): cache the simulator base stage, build the policy image once and load images with zstd (#5530)
-
-* ci(benchmark): cache the simulator base stage
-
-* ci(benchmark): build the policy image once and load images with zstd
-
-* docs(benchmark): drop the BuildKit cache note&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/5bd973b672f8c0635596db5516b62661c744f53e</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/5bd973b672f8c0635596db5516b62661c744f53e" />
-    <ns0:title>
-        fix(policies): fineart FAST byte alphabet, gaussian_actor kwargs, vla…
-    </ns0:title>
-    <ns0:updated>2026-12-01T15:56:03Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/138571049?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>pkooij</ns0:name>
-      <ns0:uri>https://github.com/pkooij</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(policies): fineart FAST byte alphabet, gaussian_actor kwargs, vla_jepa padding masks (#5583)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/b8869a0b230370b168a11afaeafb4264dd34c6fd</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b8869a0b230370b168a11afaeafb4264dd34c6fd" />
-    <ns0:title>
-        refactor(rewards): expose typed semantic prediction APIs (#4553)
-    </ns0:title>
-    <ns0:updated>2026-12-01T15:23:26Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/13318497?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>s1lent4gnt</ns0:name>
-      <ns0:uri>https://github.com/s1lent4gnt</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(rewards): expose typed semantic prediction APIs (#4553)
-
-* refactor(rewards): expose typed semantic prediction APIs
-
-- add capability protocols and typed progress predictions
-- migrate RoboMeter, SARM, TOPReward, and classifier consumers
-- move thresholding and output selection to callers
-- add validation, parity coverage, and API documentation
-
-* fix(rewards): guard optional dataset scoring imports
-
-* fix(rewards): isolate legacy scoring dependencies
-
-* refactor(rewards): minimize native API migration and use explicit errors
-
-- replace runtime assertions with explicit typed exceptions
-- preserve SARM inference comments and established variable names
-- keep legacy SARM NumPy compatibility through predict_progress
-- restore no_grad behavior for RoboMeter and TOPReward
-- clarify capability contracts and reward-model migration docs
-
-* fix(rewards): repair SARM docs and remove pandas dependency
-
-- close the programmatic inference code block correctly
-- keep SARM parquet generation Arrow-native
-- preserve deterministic ordering and summary statistics
-
-* refactor(rewards): remove implicit eval and no-grad from prediction APIs
-
-* refactor(rewards): name the shared prediction module after what it holds and drop the unused protocol
-
-* refactor(rewards): tidy RoboMeter&amp;#39;s prediction docs and its RA-BC script&amp;#39;s dependency guards
-
-* refactor(rewards): use the AGENTS.md dependency guards in SARM&amp;#39;s RA-BC script
-
-Drop the None fallbacks, the _require_dataset_dependencies() helper and the ImportError checks that can&amp;#39;t fire; call require_package() where datasets, av and pyarrow are used, as in RoboMeter&amp;#39;s script.
-
-* refactor(rewards): drop TOPReward&amp;#39;s unreleased success_threshold and tidy its loading and RA-BC script
-
-TOPReward isn&amp;#39;t in any release yet, so remove the success_threshold field that compute_log_probability() ignores, along with the script&amp;#39;s threshold, its tests and docs; the default was -inf, so the script&amp;#39;s output is unchanged. Drop the second config.json download in from_pretrained(), which the config loader already does, use the AGENTS.md dependency guards in the RA-BC script, mark its end-to-end test as dataset, and write compute_log_probability()&amp;#39;s docstring in LeRobot&amp;#39;s format.
-
-* refactor(rewards): tidy TOPReward&amp;#39;s loading and RA-BC script
-
-* refactor(rewards): type and document the classifier&amp;#39;s predict_reward()
-
-* refactor(train): reword the zero-shot reward model training error
-
-* refactor(rewards): put loading first in the reward model card and fill in its repo id
-
-* docs(rewards): fix RoboMeter&amp;#39;s code fences and tidy the reward docs
-
-* test(rewards): tidy the reward model tests
-
-* refactor(rewards): drop the reward models&amp;#39; compatibility fields and methods
-
-* revert(rewards): keep the reward models&amp;#39; compatibility fields and methods
-
-* fix(rewards): keep TOPReward&amp;#39;s video prompts and one-frame clips working on transformers 5.22
-
-* fix(rewards): make compute_reward() raise an error naming each model&amp;#39;s own method
-
-* fix(rewards): raise when a config sets RoboMeter&amp;#39;s reward_output to success or a finite TOPReward success_threshold
-
-* fix(rewards): deprecate SARM&amp;#39;s calculate_rewards() in favor of predict_progress()
-
-* refactor(rewards): standardize prediction methods and output types
-
-* docs(rewards): disable autograd in inference examples
-
-* refactor(robometer): remove obsolete reward output option
-
-* refactor(robometer): remove unused success threshold
-
-* refactor(rewards): remove outdated inference mode instructions from predict_progress()
-
-* refactor(topreward): remove obsolete success threshold
-
-* fix(rewards): handle config overrides during model loading
-
-* fix(topreward): preserve video metadata during preprocessing
-
-* refactor(tests): enhance progress assertions and add gradient checks in reward tests
-
-* fix(rewards): document the prediction contract and fix SARM inference examples
-
-- Document what `ProgressOutput.progress[:, t]` means and that choosing
-  which frames to read is model-specific.
-- State that prediction inputs must be on the model&amp;#39;s device, fix the
-  RoboMeter docs example accordingly, and move SARM `lengths` to the
-  video&amp;#39;s device.
-- Put the SARM preprocessor in eval mode in the docs and model card
-  snippets, so inference does not apply rewind or language perturbation.
-- Rewrite the SARM `predict_progress` docstring in the repository style and
-  add missing `Raises:` sections.
-
-* fix(rewards): guard SARM&amp;#39;s matplotlib import and address review
-
-- Import matplotlib in SARM&amp;#39;s RA-BC script only when it plots, so its test
-  runs without matplotlib.
-- Use relative imports inside the RoboMeter and TOPReward packages.
-- Move local test imports to the top and merge TOPReward&amp;#39;s missing-input
-  tests into one parametrized test.&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/8820392c89da7be526654201500568f42f477431</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8820392c89da7be526654201500568f42f477431" />
-    <ns0:title>
-        feat(teleop): control mobile bases with optional leader arms (#4941)
-    </ns0:title>
-    <ns0:updated>2026-12-01T14:44:17Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/60154720?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>cetiennec</ns0:name>
-      <ns0:uri>https://github.com/cetiennec</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(teleop): control mobile bases with optional leader arms (#4941)
-
-* feat(teleop): deliver robot observations before actions
-
-* docs(teleop): shorten observation hook docstring
-
-* docs(teleop): remove redundant G1 observation comments
-
-* refactor(teleop): pass observations directly into get_action
-
-* feat(teleop): support mobile base control with optional leader arms
-
-* fix(teleop): generalize mobile setup and preserve keyboard speed
-
-* refactor(teleop): make mobile composition a standard teleoperator
-
-* refactor(teleop): prototype generic device composition and action processors
-
-* docs(teleop): keep mobile setup guidance focused
-
-* refactor(teleop): trim duplicate tests and simplify LeKiwi example
-
-* docs(teleop): trim redundant implementation comments
-
-* docs(teleop): explain device and processor architecture
-
-* refactor(teleop): trim mobile base teleop to its essentials
-
-- Drop the get_action(observation=...) API change; it moves back to its own PR.
-  G1 keeps its send_feedback(obs) path.
-- Reset the teleop pipeline when teleop takes over from the policy in rollout,
-  so held joints re-latch where the policy left them.
-- Reduce CompositeTeleoperator to prefixing, merging, lifecycle and feedback routing.
-- Simplify joint holding and drop the hold_uncommanded flag.
-- Remove LeKiwi&amp;#39;s unused keyboard mapping (teleop_keys, speed levels).
-- Trim docs, the LeKiwi example and tests.
-
-* feat(teleop): support AZERTY and QWERTZ base controls
-
-* fix(teleop): register LeKiwi in mobile CLIs and tighten tests
-
-* refactor(teleop): define a shared base mapping interface
-
-* fix(teleop): register keyboard inputs in recording and rollout
-
-* refactor(teleop): configure composite devices through the existing CLI
-
-* fix(record): reserve keyboard teleoperation keys
-
-* docs: explain mobile robot integration and composite teleoperation
-
-* fix(tests): accept reserved keys in simulation recording listener
-
-* refactor(teleop): clarify input mapping and composite config names
-
-* refactor(teleop): resolve mobile composition before processor setup
-
-* fix(teleop): clean up partial bimanual connections
-
-* fix(teleop): preserve connections on repeated composite connect
-
----------
-
-Signed-off-by: Etienne Chassaing &amp;lt;60154720+cetiennec@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/aa2cdaeffedf0919f8a9e3ca26fa21d5fdbb3cea</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/aa2cdaeffedf0919f8a9e3ca26fa21d5fdbb3cea" />
-    <ns0:title>
-        feat(envhub): serve a repository from its own simulator image (#5508)
-    </ns0:title>
-    <ns0:updated>2026-11-30T14:39:04Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(envhub): serve a repository from its own simulator image (#5508)
-
-* feat(envhub): serve a repository from its own simulator image
-
-* fix(envhub): keep a simulator image&amp;#39;s installed packages when adding the server
-
-* fix(envhub): preserve custom image execution context
-
-* fix(envhub): keep in-tree server pins, ranges only for a repository&amp;#39;s image
-
-* test(envhub): check the server&amp;#39;s requirement ranges hold its pins
-
-* ci(envhub): build the server on a repository&amp;#39;s own image&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/712d75a8ae62b1ddb9219992ad10c118241eb13a</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/712d75a8ae62b1ddb9219992ad10c118241eb13a" />
-    <ns0:title>
-        feat(sim): sim_settings per suite, with features declared up front (#…
-    </ns0:title>
-    <ns0:updated>2026-11-27T15:53:00Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(sim): sim_settings per suite, with features declared up front (#5513)
-
-* feat(sim): resolve sim_settings per suite and let suites declare their features
-
-* fix(sim): describe each served suite with its own settings and check every suite where its env is created
-
-* refactor(envs): remove EnvConfig.sim_config
-
-* refactor(sim): LocalVectorEnv takes SimSettings, the server uses its config.sim
-
-* refactor(sim): SimConfig.resolve takes SimSettings, which reads a missing task as every task&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/3a42b4af3f36a239b1b327388f62eb36f8c6ce75</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3a42b4af3f36a239b1b327388f62eb36f8c6ce75" />
-    <ns0:title>
-        fix(envhub): pass --env.task to the repository in-process, as the ser…
-    </ns0:title>
-    <ns0:updated>2026-11-27T15:53:00Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(envhub): pass --env.task to the repository in-process, as the server does (#5509)
-
-* fix(envhub): pass --env.task to the repository in-process, as the server does
-
-* fix(envs): describe the env from the requested suite instead of building the first one
-
-* fix(envhub): a served client needs no --env.hub_path
-
-* docs(envhub): shorten the task comment
-
-* test(envhub): cover comma-separated tasks
-
-* docs(envhub): say what task vector_env_fns receives&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/affbf201f5cc08c1e5c108777e4830c26279e4bc</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/affbf201f5cc08c1e5c108777e4830c26279e4bc" />
-    <ns0:title>
-        feat(datasets): add non-dropping mode to streaming video encoder (#4462)
-    </ns0:title>
-    <ns0:updated>2026-11-27T12:44:23Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/99887893?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>waterEand</ns0:name>
-      <ns0:uri>https://github.com/waterEand</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): add non-dropping mode to streaming video encoder (#4462)
-
-Co-authored-by: Caroline Pascal &amp;lt;caroline8.pascal@gmail.com&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
