@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 18:44:41 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 00:54:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,52 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Why biomechanical accuracy matters more than photorealism in humanoid training</title>
+		<link>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/</link>
+					<comments>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/#respond</comments>
+		
+		<dc:creator>The Robot Report Staff</dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:01:30 +0000</pubDate>
+				<category>Agentic AI</category>
+		<category>Development Tools / SDKs / Libraries</category>
+		<category>Humanoids</category>
+		<category>News</category>
+		<category>1HMX</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590435</guid>
+
+					<description>&lt;p&gt;1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"&gt;Why biomechanical accuracy matters more than photorealism in humanoid training&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div id="attachment_590439" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590439" class="size-full wp-image-590439" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg" alt="screenshot of the nexus command center." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-368x238.jpg 368w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590439" class="wp-caption-text"&gt;Using X-ray view within the command center, an operator can view the underlying physics of the simulation, include forces and vectors. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;1HMX introduced Nexus, a physics-rich embodiment engine. Nexus turns small batches of biomechanically accurate human demonstrations into large-scale, multimodal training datasets for humanoid robots.&lt;/p&gt;
+&lt;p&gt;Nexus is an agentic solution that combines development agents with an embodied-agent SDK. Development agents can use APIs and natural-language instructions to build or modify virtual environments, place and configure objects, and connect applications to the engine. Embodied agents can control a simulated human avatar and receive the same kinds of sensory inputs available in the platform. This includes visual and physics-related data.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;At 1HMX, our mission is to bridge the gap between humans and machines,&amp;#8221; said Joe Baddeley, the CEO of 1HMX. &amp;#8220;Nexus Engine closes that gap from both sides, letting humans step into lifelike digital bodies while distilling their experience into rich training data for the next generation of AI and robots.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;The goal is to use a relatively small amount of human demonstration in a realistic, physics-rich simulation, then have agents generate many varied synthetic demonstrations at scale. The synchronized NXR data can include visual views alongside body movement, contact, forces, and object states. Jake Rubin, the president of immersive technology at &lt;a href="https://www.therobotreport.com/tag/1hmx/" target="_blank" rel="noopener"&gt;1HMX&lt;/a&gt;, described this as a way to expand human demonstration data. It&amp;#8217;s not a complete substitute for real-world training or the need for models to retarget and generalize to different embodiments and settings.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;Nexus is designed to be an embodiment engine,&amp;#8221; Rubin told &lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;. &amp;#8220;So it&amp;#8217;s designed to combine all of the tools that you need for simulating the human body and putting humans or AI systems in that body.”&lt;/p&gt;
+&lt;div id="attachment_590440" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-590440" class="size-full wp-image-590440" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg" alt="screen show the nexus editor window." width="770" height="419" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-300x163.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-150x82.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-768x418.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-368x200.jpg 368w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590440" class="wp-caption-text"&gt;The simulated environment is a photorealistic world in which every element is interactive, with realistic physics. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+&lt;h2&gt;The key is accurate human representation&lt;/h2&gt;
+&lt;p&gt;Rubin continued, &amp;#8220;Nexus Engine is designed to provide one simulated human body and the infrastructure around it to simulate interactions with the environment that an AI agent can pilot for training or synthetic demonstration purposes. A robot can learn from, and a person can step into either for immersive experience or to generate training datasets.”&lt;/p&gt;
+&lt;p&gt;The tool enables the creation of physiologically accurate virtual human models. Nexus creates a digital human using a few simple body measurements and a custom anthropometric regression model. It estimates the person’s skeleton and body segments, joint locations and range of motion, and the force their muscle groups can apply. Rubin said the model is generally calibrated to the person’s body within about 5%.&lt;/p&gt;
+&lt;div id="attachment_590437" style="width: 510px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-590437" class="size-full wp-image-590437" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg" alt="1HMX Nexus avatar illustration." width="500" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg 500w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-300x300.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-150x150.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-238x238.jpg 238w" sizes="(max-width: 500px) 100vw, 500px" /&gt;&lt;p id="caption-attachment-590437" class="wp-caption-text"&gt;Within Nexus, users create highly accurate avatars to enable accurate feedback on actions and operations within the virtual world. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;The focus is on biomechanical accuracy, rather than photorealistic appearance. The avatar is intended to move and interact like the person’s actual body, which Rubin said helps produce more accurate input data. The system also exposes avatar generation through an SDK, so developers can create populations of differently sized or shaped digital humans.&lt;/p&gt;
+&lt;p&gt;Rubin continued, “We really think that we have a way here to kind of short-circuit this fundamental trade-off of: do you go collect really expensive, time-consuming, not very scalable human data bit by bit, or do you simulate scale? It doesn&amp;#8217;t have to be either or.”&lt;/p&gt;
+&lt;p&gt;When combined with haptic gloves and 1HMX&amp;#8217;s &lt;a href="https://www.therobotreport.com/1hmx-introduces-nexus-nx1-for-full-body-motion-capture-teleoperation/" target="_blank" rel="noopener"&gt;Virtuix Omni One station&lt;/a&gt;, a human operator can experience an immersive virtual environment with sensory feedback.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;Experience is the best teacher, for people and for robots,&amp;#8221; said Joe Michaels, the senior global vice president at 1HMX. &amp;#8220;Nexus Engine lets our customers capture the skills of their best people, down to every motion and touch, and put that experience to work across their whole workforce, human and robotic.&amp;#8221;&lt;/p&gt;
+&lt;h2&gt;A new tool for humanoid robot developers&lt;/h2&gt;
+&lt;p&gt;Rubin presents Nexus as a way for &lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/" target="_blank" rel="noopener"&gt;humanoid&lt;/a&gt; robot developers to capture human skills in simulation and turn a relatively small amount of human demonstration into much larger training datasets. The platform combines realistic human-body simulation with synchronized data, including vision, movement, contact forces, muscle activity, and object states. Developers can use that data to train or retarget robot policies, then use embodied agents to generate synthetic variations of tasks and environments at scale.&lt;/p&gt;
+&lt;p&gt;He describes it as one component of a broader training pipeline, not a complete solution to real-world generalization. Developers still need models that can transfer skills to a robot’s embodiment and handle situations beyond the demonstrations. Rubin’s value proposition is that Nexus can provide richer human demonstration data, in task-specific simulated environments, more efficiently than collecting all the data directly in the physical world.&lt;/p&gt;
+&lt;p&gt;“So once you have a critical mass of data from our system in these kitchen environments, you can use the embodied AI SDK and your model of choice to then generate as many variants as you want.&lt;em&gt;&amp;#8221; &lt;/em&gt;stated Rubin.&lt;/p&gt;
+&lt;p&gt;He believes Nexus lets developers deliver higher-quality, more multimodal data at much greater scale. Nexus Engine is running a &lt;a href="https://embodimentengine.com/" target="_blank" rel="noopener"&gt;private beta program&lt;/a&gt; now.&lt;/p&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Nexus Engine: First embodiment engine for AI, robotics, VR" width="740" height="416" src="https://www.youtube.com/embed/LqbILbA-IHI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"&gt;Why biomechanical accuracy matters more than photorealism in humanoid training&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Burro’s mobile robots finding new fields of work</title>
 		<link>https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/</link>
 					<comments>https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/#respond</comments>
@@ -39,7 +85,7 @@
 					<description>&lt;p&gt;Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/"&gt;Burro’s mobile robots finding new fields of work&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;div id="attachment_590433" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590433" class="wp-image-590433 size-full" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg" alt="a burro grande 44 pulls a trailer of wood on a farm." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-368x238.jpg 368w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590433" class="wp-caption-text"&gt;A Burro Grande 44 mobile robot pulls a trailer of wood on a farm. | Credit: Burro&lt;/p&gt;&lt;/div&gt;
+										<ns3:encoded>&lt;div id="attachment_590433" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590433" class="wp-image-590433 size-full" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg" alt="a burro grande 44 pulls a trailer of wood on a farm." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured-368x238.jpg 368w" sizes="auto, (max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590433" class="wp-caption-text"&gt;A Burro Grande 44 mobile robot pulls a trailer of wood on a farm. | Credit: Burro&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;Burro plans to enter Europe in 2027, expand its simulation capabilities, and grow its dealer network after closing a $30 million Series C round. Capri Ventures co-led the round, and Catalyst Investors participated.&lt;/p&gt;
 &lt;p&gt;“We really aren&amp;#8217;t an agtech robotics company [anymore],” CEO Charlie Anderson told &lt;em&gt;The Robot Report&lt;/em&gt;. “We are a physical AI layer building mobility and an operating system and ecosystem for movement across a couple of different categories.”&lt;/p&gt;
 &lt;p&gt;Founded in 2017, Philadelphia-based Burro still deploys its material handling robots primarily in &lt;a href="https://www.therobotreport.com/category/markets-industries/ag/"&gt;agricultural applications&lt;/a&gt;. Over the past six years, it has built a fleet of more than 800 robots, with deployments in vineyards, orchards, nurseries, and berry-harvesting operations.&lt;/p&gt;
@@ -49,7 +95,7 @@
 &lt;hr /&gt;
 
 &lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
 
 &lt;hr /&gt;
 &lt;h2&gt;Expanding the dealer network&lt;/h2&gt;
@@ -62,7 +108,7 @@
 &lt;p&gt;Burro is prioritizing CE certification as it targets a European launch in late 2027. The company expects to enter markets including the U.K., Germany, France, Italy, Spain, and Portugal.&lt;/p&gt;
 &lt;p&gt;Burro plans to build on its operations in North America and Australia by adding regional sales and support staff as it expands its dealer network.&lt;/p&gt;
 &lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="Burro Overview" width="740" height="416" src="https://www.youtube.com/embed/gLmni_V0iwo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Burro Overview" width="740" height="416" src="https://www.youtube.com/embed/gLmni_V0iwo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/"&gt;Burro’s mobile robots finding new fields of work&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </ns3:encoded>
@@ -831,56 +877,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>MassRobotics, AWS, NVIDIA seeking physical AI startups</title>
-		<link>https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/</link>
-					<comments>https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/#respond</comments>
-		
-		<dc:creator>The Robot Report Staff</dc:creator>
-		<pubDate>Mon, 30 Nov 2026 21:27:48 +0000</pubDate>
-				<category>Artificial Intelligence</category>
-		<category>News</category>
-		<category>Startups</category>
-		<category>AWS</category>
-		<category>MassRobotics</category>
-		<category>Nvidia</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590388</guid>
-
-					<description>&lt;p&gt;The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"&gt;MassRobotics, AWS, NVIDIA seeking physical AI startups&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div id="attachment_590389" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590389" class="size-full wp-image-590389" src="https://www.therobotreport.com/wp-content/uploads/2026/11/IMG_3936-1-1500x1000-1-e1796073703231.jpg" alt="" width="1000" height="667"&gt;&lt;p id="caption-attachment-590389" class="wp-caption-text"&gt;The Physical AI Fellowship at the 2026 Robotics Summit &amp;amp; Expo.&lt;/p&gt;&lt;/div&gt;
-&lt;p&gt;MassRobotics, together with Amazon Web Services (AWS) and NVIDIA Inception, opened applications for the third cohort of the &lt;a href="http://www.massrobotics.org/physicalaifellowship" target="_blank" rel="noopener"&gt;Physical AI Fellowship&lt;/a&gt;, a virtual program running April 5 to June 8, 2027. The program helps robotics and physical AI startups from around the world scale faster and smarter. Applications are open through January 29, 2027. &lt;a href="http://www.massrobotics.org/physicalaifellowship" target="_blank" rel="noopener"&gt;Apply here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Fellows will also have the opportunity to showcase their work at the &lt;a href="http://www.roboticssummit.com" target="_blank" rel="noopener"&gt;Robotics Summit &amp;amp; Expo&lt;/a&gt;, June 2-3, 2027 in Boston. Produced by &lt;em&gt;The Robot Report&lt;/em&gt;, the Robotics Summit &amp;amp; Expo will attract 5,000+ attendees to focus on the challenges of building commercial robots.&lt;/p&gt;
-&lt;p&gt;The Physical AI Fellowship empowers founders and technology leaders building AI-powered robotic systems that understand, reason, learn and interact with the physical world. Selected companies receive hands-on technical guidance from AWS scientists and solutions architects, access to the AWS AI stack and NVIDIA robotics software, 1:1 mentoring from NVIDIA experts, and the opportunity to leverage the MassRobotics global network of robotics partners, investors and customers. Fellows are also eligible for up to $200,000 in AWS credits and dedicated support channels.&lt;/p&gt;
-&lt;p&gt;Since launching in 2025, the Fellowship has worked with nearly 20 companies. Each company collaborated with AWS and NVIDIA experts on a custom engineering project, tackling challenges such as foundation model development, simulation and edge deployment. The tailored technical support from Fellowship partners enables businesses to accelerate innovation, optimize compute performance, and bring next-generation physical AI applications to market faster. Many of these startups have since secured additional funding, gained new customers and deployed their technologies, including:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bedrock Robotics:&lt;/strong&gt; &lt;a href="https://www.therobotreport.com/tag/bedrock/"&gt;Deployed autonomous excavators&lt;/a&gt; on active construction sites, supported by new 2026 funding from investors including NVIDIA.&lt;br /&gt;
-&lt;strong&gt;Diligent Robotics:&lt;/strong&gt; &lt;a href="https://www.therobotreport.com/serve-robotics-acquires-diligent-robotics/"&gt;Acquired by Serve Robotics&lt;/a&gt; and &lt;a href="https://www.therobotreport.com/five-years-operation-shape-diligent-robotics-rollout-moxi-2-0/"&gt;rolling out Moxi 2.0&lt;/a&gt;, its next hospital robot built with technologies from NVIDIA and AWS, at health systems including Children’s Hospital Los Angeles.Almetra (formerly Deltia): Raised a Series A to expand into the U.S., with factory AI helping manufacturers like ABB and Bosch eBike Systems raise productivity.&lt;br /&gt;
-&lt;strong&gt;Burro:&lt;/strong&gt; &lt;a href="https://www.therobotreport.com/burro-introduces-grande-44-with-proven-outdoor-autonomy-built-for-heavy-industry/"&gt;Launched its Grande 44&lt;/a&gt; autonomous work platform, named one of TIME’s Best Inventions of 2026, with robots now working in 17 countries.&lt;br /&gt;
-&lt;strong&gt;Tutor Intelligence:&lt;/strong&gt; Raised $34M Series A (Dec 2025) and $75M Series B (Nov 2026) to deploy intelligent robots to work real jobs across the US. Tutor robots are in four times as many sites as a year ago, and are on track to have more than 1,000 robots under contract by the end of 2027.&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;“The measure of this fellowship is what happens after it ends: robots working in hospitals, on construction sites and across farms in 17 countries, and more than $500 million in new funding behind the companies that built them,” said Jason Bennett, VP and global head of startups and venture capital at AWS. “Nearly 20 companies have shown that the hardest part of physical AI is getting a robot from a successful pilot to a fleet in daily use. The third cohort will work directly with AWS scientists and the AWS AI stack on that problem, from training foundation models to deploying at the edge, wherever in the world they’re building.”&lt;/p&gt;
-&lt;p&gt;“In just two cohorts, we’ve watched fellows move from technical experiments to real-world deployments with paying customers,” said Tom Ryden, executive director at MassRobotics. “The expertise and resources provided by AWS and NVIDIA help these startups overcome technical challenges and accelerate commercialization. We’re excited to welcome the next group of founders and connect them with the expertise and networks that will help them succeed.”&lt;/p&gt;
-&lt;p&gt;“Every major technology era builds a new foundation, and for physical AI that foundation is a platform that carries a robot from training to simulation to the real world,” said Howard Wright, VP of startup ecosystem at NVIDIA. “Through MassRobotics’ Physical AI Fellowship, NVIDIA Inception is giving founders hands-on mentoring and NVIDIA robotics software to build on it.”&lt;/p&gt;
-&lt;h2&gt;Startup Success&lt;/h2&gt;
-&lt;p&gt;“At Tutor, we have line-of-sight to generally capable robots at scale, which is something industry has been waiting decades for. This is a sea change for the physical economy, and we’re glad to have the support of MassRobotics, AWS, and NVIDIA as we build and deploy the platform that’s delivering this technology into the real world,” said Emily Spector, co-Founder and head of strategic initiatives at Tutor.&lt;/p&gt;
-&lt;p&gt;“Working side by side with AWS, NVIDIA, and MassRobotics experts through the Physical AI Fellowship accelerated the work that powers autonomous construction at Bedrock Robotics. The team’s deep expertise and passion for our business and our customers’ success made them a great partner for a fast-moving startup,” said Tom Eliaz, Co-Founder &amp;amp; VP Infrastructure at Bedrock Robotics.&lt;/p&gt;
-&lt;h2&gt;Learn more about the Physical AI Fellowship&lt;/h2&gt;
-&lt;p&gt;Organizations worldwide working in robotics, embodied AI, or intelligent physical systems are invited to apply for the Spring 2027 Physical AI Fellowship.&lt;/p&gt;
-&lt;p&gt;Applications are open to startups globally. MassRobotics, AWS, and NVIDIA welcome founders and technology leaders from every region and industry to join this growing physical AI ecosystem. Connect with us for more details.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"&gt;MassRobotics, AWS, NVIDIA seeking physical AI startups&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
