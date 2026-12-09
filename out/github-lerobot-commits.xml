@@ -4,7 +4,699 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-08T16:45:47Z</ns0:updated>
+  <ns0:updated>2026-12-09T17:41:29Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/7317d6a0d3891c3d338e7287a504b279045e3846</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7317d6a0d3891c3d338e7287a504b279045e3846" />
+    <ns0:title>
+        feat(datasets): support subfolder in HF Storage Buckets and url_root …
+    </ns0:title>
+    <ns0:updated>2026-12-09T17:41:29Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): support subfolder in HF Storage Buckets and url_root (#5585)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/222007b79cdf5e65bb3c233d4af95a8fe17e78c7</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/222007b79cdf5e65bb3c233d4af95a8fe17e78c7" />
+    <ns0:title>
+        fix(datasets): set repo_type in metadata create and drop streaming_da…
+    </ns0:title>
+    <ns0:updated>2026-12-09T17:10:42Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): set repo_type in metadata create and drop streaming_data_root fallbacks (#5570)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/be0caf614a60ee92cf9bd05f4e843ba910e7da5c</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/be0caf614a60ee92cf9bd05f4e843ba910e7da5c" />
+    <ns0:title>
+        refactor: import other lerobot packages through their package API (#5…
+    </ns0:title>
+    <ns0:updated>2026-12-09T15:16:16Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/29127300?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>CarolinePascal</ns0:name>
+      <ns0:uri>https://github.com/CarolinePascal</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor: import other lerobot packages through their package API (#5215)
+
+* docs(agents): document package imports and the utils and common boundaries
+
+State the cross-package import rule and its exceptions in one place, and describe what lerobot.utils and lerobot.common may import.
+
+* refactor(jobs): import lerobot.jobs symbols from the package
+
+* refactor(utils): define LANGUAGE_COLUMNS in utils.constants so lerobot.utils.collate needs no extra
+
+* refactor(motors): export the cross-module API from lerobot.motors
+
+* refactor(optim): export the cross-module API from lerobot.optim
+
+make_optimizer_and_scheduler is now re-exported: its TrainPipelineConfig and
+PreTrainedPolicy imports are type-only, which removes the configs &amp;lt;-&amp;gt; optim cycle.
+
+* refactor(configs): export the cross-module API from lerobot.configs
+
+TrainPipelineConfig, CheckpointFormat, TRAIN_CONFIG_NAME and EvalPipelineConfig stay
+importable only from lerobot.configs.train / lerobot.configs.eval to avoid an import
+cycle (noted in lerobot/configs/__init__.py).
+
+* refactor(rewards): export the cross-module API from lerobot.rewards
+
+* refactor(envs): export the cross-module API from lerobot.envs
+
+* refactor(teleoperators): import other lerobot packages through their package API
+
+* refactor(distributed): export the cross-module API from lerobot.distributed
+
+* refactor(common): import other lerobot packages through their package API
+
+* refactor(datasets): export the cross-module API from lerobot.datasets
+
+* refactor(processor): export the cross-module API from lerobot.processor
+
+* refactor(policies): export the cross-module API from lerobot.policies
+
+* refactor(robots): import other lerobot packages through their package API
+
+so_follower.robot_kinematic_processor and the unitree_g1 kinematics helpers are not
+re-exported (noted in the package __init__ files): the first pulls in lerobot.processor,
+and config_unitree_g1 imports lerobot.envs, which imports lerobot.robots.
+
+* refactor(cameras): import other lerobot packages through their package API
+
+* refactor(annotations): export the cross-module API from lerobot.annotations
+
+* refactor(utils): import other lerobot packages through their package API
+
+* test: patch distributed helpers on lerobot.distributed, where callers now look them up
+
+* refactor(tests): move doctest_utils from lerobot.utils to tests (pytest-only)
+
+* refactor(remote_inference): import other lerobot packages through their package API
+
+* refactor(rl): import other lerobot packages through their package API
+
+* refactor(rollout): import other lerobot packages through their package API
+
+* refactor: import __version__ through the lerobot package
+
+* refactor(scripts): import other lerobot packages through their package API
+
+* refactor(streaming): export the cross-module API from lerobot.streaming and require the dataset extra
+
+lerobot.streaming only exists to feed LeRobotDataset, so it now checks the
+dataset extra in its __init__ like lerobot.datasets, and imports pyarrow and
+av at module level like the rest of the dataset code.
+
+- lerobot.streaming re-exports the symbols other packages use, including
+  EpisodeParquetReader, and callers import them from the package.
+- StreamingSamplingStrategy moves to lerobot.configs.types, next to the other
+  config enums, so lerobot.configs no longer imports lerobot.streaming.
+- lerobot-build-mp4-sidecar keeps its --help working on a base install by
+  importing lerobot.streaming under the existing _datasets_available guard.
+- Streaming tests are marked `dataset` and skip without the extra;
+  test_streaming_core_imports.py is removed.
+
+* refactor(inference): import lerobot.utils helpers from their modules
+
+* docs(transport, data_processing): use the NOTE format for the not-re-exported comments
+
+* refactor(policies): import other lerobot packages through their package API in cosmos3 and g05
+
+* chore(reviews): answering reviews
+
+* chore(reviews): drop redundant av import guard in streaming tests
+
+* chore(reviews): patch LeRobotDatasetMetadata on lerobot.datasets in frame provider tests
+
+* chore(reviews): guard episode parquet reader tests on datasets
+
+* chore(reviews): guard lerobot.datasets imports on av as well as datasets
+
+lerobot.datasets requires both datasets and av at import, so guards that
+only checked _datasets_available crashed when av was missing. Also guard
+fit_fast_tokenizer&amp;#39;s pyarrow import on a new _pyarrow_available flag.
+
+* refactor: apply the package import rules to code added on main
+
+Export the cross-module API that main&amp;#39;s new code reaches into: the robot episode helpers from
+lerobot.robots, the protocol from lerobot.transport, describe_suite from lerobot.sim,
+safetensors_shard_names from lerobot.policies and RobotController from lerobot.robots.unitree_g1.
+Use relative imports inside praxis, nat_vla and sim, and import lerobot.utils helpers from their
+modules. The praxis optimizer, loaded lazily by lerobot.optim, is noted in lerobot.policies.
+
+* fixup! refactor: apply the package import rules to code added on main
+
+* refactor(optim): move the praxis AdamW into lerobot.optim
+
+The optimizer package was importing it from inside lerobot.policies. The vendored module re-exports the same names.
+
+* refactor(datasets): import __version__ through the lerobot package
+
+* test(policies): round-trip only the registered policy configs
+
+* refactor(common): import TrackioConfig through the lerobot.configs package&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/a55ddc9e22ccd1868082b13a17c2f11bfa1caf23</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a55ddc9e22ccd1868082b13a17c2f11bfa1caf23" />
+    <ns0:title>
+        test(yam): avoid deadlock in mocked controller startup (#5677)
+    </ns0:title>
+    <ns0:updated>2026-12-09T14:32:35Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(yam): avoid deadlock in mocked controller startup (#5677)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/019c0e9e046523130ed8dbec1003c3725b38d39e</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/019c0e9e046523130ed8dbec1003c3725b38d39e" />
+    <ns0:title>
+        feat(datasets): load a dataset from a repository subfolder (#5521)
+    </ns0:title>
+    <ns0:updated>2026-12-09T14:24:41Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): load a dataset from a repository subfolder (#5521)
+
+* feat(datasets): load a dataset from a repository subfolder
+
+* fix(datasets): check legacy Hub download metadata at the repository root
+
+* fix(jobs): check and upload local dataset subfolders with shared validation
+
+* feat(datasets): support subfolder in dataset create and resume
+
+* docs(datasets): fix subfolder training example in dataset docs
+
+* feat(datasets): download and upload scores inside the dataset subfolder
+
+* refactor(datasets): validate subfolder at two entry points and make it keyword only
+
+* fix(jobs): check for meta/info.json on the Hub before skipping the dataset upload&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/a3dd48a161e2da6da1db01f9143e46e412ac063b</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a3dd48a161e2da6da1db01f9143e46e412ac063b" />
+    <ns0:title>
+        fix(record): save driver-clamped actions for opted-in robots (#5650)
+    </ns0:title>
+    <ns0:updated>2026-12-09T14:20:51Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/60154720?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>cetiennec</ns0:name>
+      <ns0:uri>https://github.com/cetiennec</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(record): save driver-clamped actions for opted-in robots (#5650)
+
+* feat(record): let robots record the action they actually sent
+
+Robots can set `record_sent_action = True` so lerobot-record stores the
+value returned by send_action() (e.g. velocities after clamping) instead
+of the teleop action. The record loop checks that the dataset and robot
+action names match before sending anything. Default behavior is unchanged.
+
+* fix(record): check sent-action features before creating the dataset
+
+lerobot-record now rejects a robot that records sent actions with an
+incompatible dataset action space before it creates the dataset or
+connects the robot. The error lists the missing and unexpected names.
+record_loop keeps the same check for direct callers.
+
+The record_sent_action comment now states the return-value contract and
+that the recorded value is the command sent, not a measurement.
+
+* refactor(record): keep sent-action validation minimal
+
+* refactor(record): remove action-name validation
+
+* test(record): trim clamped-action test setup
+
+* docs(record): preserve existing action-clipping comments
+
+* docs(record): clarify opt-in clamped-action recording&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/6862348cc2d71e06d5ab09a0ddf5466d5540e546</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6862348cc2d71e06d5ab09a0ddf5466d5540e546" />
+    <ns0:title>
+        feat: use the Hugging Face container registry images in HF Jobs, CI a…
+    </ns0:title>
+    <ns0:updated>2026-12-09T14:18:52Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat: use the Hugging Face container registry images in HF Jobs, CI and the docs (#5639)
+
+* docs(docker): point to the Hugging Face container registry images
+
+* feat(jobs): default HF Jobs to the cr.hf.co/lerobot/lerobot:gpu image
+
+* ci: run profiling and the nightly image tests from cr.hf.co/lerobot/lerobot
+
+* ci: profile in the nightly cr.hf.co/lerobot/lerobot:gpu image
+
+* feat: use the nightly-&amp;lt;variant&amp;gt; and latest-&amp;lt;variant&amp;gt; Hub image tags
+
+* feat: use cr.hf.co/lerobot/lerobot-images:latest-&amp;lt;variant&amp;gt;, built nightly from main&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/348b4d1f82d173c8ea199251d67bcae47af9c587</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/348b4d1f82d173c8ea199251d67bcae47af9c587" />
+    <ns0:title>
+        refactor(config): enable trackio tracking by default (#5217)
+    </ns0:title>
+    <ns0:updated>2026-12-09T14:18:31Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(config): enable trackio tracking by default (#5217)
+
+* refactor(config): enable trackio tracking by default
+
+* chore(training): reduce bloat
+
+* refactor(training): simplify make_trackio_logger
+
+* docs(training): trim comments
+
+* chore(trackio): address feedback
+
+---------
+
+Signed-off-by: Steven Palma &amp;lt;imstevenpmwork@ieee.org&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/ee71fefc172ed602244aff906c204e16332dfbf5</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/ee71fefc172ed602244aff906c204e16332dfbf5" />
+    <ns0:title>
+        fix(train): normalize RA-BC weights over the dataset instead of the b…
+    </ns0:title>
+    <ns0:updated>2026-12-09T13:52:37Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): normalize RA-BC weights over the dataset instead of the batch (#5609)
+
+* fix(train): divide weighted losses by the weight sum of the whole update
+
+* fix(train): normalize RA-BC weights over the dataset instead of the batch
+
+RA-BC divides its weights by their dataset mean. The trainer takes the mean of weight * loss.
+
+* refactor(rewards): rename RA-BC mean_weight to dataset_mean_weight
+
+* docs(sarm): describe how RA-BC weights are normalized&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/dce89ead3d1eed7ad3f47bab2ac397ba88b38867</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/dce89ead3d1eed7ad3f47bab2ac397ba88b38867" />
+    <ns0:title>
+        test: stabilize runner-sensitive tests (#5667)
+    </ns0:title>
+    <ns0:updated>2026-12-09T13:50:15Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;test: stabilize runner-sensitive tests (#5667)
+
+* test: stabilize runner-sensitive tests
+
+* test: narrow runner fixes to the most likely flakes&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/0129cbd3cc7fd349295a13bbaa4c4fd10ab93882</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/0129cbd3cc7fd349295a13bbaa4c4fd10ab93882" />
+    <ns0:title>
+        fix(datasets): fall back to default branch when revision is omitted o…
+    </ns0:title>
+    <ns0:updated>2026-12-09T13:27:10Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): fall back to default branch when revision is omitted on untagged repos (#5571)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/3ac057e58c993a2def47275c3aed4ae58bf676d6</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3ac057e58c993a2def47275c3aed4ae58bf676d6" />
+    <ns0:title>
+        feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or…
+    </ns0:title>
+    <ns0:updated>2026-12-09T09:57:21Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hzhang86</ns0:name>
+      <ns0:uri>https://github.com/hzhang86</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or two cameras) (#5409)
+
+* perf(praxis): skip the unused unguided expert pass and the host syncs of the sampler
+
+Port of runwayml/praxis-1-oss a8eb983 to the vendored praxis_core.
+
+- With cfg_scale 1.0 (the recommended settings of praxis-1-droid and of the
+  YAM and SO-101 serve presets) the unguided pass ran the action expert, and
+  the guidance combine then returned the guided actions unchanged. The
+  unguided pass now runs the expert only when cfg_scale is not 1.0, as it
+  already decodes the video only when cfg_video_scale is not 1.0. A trace
+  keeps both parts.
+- The sampler loop made a host synchronize for each .to(device) of a small
+  pageable CPU tensor. RotaryEmbedding keeps one float64 copy of its
+  frequencies per device, and the encoder and decoder positions, the expert
+  token indices and the sampler noise go through to_device_async (pinned
+  memory, non_blocking=True).
+
+No output bit changes. tests/policies/praxis/test_praxis_sampler.py runs the
+tiny model with spies on the trunk and expert calls: an untraced call skips
+the expert pass and gives the bits of a traced call, which runs every pass.
+
+* perf(praxis): skip the video decoder of the last Euler step when no video is returned
+
+Port of the skip_last_video option of the praxis-1-oss sampler (bd0b693, the
+part of the sampler only; its real-time chunking server is not ported).
+
+The action expert reads only the encoder taps of the trunk, and guidance at
+scale 1.0 is the identity, so the video velocity of the last step moves only
+the returned video latent. With skip_last_video the last step runs its guided
+pass without the decoder, and its unguided pass only for action guidance, also
+without the decoder. The actions keep their bits; the call returns no video.
+
+- PraxisModel.sample_window_joint(skip_last_video=...), default the model&amp;#39;s
+  skip_last_video attribute (False). A traced call runs every pass.
+- PraxisPolicy skips it unless return_prediction reads the predicted video.
+
+The praxis repository&amp;#39;s Session passes skip_last_video since bd0b693, so the
+parity tests against that reference package failed on main with a TypeError;
+they pass against bd0b693 and 0779bb4.
+
+Tests: the sampler gives the same action bits with and without the skip on the
+tiny model, makes no decoder call on the last step, follows the model flag,
+keeps every pass under a trace, and select_action gives the commands of the
+sampler with the decoder.
+
+* test(praxis): the YAM fixture matches its public copy (&amp;quot;domain&amp;quot;: &amp;quot;yam&amp;quot;)
+
+tests/policies/praxis/checkpoint_configs/praxis-1-yam.json is a copy of the
+YAM checkpoint&amp;#39;s config.json; its normalization.domain now has the value of the
+public copy (praxis-1-oss tests/data/praxis-1-yam.json). Nothing reads the
+value.
+
+* test(praxis): the DROID and base fixtures match their public copies
+
+- The config.json fixture of praxis-1-droid takes the name of its public copy,
+  praxis-1-droid.json (praxis-1-oss tests/data/praxis-1-droid.json, the same
+  bytes).
+- The config of the earlier DROID checkpoint is no longer a fixture file: the
+  canvas tests build it from the praxis-1-droid config with its canvas (256 x 416
+  tiles, a plain resize), the only fields in which the two differ. praxis-1-oss
+  dropped that file too.
+- praxis-1-base.json: the provenance block has no step count, as in the public
+  copy.
+- The canvas tests name the checkpoints praxis-1-droid and &amp;quot;earlier&amp;quot;, and cite
+  the praxis-1-oss tests their pinned hashes come from.
+
+Nothing reads the changed values; the tests check the same canvases.
+
+* feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or two cameras)
+
+Port of the rig of runwayml/praxis-1-oss afef2e1 (praxis/so101.py and the
+so101 cases of praxis/checkpoint.py). Its policy server, real-time chunking
+and LeRobot client are not ported: LeRobot drives the SO-100 / SO-101
+follower itself.
+
+- praxis_core/so101.py (new): LeRobot joint units (SOFollower with
+  use_degrees=True: five joints in degrees, gripper.pos in 0..100) to the
+  model&amp;#39;s 6-D rows (joint radians relative to the chunk start, gripper
+  closure 0..1) and back; the fit-rule canvas of 1 or 2 views; the session
+  on the chunk grid. LeRobot reductions, as in bimanual.py: the
+  preprocessor&amp;#39;s tiles pass through the canvas (the fit rule leaves its own
+  tiles as they are), finish returns the targets array, no server hooks.
+- praxis_core/checkpoint.py: &amp;quot;embodiment&amp;quot;: &amp;quot;so101&amp;quot; loads (views exterior,
+  wrist; action_space.dim 6; pose_frame &amp;quot;joints&amp;quot;; native view 480x640).
+  praxis_core/bimanual.py: the helper names of upstream (resize_frames,
+  trim_centre).
+- PraxisConfig: state, action and command are the six joints for the so101
+  rig (SO101_JOINT_NAMES); one or two camera_keys; grip_closed and
+  grip_open, the follower&amp;#39;s gripper.pos at closure 1 and 0 (defaults 1.4
+  and 42.1, the medians of the training data).
+- Processors: tile_views_so101, the fit rule with tiles that follow the
+  cameras (640x480 -&amp;gt; 288x416); no pose or command step on the so101 rig.
+- PraxisPolicy: the so101 session, the joint rows of the state, the frames
+  of a tick kept as tiles when the fit rule leaves them as they are, the
+  predicted frames split at the width of each view; fine-tuning is refused
+  for every rig but the single-arm one.
+- examples/praxis/convert_checkpoint.py: the so101 features (one or two
+  camera keys, a 480x640 camera) and the serve settings of
+  configs/serve_so101.yaml (4 steps, flow shift 12.5, video guidance 4.0).
+- Docs: &amp;quot;The SO-100 / SO-101 checkpoint&amp;quot; in docs/source/praxis.mdx, with a
+  lerobot-rollout command at 15 Hz.
+- tests/policies/praxis/checkpoint_configs/praxis-1-so101.json: the
+  checkpoint&amp;#39;s config.json, with &amp;quot;domain&amp;quot;: &amp;quot;so101&amp;quot;.
+
+Tests: tests/policies/praxis/test_praxis_so101.py on a tiny random so101
+model: the config and its refusals, the units, the canvas (the tile step
+gives the session&amp;#39;s bytes and its tiles pass through), select_action against
+the praxis Session with its So101ServeSession bit for bit with one and two
+cameras, raw frames without the pipelines, the chunk API, the prediction
+split, the converter. The parity harness drops the sampler options that the
+praxis Session passes since e89c1bc (ctx_cache, overlap_expert, pair_cfg):
+they give the same bits in praxis, and the tests compare the glue around the
+LeRobot model.
+
+---------
+
+Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;
+Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/4692ec53aa0658f5bb2ccd57c67ed4f907b92cd8</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/4692ec53aa0658f5bb2ccd57c67ed4f907b92cd8" />
+    <ns0:title>
+        perf(praxis): skip the unused passes of the sampler; fixtures match t…
+    </ns0:title>
+    <ns0:updated>2026-12-09T09:52:05Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hzhang86</ns0:name>
+      <ns0:uri>https://github.com/hzhang86</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(praxis): skip the unused passes of the sampler; fixtures match their public copies (#5408)
+
+* perf(praxis): skip the unused unguided expert pass and the host syncs of the sampler
+
+Port of runwayml/praxis-1-oss a8eb983 to the vendored praxis_core.
+
+- With cfg_scale 1.0 (the recommended settings of praxis-1-droid and of the
+  YAM and SO-101 serve presets) the unguided pass ran the action expert, and
+  the guidance combine then returned the guided actions unchanged. The
+  unguided pass now runs the expert only when cfg_scale is not 1.0, as it
+  already decodes the video only when cfg_video_scale is not 1.0. A trace
+  keeps both parts.
+- The sampler loop made a host synchronize for each .to(device) of a small
+  pageable CPU tensor. RotaryEmbedding keeps one float64 copy of its
+  frequencies per device, and the encoder and decoder positions, the expert
+  token indices and the sampler noise go through to_device_async (pinned
+  memory, non_blocking=True).
+
+No output bit changes. tests/policies/praxis/test_praxis_sampler.py runs the
+tiny model with spies on the trunk and expert calls: an untraced call skips
+the expert pass and gives the bits of a traced call, which runs every pass.
+
+* perf(praxis): skip the video decoder of the last Euler step when no video is returned
+
+Port of the skip_last_video option of the praxis-1-oss sampler (bd0b693, the
+part of the sampler only; its real-time chunking server is not ported).
+
+The action expert reads only the encoder taps of the trunk, and guidance at
+scale 1.0 is the identity, so the video velocity of the last step moves only
+the returned video latent. With skip_last_video the last step runs its guided
+pass without the decoder, and its unguided pass only for action guidance, also
+without the decoder. The actions keep their bits; the call returns no video.
+
+- PraxisModel.sample_window_joint(skip_last_video=...), default the model&amp;#39;s
+  skip_last_video attribute (False). A traced call runs every pass.
+- PraxisPolicy skips it unless return_prediction reads the predicted video.
+
+The praxis repository&amp;#39;s Session passes skip_last_video since bd0b693, so the
+parity tests against that reference package failed on main with a TypeError;
+they pass against bd0b693 and 0779bb4.
+
+Tests: the sampler gives the same action bits with and without the skip on the
+tiny model, makes no decoder call on the last step, follows the model flag,
+keeps every pass under a trace, and select_action gives the commands of the
+sampler with the decoder.
+
+* test(praxis): the YAM fixture matches its public copy (&amp;quot;domain&amp;quot;: &amp;quot;yam&amp;quot;)
+
+tests/policies/praxis/checkpoint_configs/praxis-1-yam.json is a copy of the
+YAM checkpoint&amp;#39;s config.json; its normalization.domain now has the value of the
+public copy (praxis-1-oss tests/data/praxis-1-yam.json). Nothing reads the
+value.
+
+* test(praxis): the DROID and base fixtures match their public copies
+
+- The config.json fixture of praxis-1-droid takes the name of its public copy,
+  praxis-1-droid.json (praxis-1-oss tests/data/praxis-1-droid.json, the same
+  bytes).
+- The config of the earlier DROID checkpoint is no longer a fixture file: the
+  canvas tests build it from the praxis-1-droid config with its canvas (256 x 416
+  tiles, a plain resize), the only fields in which the two differ. praxis-1-oss
+  dropped that file too.
+- praxis-1-base.json: the provenance block has no step count, as in the public
+  copy.
+- The canvas tests name the checkpoints praxis-1-droid and &amp;quot;earlier&amp;quot;, and cite
+  the praxis-1-oss tests their pinned hashes come from.
+
+Nothing reads the changed values; the tests check the same canvases.
+
+---------
+
+Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;
+Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/06625dcea12b871f1e45795b957dbc98caf86bfc</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/06625dcea12b871f1e45795b957dbc98caf86bfc" />
+    <ns0:title>
+        docs(praxis): the praxis-sim EnvHub Space (eval, rollout, record) (#5…
+    </ns0:title>
+    <ns0:updated>2026-12-09T09:39:20Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hzhang86</ns0:name>
+      <ns0:uri>https://github.com/hzhang86</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(praxis): the praxis-sim EnvHub Space (eval, rollout, record) (#5520)
+
+* feat(praxis): the praxis-sim rig as an EnvHub environment (eval, rollout, record, fine-tune)
+
+The guide reports closed-loop results in the praxis-sim MuJoCo rig, but LeRobot
+has no environment for it, so none of lerobot-eval, lerobot-rollout and
+lerobot-record could run Praxis-1 without a robot.
+
+- examples/praxis/sim_env/env.py (new): the rig as an EnvHub folder over the
+  praxis-sim package on PyPI. LEROBOT_SIM declares 15 Hz, the pose-and-gripper
+  names of the policy and the body `Franka`, so `praxis-1-droid` runs in it
+  without a rename map, as a batched env and as a sim robot. An unseeded reset
+  takes the next scene (a sim robot never seeds, and the simulator would repeat
+  one scene for every recorded episode); each step reports the task&amp;#39;s progress
+  and success tick as metrics.
+- docs/source/praxis.mdx: &amp;quot;Simulation&amp;quot;: the lerobot-eval, lerobot-rollout
+  (base and episodic recording), lerobot-record and LoRA fine-tune commands on
+  the rig, with what was measured.
+- tests/policies/praxis/test_praxis_sim_env.py (new): the conventions, the
+  suites, the seeds and metrics of an evaluation and the scenes of a sim robot,
+  on a stand-in for the package (CPU, no MuJoCo); one test reads the real
+  package when it is installed.
+
+* docs(praxis): the praxis-sim environment is an EnvHub Space; the guide links it
+
+Following the review: EnvHub environments live in a Space. The environment of this PR is now
+https://huggingface.co/spaces/runwayml/praxis-sim, with `env.py` (updated to `sim_settings()` with
+declared features, the current guide), its requirements, its tests, a README with the installation,
+the options and the tasks, and a page with the camera views and a rollout of each task.
+
+- `examples/praxis/sim_env/env.py` and `tests/policies/praxis/test_praxis_sim_env.py` move to the
+  Space; the `examples/praxis/README.md` section goes with them.
+- The &amp;quot;Simulation&amp;quot; section of the guide is short: the link, the served path first
+  (`lerobot-env-server --envhub=runwayml/praxis-sim@c2c89c0 --trust_remote_code=true --docker=true`),
+  `lerobot-eval` and `lerobot-rollout` against the server, and three notes on what limits them.
+  Installation and options are in the Space&amp;#39;s README.
+
+---------
+
+Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/eb5ae1fcf85a0c9e1a9d468fc64acf929e22debf</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/eb5ae1fcf85a0c9e1a9d468fc64acf929e22debf" />
+    <ns0:title>
+        perf(praxis): precompute context during action playback (#5582)
+    </ns0:title>
+    <ns0:updated>2026-12-09T09:34:14Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hzhang86</ns0:name>
+      <ns0:uri>https://github.com/hzhang86</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(praxis): precompute context during action playback (#5582)
+
+Adapt the Apache-2.0 RTC precompute from https://github.com/runwayml/praxis-1-oss/pull/4 to LeRobot policy playback. Stream the executed frames through the causal encoder and run the video backbone before the action expert receives the current pose.
+
+Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/3f3d493a0a2b3907f32838b34dd614ae087f6176</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3f3d493a0a2b3907f32838b34dd614ae087f6176" />
+    <ns0:title>
+        chore(dependencies): update uv.lock (#5310)
+    </ns0:title>
+    <ns0:updated>2026-12-09T09:16:04Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5310)
+
+Co-authored-by: github-actions[bot] &amp;lt;github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15" />
@@ -97,1069 +789,6 @@
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): allow OpenAI Python SDK 3 (#5655)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/bf60b035accbc9e6fc4a733aa135770e02e06dfd</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/bf60b035accbc9e6fc4a733aa135770e02e06dfd" />
-    <ns0:title>
-        chore(deps): update Rerun and Foxglove SDK bounds (#5654)
-    </ns0:title>
-    <ns0:updated>2026-12-08T14:59:20Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): update Rerun and Foxglove SDK bounds (#5654)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/bf561eab0481484b1ebcd25d2012a0d8059594f0</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/bf561eab0481484b1ebcd25d2012a0d8059594f0" />
-    <ns0:title>
-        fix(fastwam): mask padded video frames in the training loss (#5632)
-    </ns0:title>
-    <ns0:updated>2026-12-08T12:57:08Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/45922320?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hiteshK03</ns0:name>
-      <ns0:uri>https://github.com/hiteshK03</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(fastwam): mask padded video frames in the training loss (#5632)
-
-Delta-timestamp loading pads the camera frames past the end of an
-episode and flags them in `observation.images.&amp;lt;camera&amp;gt;_is_pad`, but
-`FastWAMPolicy` stacked the cameras into the video without passing the
-flags on, so the video loss was also computed on the padded frames. The
-core model already accepts a per-frame `image_is_pad` and drops fully
-padded latent steps from the video loss; the policy now builds it from
-the cameras&amp;#39; flags when it stacks the video (unless the batch already
-has one).
-
-Signed-off-by: Hitesh Kandala &amp;lt;45922320+hiteshK03@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/8be1b36536059d989a59d72fea78c96158cad2ce</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8be1b36536059d989a59d72fea78c96158cad2ce" />
-    <ns0:title>
-        chore(deps): widen dependency compatibility ranges (#5642)
-    </ns0:title>
-    <ns0:updated>2026-12-08T11:43:50Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): widen dependency compatibility ranges (#5642)
-
-* chore(deps): raise five dependency ceilings
-
-* chore(deps): widen OpenCV and NumPy compatibility&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/552fdaabccca072a12204a12fa245a4e3ee14a5e</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/552fdaabccca072a12204a12fa245a4e3ee14a5e" />
-    <ns0:title>
-        chore(robots): purge reachy2 (#5651)
-    </ns0:title>
-    <ns0:updated>2026-12-08T10:52:17Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(robots): purge reachy2 (#5651)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/94d823a06f649a2164ec5e9722385043aa579cdf</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/94d823a06f649a2164ec5e9722385043aa579cdf" />
-    <ns0:title>
-        fix(ci): make model profiling run without jq or root, with the HF tok…
-    </ns0:title>
-    <ns0:updated>2026-12-08T09:41:23Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): make model profiling run without jq or root, with the HF token (#5641)
-
-* fix(ci): read the profiling policy settings without jq
-
-* fix(ci): profile without root or the runner&amp;#39;s NFS cache
-
-* fix(ci): pass the HF token to model profiling for gated checkpoints&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/6a0137d2ef9c015466a0330c4df25464b7576a36</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6a0137d2ef9c015466a0330c4df25464b7576a36" />
-    <ns0:title>
-        feat(teleop): drive mobile bases with a gamepad (#5584)
-    </ns0:title>
-    <ns0:updated>2026-12-07T17:01:09Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/60154720?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>cetiennec</ns0:name>
-      <ns0:uri>https://github.com/cetiennec</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(teleop): drive mobile bases with a gamepad (#5584)
-
-* feat(teleop): drive mobile bases with a gamepad (#5500)
-
-* feat(teleop): drive mobile bases with a gamepad
-
-* fix(teleop): turn mobile bases with horizontal right stick
-
-* refactor(teleop): use composite configuration for gamepad bases
-
-* docs(lekiwi): note validated gamepad hardware setup
-
-* fix(gamepad): register input in recording and rollout CLIs
-
-* test(gamepad): exercise base setup through the teleoperator factory
-
-* fix(teleop): adjust gamepad base speed defaults
-
-* test(teleop): cover HID axes and remove duplicate keyboard case
-
-* fix(hilserl): pack recording actions independently of teleop schema
-
-* docs(hilserl): simplify recording schema comment
-
-* fix(gamepad): use SDL mappings and clear disconnected input
-
-* fix(gamepad): keep macOS SDL backend workaround opt-in&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/56d1c5b1829bb3f06e719f1bd80441bb117de77d</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/56d1c5b1829bb3f06e719f1bd80441bb117de77d" />
-    <ns0:title>
-        feat(robots): add optional joint_limits to omx_follower (#5606)
-    </ns0:title>
-    <ns0:updated>2026-12-03T17:35:32Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/8281485?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>langpeu</ns0:name>
-      <ns0:uri>https://github.com/langpeu</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(robots): add optional joint_limits to omx_follower (#5606)
-
-OMX uses factory calibration (range 0-4095) and extended position mode, so nothing limits the follower joints to the arm&amp;#39;s mechanical range. Add an optional joint_limits config that clips goal positions in send_action, like openarm_follower. Defaults to None (no change).&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/9fda2ddb130ac4a9b5187da776013bdef5c2e609" />
-    <ns0:title>
-        fix(ci): wait for the published release to reach the index before tes…
-    </ns0:title>
-    <ns0:updated>2026-12-02T22:35:24Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(ci): wait for the published release to reach the index before testing it (#5595)
-
-The test-release job installs the version build-and-publish just uploaded,
-but the index can take a minute or two to serve it (v0.7.0 and v0.6.0-rc1
-both failed with &amp;quot;no version of lerobot[all]&amp;quot; and passed on re-run).
-
-Poll every 20s for up to 3 minutes until uv can resolve lerobot==VERSION,
-then install. --refresh-package bypasses uv&amp;#39;s cached index page, which PyPI
-marks max-age=600 and would otherwise make retries replay the stale miss.&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/e9cb9f9cb494931e3c99182bc43ae098003fa1d9</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e9cb9f9cb494931e3c99182bc43ae098003fa1d9" />
-    <ns0:title>
-        refactor(vla_jepa): use shared flow-matching helpers (#4861)
-    </ns0:title>
-    <ns0:updated>2026-12-02T18:19:25Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/99832715?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>AlejandroParedesLT</ns0:name>
-      <ns0:uri>https://github.com/AlejandroParedesLT</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(vla_jepa): use shared flow-matching helpers (#4861)
-
-* refactor(vla_jepa): use shared flow-matching helpers
-
-- forward: build x_t and target with make_flow_matching_inputs (NOISE_AT_ZERO)
-- predict_action: replace the Euler loop with euler_integrate (step_aware)
-- config: reject num_inference_timesteps &amp;lt; 1
-- tests: bit-parity against the pre-refactor code
-
-* test(vla_jepa): drop pre-refactor parity tests
-
-The copies of the old forward/predict_action were only there to prove the
-refactor is bit-identical; they would be confusing once merged.&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/51d8341111b07a7a57e5b27efd8bdea993aa50dd</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/51d8341111b07a7a57e5b27efd8bdea993aa50dd" />
-    <ns0:title>
-        feat(rewards): visualize reward scores (#5457)
-    </ns0:title>
-    <ns0:updated>2026-12-02T14:19:13Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/13318497?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>s1lent4gnt</ns0:name>
-      <ns0:uri>https://github.com/s1lent4gnt</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(rewards): visualize reward scores (#5457)
-
-* refactor(rewards): expose typed semantic prediction APIs
-
-- add capability protocols and typed progress predictions
-- migrate RoboMeter, SARM, TOPReward, and classifier consumers
-- move thresholding and output selection to callers
-- add validation, parity coverage, and API documentation
-
-* fix(rewards): guard optional dataset scoring imports
-
-* fix(rewards): isolate legacy scoring dependencies
-
-* refactor(rewards): minimize native API migration and use explicit errors
-
-- replace runtime assertions with explicit typed exceptions
-- preserve SARM inference comments and established variable names
-- keep legacy SARM NumPy compatibility through predict_progress
-- restore no_grad behavior for RoboMeter and TOPReward
-- clarify capability contracts and reward-model migration docs
-
-* fix(rewards): repair SARM docs and remove pandas dependency
-
-- close the programmatic inference code block correctly
-- keep SARM parquet generation Arrow-native
-- preserve deterministic ordering and summary statistics
-
-* refactor(rewards): remove implicit eval and no-grad from prediction APIs
-
-* refactor(rewards): name the shared prediction module after what it holds and drop the unused protocol
-
-* refactor(rewards): tidy RoboMeter&amp;#39;s prediction docs and its RA-BC script&amp;#39;s dependency guards
-
-* refactor(rewards): use the AGENTS.md dependency guards in SARM&amp;#39;s RA-BC script
-
-Drop the None fallbacks, the _require_dataset_dependencies() helper and the ImportError checks that can&amp;#39;t fire; call require_package() where datasets, av and pyarrow are used, as in RoboMeter&amp;#39;s script.
-
-* refactor(rewards): drop TOPReward&amp;#39;s unreleased success_threshold and tidy its loading and RA-BC script
-
-TOPReward isn&amp;#39;t in any release yet, so remove the success_threshold field that compute_log_probability() ignores, along with the script&amp;#39;s threshold, its tests and docs; the default was -inf, so the script&amp;#39;s output is unchanged. Drop the second config.json download in from_pretrained(), which the config loader already does, use the AGENTS.md dependency guards in the RA-BC script, mark its end-to-end test as dataset, and write compute_log_probability()&amp;#39;s docstring in LeRobot&amp;#39;s format.
-
-* refactor(rewards): tidy TOPReward&amp;#39;s loading and RA-BC script
-
-* refactor(rewards): type and document the classifier&amp;#39;s predict_reward()
-
-* refactor(train): reword the zero-shot reward model training error
-
-* refactor(rewards): put loading first in the reward model card and fill in its repo id
-
-* docs(rewards): fix RoboMeter&amp;#39;s code fences and tidy the reward docs
-
-* test(rewards): tidy the reward model tests
-
-* refactor(rewards): drop the reward models&amp;#39; compatibility fields and methods
-
-* revert(rewards): keep the reward models&amp;#39; compatibility fields and methods
-
-* fix(rewards): keep TOPReward&amp;#39;s video prompts and one-frame clips working on transformers 5.22
-
-* fix(rewards): make compute_reward() raise an error naming each model&amp;#39;s own method
-
-* fix(rewards): raise when a config sets RoboMeter&amp;#39;s reward_output to success or a finite TOPReward success_threshold
-
-* fix(rewards): deprecate SARM&amp;#39;s calculate_rewards() in favor of predict_progress()
-
-* refactor(rewards): add resumable offline dataset scoring
-
-Make offline reward scoring a LeRobotDataset feature. Reward models
-supply frame scorers; the dataset owns episode iteration, storage,
-resume, reading, and Hub upload. The source dataset is never modified.
-
-Datasets:
-- Add lerobot.datasets.scores with FrameSignals, SignalDescriptor, the
-  FrameScorer protocol, and DatasetScoreStorage.
-- Add LeRobotDataset.add_score, read_score (returns datasets.Dataset),
-  list_scores, get_score_descriptors, get_score_provenance, and
-  push_score_to_hub. Sidecars live under reward_signals/ (SCORES_DIR).
-- Stage per-episode parts with a manifest of score name, provenance, and
-  episode list, so interrupted runs resume and changed runs are refused;
-  publish atomically with one row group per episode.
-- Keep reading older progress_sparse/progress_dense sidecars.
-
-Rewards:
-- Add make_frame_scorer() with naming-convention dispatch.
-- Add RobometerFrameScorer, emitting reward.robometer.progress and
-  reward.robometer.success_probability.
-- Make make_robometer_pre_post_processors() the only RoboMeter
-  preprocessing path, without implicit batching or frame truncation.
-- Record the loaded checkpoint path and revision in
-  PreTrainedRewardModel.from_pretrained() so provenance is correct.
-
-Training, CLI, and docs:
-- RA-BC reads a named dataset score via score_name/signal_name, and
-  make_sample_weighter() takes the dataset; legacy rabc_* train configs
-  are migrated.
-- Add the lerobot-score CLI with optional Hub upload.
-- Point the SARM/TOPReward scripts and examples at reward_signals/.
-- Document the offline scoring workflow.
-
-* refactor(datasets): tag score files as lerobot.scores and drop a stray blank line
-
-* refactor(rewards): keep only the scored camera in RoboMeter&amp;#39;s frame scorer and fix its processor docstring
-
-* refactor(rewards): keep lerobot-score model-agnostic and drop the RA-BC config migration
-
-* refactor(rewards): drop RoboMeter&amp;#39;s max_frames now that its processor keeps every frame
-
-* fix(rewards): truncate RoboMeter frame-step indices as upstream does
-
-* feat(rewards): score datasets with TOPReward through lerobot-score
-
-* refactor(rewards): leave RoboMeter&amp;#39;s model code as #4553 has it and stop its scorer cropping prefixes
-
-* fix(rewards): apply TOPReward&amp;#39;s success_threshold in its frame scorer as the old script did
-
-* fix(rewards): give the frame scorers&amp;#39; processors a flat batch, as real pipelines expect
-
-* feat(rewards): score datasets with SARM through lerobot-score and keep its stage plots as visualize_sarm
-
-* test(rewards): skip the score tests without the dataset extra and port the FastWAM RA-BC test to scores
-
-* refactor(datasets): drop the old progress-file reader and add merge_scores() for parallel scoring
-
-* refactor(examples): score with add_score() and merge_scores() in the SLURM example and read scores in the progress video example
-
-* test(rewards): cover RA-BC&amp;#39;s missing-signal error; docs: pass a dataset root when scoring
-
-* fix(rewards): download only the selected episodes in lerobot-score
-
-* fix(rewards): store TOPReward&amp;#39;s default success_threshold as None in its score provenance
-
-* fix(train): keep loading old RA-BC training configs, dropping their progress-file fields
-
-* refactor(rewards): drop the TOPReward scorer&amp;#39;s success_threshold, which configs can no longer set
-
-* refactor(rewards): standardize prediction methods and output types
-
-* docs(rewards): disable autograd in inference examples
-
-* feat(datasets): add resumable annotations and selective frame reads
-
-* feat(rewards): add dataset scoring orchestration
-
-* refactor(rewards): adopt scorer contracts and batched frame reads
-
-* refactor(rewards): migrate consumers to annotation tables
-
-* refactor(datasets): remove legacy score storage APIs
-
-* fix(rewards): validate alignment, resume overwrites and retain tasks
-
-* refactor(robometer): remove obsolete reward output option
-
-* refactor(robometer): remove unused success threshold
-
-* refactor(rewards): remove outdated inference mode instructions from predict_progress()
-
-* refactor(topreward): remove obsolete success threshold
-
-* fix(rewards): handle config overrides during model loading
-
-* fix(topreward): preserve video metadata during preprocessing
-
-* refactor(tests): enhance progress assertions and add gradient checks in reward tests
-
-* fix(rewards): reject misaligned sparse annotations
-
-* fix(rewards): track task settings when resuming scoring
-
-* fix(rewards): correct scoring and training examples
-
-* refactor(datasets): drop get_frames and read scorer frames through dataset[i]
-
-Reading one camera of a 300-frame episode with get_frames was 1.3x to 1.5x
-faster than a dataset[i] loop, about 0.3 s per episode, which does not
-justify a new public LeRobotDataset method.
-
-- Remove LeRobotDataset.get_frames and DatasetReader.get_frames.
-- RoboMeter and TOPReward scorers read frames and the task from dataset[i].
-- SARM scorer reads image, state and task in one pass over the episode.
-- Update scorer test fakes and the dataset and scoring docs.
-
-* refactor(datasets): rename the annotation store to scores
-
-* docs(datasets): describe scores as named Parquet files, not tables
-
-* feat(scores): enhance score upload to update dataset version tag
-
-* nit(docs): Replace both separators with plain ASCII hyphens
-
-* refactor(rewards): defer custom task key forwarding
-
-* refactor(scoring): rename functions to private scope for clarity
-
-* refactor(sarm): move prediction visualization to examples
-
-* fix(datasets): validate score resume ranges and reject hidden names
-
-* fix(scores): remove the redundant identity JSON round trip and metadata replacement
-
-* refactor(logging): replace basicConfig with init_logging for improved logging setup
-
-* feat(score-config): enhance reward model loading with YAML and CLI overrides
-
-* refactor(scores): improve ScoreWriter finalization and error handling
-
-* refactor(rewards): reuse JSON loading utility and config registry
-
-* feat(scores): read named scores only when requested
-
-* feat(scores): load selected episodes with memory-mapped datasets
-
-* test(scores): cover existing scores after appending episodes
-
-* fix(scores): merge scores across appended dataset episodes
-
-* refactor(rewards): move scoring options into reward model configs
-
-* refactor(rewards): resolve reward model classes by config_class
-
-* fix(rewards): document the prediction contract and fix SARM inference examples
-
-- Document what `ProgressOutput.progress[:, t]` means and that choosing
-  which frames to read is model-specific.
-- State that prediction inputs must be on the model&amp;#39;s device, fix the
-  RoboMeter docs example accordingly, and move SARM `lengths` to the
-  video&amp;#39;s device.
-- Put the SARM preprocessor in eval mode in the docs and model card
-  snippets, so inference does not apply rewind or language perturbation.
-- Rewrite the SARM `predict_progress` docstring in the repository style and
-  add missing `Raises:` sections.
-
-* fix(rewards): make lerobot-score resume- and merge-safe and faster
-
-- Save model-specific scoring options (`num_subsampled_frames`,
-  `head_mode`, `stride`, `num_samples`) with checkpoints like other config
-  fields, instead of dropping them from config.json while
-  train_config.json kept them.
-- Move the scoring batch size from the RoboMeter and SARM configs to
-  `lerobot-score --batch_size`, passed through `make_frame_scorer`; it
-  changes speed and memory, not scores.
-- Default `--dataset_root` to `$HF_LEROBOT_HOME/&amp;lt;repo_id&amp;gt;`, as other
-  dataset-writing commands do, and fail on existing scores before loading
-  the model or downloading videos.
-- SARM scores with the normalization statistics saved with the checkpoint
-  (`policy_preprocessor.json`), as lerobot-eval does, so appending
-  episodes no longer changes the scores of existing episodes. The SARM
-  visualizer loads the same preprocessor.
-- Record every model setting that can change the scores in the
-  provenance, so resume and merge reject runs with different settings
-  such as `frame_gap` or `frame_pooling`.
-- Reject infinite RA-BC progress values, warn about selected episodes
-  without scores, and read the score columns in NumPy format
-  (1M frames: 15 s -&amp;gt; 1.6 s).
-- Merge scores by row group instead of rescanning every file per episode
-  (4000 episodes: 37 s -&amp;gt; 0.6 s).
-- Require TOPReward `num_samples &amp;gt;= 2`; one prefix gives no signal.
-- The SLURM example refuses to merge when a worker&amp;#39;s episodes are missing.
-- Fix docs and docstrings: RoboMeter scoring command, score download
-  behaviour, missing `Args:` sections, lazy logging arguments, and
-  &amp;quot;Parquet file&amp;quot; instead of &amp;quot;sidecar&amp;quot;.
-
-* feat(rewards): save SARM&amp;#39;s predicted subtask as a labeled signal
-
-* feat(examples): render reward scores and subtasks over episode videos
-
-Make examples/dataset/create_progress_videos.py the one place to render
-reward progress videos, for every model scored with lerobot-score:
-
-- Draw any signals over an episode&amp;#39;s camera video: the full-episode curve,
-  the curve so far, a marker with the current value, the task, the model
-  and the LeRobot logo. The y-axis follows each signal&amp;#39;s descriptor, so
-  remaining-time scores plot in seconds.
-- Show categorical signals, such as SARM&amp;#39;s predicted subtask, as text under
-  the task and as a colored strip under the plot, next to the episode&amp;#39;s
-  annotated subtasks, with SARM&amp;#39;s ground-truth progress when annotations
-  exist.
-- Decode with LeRobot&amp;#39;s video decoder, so AV1 datasets work; default to the
-  scored camera; check every input before downloading videos; write a
-  1080p BT.709 H.264 MP4 and, with --webp, an animated preview.
-
-Remove examples/rewards/visualize_sarm.py: visualize SARM by scoring with
-lerobot-score and rendering with the example.
-
-* fix(rewards): guard SARM&amp;#39;s matplotlib import and address review
-
-- Import matplotlib in SARM&amp;#39;s RA-BC script only when it plots, so its test
-  runs without matplotlib.
-- Use relative imports inside the RoboMeter and TOPReward packages.
-- Move local test imports to the top and merge TOPReward&amp;#39;s missing-input
-  tests into one parametrized test.
-
-* fix(scores): reject repeated frame indices within an episode
-
-* fix(scores): reject scores whose rows no longer match the dataset&amp;#39;s episodes
-
-* fix(rewards): allow NaN only in signals whose descriptor sets allow_nan
-
-* fix(scores): raise clear errors for unsupported dataset types
-
-Writing scores requires a LeRobotDataset: a StreamingLeRobotDataset raised
-an AttributeError and now raises a TypeError. Reading or writing scores with
-a MultiLeRobotDataset raises a TypeError, since scores belong to one dataset.
-The snapshot-cache error names the root to load the dataset with instead.
-
-* feat(scores): add branch, tag_version and overwrite to push_scores_to_hub
-
-push_scores_to_hub takes branch and tag_version like
-LeRobotDataset.push_to_hub, and replaces scores already on the Hub only with
-overwrite=True. It still uploads only the score file, leaving the dataset
-card unchanged. lerobot-score forwards --overwrite and, with --push_to_hub,
-checks the Hub before loading the model.
-
-* feat(examples): convert old RA-BC progress files to named scores
-
-* refactor(rewards): say scores instead of reward scores in RA-BC errors
-
-* test(scores): score a noncontiguous episode selection
-
-* refactor(rewards): leave repeated frame indices to ScoreWriter
-
-* fix(docs): update dataset_repo_id and clarify progress video instructions
-
-* fix(scores): say how to get scores that are missing locally and on the Hub
-
-load_scores and load_scores_info raised pyarrow&amp;#39;s &amp;quot;Failed to open local
-file&amp;quot; when the named scores did not exist, for example when training RA-BC
-on a dataset that only has an old sarm_progress.parquet. They now raise a
-FileNotFoundError that names where they looked, including the Hub revision,
-and points to lerobot-score and the progress file converter.
-
-* refactor(rewards): name score signals &amp;lt;model&amp;gt;.&amp;lt;signal&amp;gt; next to each model&amp;#39;s config
-
-* refactor: import the scores API and RewardModelConfig from their packages
-
-* feat(lerobot-score): use the dataset flags of other dataset commands and forward push options
-
-* refactor(rewards): share interpolate_progress between the SARM and TOPReward scorers
-
-* docs(rewards): warn about the removed RA-BC scripts and fix the SARM visualizer&amp;#39;s imports
-
-* test(fastwam): give the RA-BC weighter&amp;#39;s fake dataset an episodes attribute
-
-* docs(rewards): list SARM stage signals and use --root in the scoring examples
-
-* feat(rewards): plot scores in lerobot-dataset-viz and share episode score loading
-
-* docs(rewards): call one score file &amp;quot;a score&amp;quot;, run the examples with uv run and import logging at module level
-
-* refactor(rewards): share episode score loading, rename the video script to create_score_videos.py and use &amp;quot;a score&amp;quot; for one score file
-
-* test(rewards): give the RoboMeter scoring tests a VLM config so they run without transformers&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/3c3b04281cfd5caad30f9c4431bfbd25f98ae166</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3c3b04281cfd5caad30f9c4431bfbd25f98ae166" />
-    <ns0:title>
-        fix(train): normalize RA-BC weights across data-parallel ranks (#5505)
-    </ns0:title>
-    <ns0:updated>2026-12-02T03:34:32Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>zhangyue19921010</ns0:name>
-      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): normalize RA-BC weights across data-parallel ranks (#5505)
-
-* fix(train): normalize RA-BC weights across data-parallel ranks
-
-* fix(train): match RA-BC reduction dtypes for missing indices
-
-* fix(train): count observation-only RA-BC fallback rows
-
-* fix(train): validate per-sample loss shapes and build RA-BC fallback weights as float32
-
-Address review: build the missing-index fallback ones directly as float32, and
-reject per-sample losses or sample weights that are not 1D with matching shapes
-instead of letting them broadcast silently.
-
----------
-
-Co-authored-by: Haoming Song &amp;lt;haomingsong24@gmail.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/fba4dcd470b13f7cf4daf54225d6406c3c713290</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/fba4dcd470b13f7cf4daf54225d6406c3c713290" />
-    <ns0:title>
-        feat(profiling): benchmark all policies for inference and training (#…
-    </ns0:title>
-    <ns0:updated>2026-12-01T21:18:55Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/138571049?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>pkooij</ns0:name>
-      <ns0:uri>https://github.com/pkooij</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(profiling): benchmark all policies for inference and training (#3389)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/995507c92315bc88ef73df103ccd81e0fbc7fded</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/995507c92315bc88ef73df103ccd81e0fbc7fded" />
-    <ns0:title>
-        feat(rewards): score datasets with reward models through lerobot-scor…
-    </ns0:title>
-    <ns0:updated>2026-12-01T17:51:52Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/13318497?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>s1lent4gnt</ns0:name>
-      <ns0:uri>https://github.com/s1lent4gnt</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(rewards): score datasets with reward models through lerobot-score (#4554)
-
-* refactor(rewards): expose typed semantic prediction APIs
-
-- add capability protocols and typed progress predictions
-- migrate RoboMeter, SARM, TOPReward, and classifier consumers
-- move thresholding and output selection to callers
-- add validation, parity coverage, and API documentation
-
-* fix(rewards): guard optional dataset scoring imports
-
-* fix(rewards): isolate legacy scoring dependencies
-
-* refactor(rewards): minimize native API migration and use explicit errors
-
-- replace runtime assertions with explicit typed exceptions
-- preserve SARM inference comments and established variable names
-- keep legacy SARM NumPy compatibility through predict_progress
-- restore no_grad behavior for RoboMeter and TOPReward
-- clarify capability contracts and reward-model migration docs
-
-* fix(rewards): repair SARM docs and remove pandas dependency
-
-- close the programmatic inference code block correctly
-- keep SARM parquet generation Arrow-native
-- preserve deterministic ordering and summary statistics
-
-* refactor(rewards): remove implicit eval and no-grad from prediction APIs
-
-* refactor(rewards): name the shared prediction module after what it holds and drop the unused protocol
-
-* refactor(rewards): tidy RoboMeter&amp;#39;s prediction docs and its RA-BC script&amp;#39;s dependency guards
-
-* refactor(rewards): use the AGENTS.md dependency guards in SARM&amp;#39;s RA-BC script
-
-Drop the None fallbacks, the _require_dataset_dependencies() helper and the ImportError checks that can&amp;#39;t fire; call require_package() where datasets, av and pyarrow are used, as in RoboMeter&amp;#39;s script.
-
-* refactor(rewards): drop TOPReward&amp;#39;s unreleased success_threshold and tidy its loading and RA-BC script
-
-TOPReward isn&amp;#39;t in any release yet, so remove the success_threshold field that compute_log_probability() ignores, along with the script&amp;#39;s threshold, its tests and docs; the default was -inf, so the script&amp;#39;s output is unchanged. Drop the second config.json download in from_pretrained(), which the config loader already does, use the AGENTS.md dependency guards in the RA-BC script, mark its end-to-end test as dataset, and write compute_log_probability()&amp;#39;s docstring in LeRobot&amp;#39;s format.
-
-* refactor(rewards): tidy TOPReward&amp;#39;s loading and RA-BC script
-
-* refactor(rewards): type and document the classifier&amp;#39;s predict_reward()
-
-* refactor(train): reword the zero-shot reward model training error
-
-* refactor(rewards): put loading first in the reward model card and fill in its repo id
-
-* docs(rewards): fix RoboMeter&amp;#39;s code fences and tidy the reward docs
-
-* test(rewards): tidy the reward model tests
-
-* refactor(rewards): drop the reward models&amp;#39; compatibility fields and methods
-
-* revert(rewards): keep the reward models&amp;#39; compatibility fields and methods
-
-* fix(rewards): keep TOPReward&amp;#39;s video prompts and one-frame clips working on transformers 5.22
-
-* fix(rewards): make compute_reward() raise an error naming each model&amp;#39;s own method
-
-* fix(rewards): raise when a config sets RoboMeter&amp;#39;s reward_output to success or a finite TOPReward success_threshold
-
-* fix(rewards): deprecate SARM&amp;#39;s calculate_rewards() in favor of predict_progress()
-
-* refactor(rewards): add resumable offline dataset scoring
-
-Make offline reward scoring a LeRobotDataset feature. Reward models
-supply frame scorers; the dataset owns episode iteration, storage,
-resume, reading, and Hub upload. The source dataset is never modified.
-
-Datasets:
-- Add lerobot.datasets.scores with FrameSignals, SignalDescriptor, the
-  FrameScorer protocol, and DatasetScoreStorage.
-- Add LeRobotDataset.add_score, read_score (returns datasets.Dataset),
-  list_scores, get_score_descriptors, get_score_provenance, and
-  push_score_to_hub. Sidecars live under reward_signals/ (SCORES_DIR).
-- Stage per-episode parts with a manifest of score name, provenance, and
-  episode list, so interrupted runs resume and changed runs are refused;
-  publish atomically with one row group per episode.
-- Keep reading older progress_sparse/progress_dense sidecars.
-
-Rewards:
-- Add make_frame_scorer() with naming-convention dispatch.
-- Add RobometerFrameScorer, emitting reward.robometer.progress and
-  reward.robometer.success_probability.
-- Make make_robometer_pre_post_processors() the only RoboMeter
-  preprocessing path, without implicit batching or frame truncation.
-- Record the loaded checkpoint path and revision in
-  PreTrainedRewardModel.from_pretrained() so provenance is correct.
-
-Training, CLI, and docs:
-- RA-BC reads a named dataset score via score_name/signal_name, and
-  make_sample_weighter() takes the dataset; legacy rabc_* train configs
-  are migrated.
-- Add the lerobot-score CLI with optional Hub upload.
-- Point the SARM/TOPReward scripts and examples at reward_signals/.
-- Document the offline scoring workflow.
-
-* refactor(datasets): tag score files as lerobot.scores and drop a stray blank line
-
-* refactor(rewards): keep only the scored camera in RoboMeter&amp;#39;s frame scorer and fix its processor docstring
-
-* refactor(rewards): keep lerobot-score model-agnostic and drop the RA-BC config migration
-
-* refactor(rewards): drop RoboMeter&amp;#39;s max_frames now that its processor keeps every frame
-
-* fix(rewards): truncate RoboMeter frame-step indices as upstream does
-
-* feat(rewards): score datasets with TOPReward through lerobot-score
-
-* refactor(rewards): leave RoboMeter&amp;#39;s model code as #4553 has it and stop its scorer cropping prefixes
-
-* fix(rewards): apply TOPReward&amp;#39;s success_threshold in its frame scorer as the old script did
-
-* fix(rewards): give the frame scorers&amp;#39; processors a flat batch, as real pipelines expect
-
-* feat(rewards): score datasets with SARM through lerobot-score and keep its stage plots as visualize_sarm
-
-* test(rewards): skip the score tests without the dataset extra and port the FastWAM RA-BC test to scores
-
-* refactor(datasets): drop the old progress-file reader and add merge_scores() for parallel scoring
-
-* refactor(examples): score with add_score() and merge_scores() in the SLURM example and read scores in the progress video example
-
-* test(rewards): cover RA-BC&amp;#39;s missing-signal error; docs: pass a dataset root when scoring
-
-* fix(rewards): download only the selected episodes in lerobot-score
-
-* fix(rewards): store TOPReward&amp;#39;s default success_threshold as None in its score provenance
-
-* fix(train): keep loading old RA-BC training configs, dropping their progress-file fields
-
-* refactor(rewards): drop the TOPReward scorer&amp;#39;s success_threshold, which configs can no longer set
-
-* refactor(rewards): standardize prediction methods and output types
-
-* docs(rewards): disable autograd in inference examples
-
-* feat(datasets): add resumable annotations and selective frame reads
-
-* feat(rewards): add dataset scoring orchestration
-
-* refactor(rewards): adopt scorer contracts and batched frame reads
-
-* refactor(rewards): migrate consumers to annotation tables
-
-* refactor(datasets): remove legacy score storage APIs
-
-* fix(rewards): validate alignment, resume overwrites and retain tasks
-
-* refactor(robometer): remove obsolete reward output option
-
-* refactor(robometer): remove unused success threshold
-
-* refactor(rewards): remove outdated inference mode instructions from predict_progress()
-
-* refactor(topreward): remove obsolete success threshold
-
-* fix(rewards): handle config overrides during model loading
-
-* fix(topreward): preserve video metadata during preprocessing
-
-* refactor(tests): enhance progress assertions and add gradient checks in reward tests
-
-* fix(rewards): reject misaligned sparse annotations
-
-* fix(rewards): track task settings when resuming scoring
-
-* fix(rewards): correct scoring and training examples
-
-* refactor(datasets): drop get_frames and read scorer frames through dataset[i]
-
-Reading one camera of a 300-frame episode with get_frames was 1.3x to 1.5x
-faster than a dataset[i] loop, about 0.3 s per episode, which does not
-justify a new public LeRobotDataset method.
-
-- Remove LeRobotDataset.get_frames and DatasetReader.get_frames.
-- RoboMeter and TOPReward scorers read frames and the task from dataset[i].
-- SARM scorer reads image, state and task in one pass over the episode.
-- Update scorer test fakes and the dataset and scoring docs.
-
-* refactor(datasets): rename the annotation store to scores
-
-* docs(datasets): describe scores as named Parquet files, not tables
-
-* feat(scores): enhance score upload to update dataset version tag
-
-* nit(docs): Replace both separators with plain ASCII hyphens
-
-* refactor(rewards): defer custom task key forwarding
-
-* refactor(scoring): rename functions to private scope for clarity
-
-* refactor(sarm): move prediction visualization to examples
-
-* fix(datasets): validate score resume ranges and reject hidden names
-
-* fix(scores): remove the redundant identity JSON round trip and metadata replacement
-
-* refactor(logging): replace basicConfig with init_logging for improved logging setup
-
-* feat(score-config): enhance reward model loading with YAML and CLI overrides
-
-* refactor(scores): improve ScoreWriter finalization and error handling
-
-* refactor(rewards): reuse JSON loading utility and config registry
-
-* feat(scores): read named scores only when requested
-
-* feat(scores): load selected episodes with memory-mapped datasets
-
-* test(scores): cover existing scores after appending episodes
-
-* fix(scores): merge scores across appended dataset episodes
-
-* refactor(rewards): move scoring options into reward model configs
-
-* refactor(rewards): resolve reward model classes by config_class
-
-* fix(rewards): document the prediction contract and fix SARM inference examples
-
-- Document what `ProgressOutput.progress[:, t]` means and that choosing
-  which frames to read is model-specific.
-- State that prediction inputs must be on the model&amp;#39;s device, fix the
-  RoboMeter docs example accordingly, and move SARM `lengths` to the
-  video&amp;#39;s device.
-- Put the SARM preprocessor in eval mode in the docs and model card
-  snippets, so inference does not apply rewind or language perturbation.
-- Rewrite the SARM `predict_progress` docstring in the repository style and
-  add missing `Raises:` sections.
-
-* fix(rewards): make lerobot-score resume- and merge-safe and faster
-
-- Save model-specific scoring options (`num_subsampled_frames`,
-  `head_mode`, `stride`, `num_samples`) with checkpoints like other config
-  fields, instead of dropping them from config.json while
-  train_config.json kept them.
-- Move the scoring batch size from the RoboMeter and SARM configs to
-  `lerobot-score --batch_size`, passed through `make_frame_scorer`; it
-  changes speed and memory, not scores.
-- Default `--dataset_root` to `$HF_LEROBOT_HOME/&amp;lt;repo_id&amp;gt;`, as other
-  dataset-writing commands do, and fail on existing scores before loading
-  the model or downloading videos.
-- SARM scores with the normalization statistics saved with the checkpoint
-  (`policy_preprocessor.json`), as lerobot-eval does, so appending
-  episodes no longer changes the scores of existing episodes. The SARM
-  visualizer loads the same preprocessor.
-- Record every model setting that can change the scores in the
-  provenance, so resume and merge reject runs with different settings
-  such as `frame_gap` or `frame_pooling`.
-- Reject infinite RA-BC progress values, warn about selected episodes
-  without scores, and read the score columns in NumPy format
-  (1M frames: 15 s -&amp;gt; 1.6 s).
-- Merge scores by row group instead of rescanning every file per episode
-  (4000 episodes: 37 s -&amp;gt; 0.6 s).
-- Require TOPReward `num_samples &amp;gt;= 2`; one prefix gives no signal.
-- The SLURM example refuses to merge when a worker&amp;#39;s episodes are missing.
-- Fix docs and docstrings: RoboMeter scoring command, score download
-  behaviour, missing `Args:` sections, lazy logging arguments, and
-  &amp;quot;Parquet file&amp;quot; instead of &amp;quot;sidecar&amp;quot;.
-
-* feat(rewards): save SARM&amp;#39;s predicted subtask as a labeled signal
-
-* fix(rewards): guard SARM&amp;#39;s matplotlib import and address review
-
-- Import matplotlib in SARM&amp;#39;s RA-BC script only when it plots, so its test
-  runs without matplotlib.
-- Use relative imports inside the RoboMeter and TOPReward packages.
-- Move local test imports to the top and merge TOPReward&amp;#39;s missing-input
-  tests into one parametrized test.
-
-* fix(scores): reject repeated frame indices within an episode
-
-* fix(scores): reject scores whose rows no longer match the dataset&amp;#39;s episodes
-
-* fix(rewards): allow NaN only in signals whose descriptor sets allow_nan
-
-* fix(scores): raise clear errors for unsupported dataset types
-
-Writing scores requires a LeRobotDataset: a StreamingLeRobotDataset raised
-an AttributeError and now raises a TypeError. Reading or writing scores with
-a MultiLeRobotDataset raises a TypeError, since scores belong to one dataset.
-The snapshot-cache error names the root to load the dataset with instead.
-
-* feat(scores): add branch, tag_version and overwrite to push_scores_to_hub
-
-push_scores_to_hub takes branch and tag_version like
-LeRobotDataset.push_to_hub, and replaces scores already on the Hub only with
-overwrite=True. It still uploads only the score file, leaving the dataset
-card unchanged. lerobot-score forwards --overwrite and, with --push_to_hub,
-checks the Hub before loading the model.
-
-* feat(examples): convert old RA-BC progress files to named scores
-
-* refactor(rewards): say scores instead of reward scores in RA-BC errors
-
-* test(scores): score a noncontiguous episode selection
-
-* refactor(rewards): leave repeated frame indices to ScoreWriter
-
-* fix(scores): say how to get scores that are missing locally and on the Hub
-
-load_scores and load_scores_info raised pyarrow&amp;#39;s &amp;quot;Failed to open local
-file&amp;quot; when the named scores did not exist, for example when training RA-BC
-on a dataset that only has an old sarm_progress.parquet. They now raise a
-FileNotFoundError that names where they looked, including the Hub revision,
-and points to lerobot-score and the progress file converter.
-
-* refactor(rewards): name score signals &amp;lt;model&amp;gt;.&amp;lt;signal&amp;gt; next to each model&amp;#39;s config
-
-* refactor: import the scores API and RewardModelConfig from their packages
-
-* feat(lerobot-score): use the dataset flags of other dataset commands and forward push options
-
-* refactor(rewards): share interpolate_progress between the SARM and TOPReward scorers
-
-* docs(rewards): warn about the removed RA-BC scripts and fix the SARM visualizer&amp;#39;s imports
-
-* test(fastwam): give the RA-BC weighter&amp;#39;s fake dataset an episodes attribute
-
-* docs(rewards): list SARM stage signals and use --root in the scoring examples
-
-* docs(rewards): call one score file &amp;quot;a score&amp;quot;, run the examples with uv run and import logging at module level
-
-* test(rewards): give the RoboMeter scoring tests a VLM config so they run without transformers&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/0e2e6e82473103f05ec83b05c41ed75e651bc802</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/0e2e6e82473103f05ec83b05c41ed75e651bc802" />
-    <ns0:title>
-        fix(pi0): mask padded actions in the loss (#5106)
-    </ns0:title>
-    <ns0:updated>2026-12-01T17:29:27Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/118985648?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>johyeongseob</ns0:name>
-      <ns0:uri>https://github.com/johyeongseob</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(pi0): mask padded actions in the loss (#5106)
-
-* test(pi0): reproduce padded actions counted in the loss
-
-PI0Policy.forward ignores action_is_pad, so padded end-of-episode steps are averaged into the loss and receive gradient. These tests fail until the loss masks them.
-
-* fix(pi0): mask padded actions in the loss
-
-LeRobot pads action chunks past the episode end by repeating the last action and flags those steps in action_is_pad. PI0Policy.forward ignored the flag, so padded steps were averaged into the loss and received gradient. Zero them out and normalize over valid (time, action) entries, matching SmolVLA (#3434). Behavior without action_is_pad is unchanged.
-
-* test(pi0): run padded-action tests without transformers
-
-* fix(pi0): validate action_is_pad shape, dtype and device
-
-Co-authored-by: Yida Weng &amp;lt;84164537+YidaWeng@users.noreply.github.com&amp;gt;
-
-* fix(pi0): exclude padded steps from loss_per_dim
-
-* test(pi0): condense padded-action tests
-
----------
-
-Co-authored-by: Yida Weng &amp;lt;84164537+YidaWeng@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/f60ecbf088f39f5f45026a05cc62eb082de9e353</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/f60ecbf088f39f5f45026a05cc62eb082de9e353" />
-    <ns0:title>
-        fix(pi05): mask padded actions in the loss (#5108)
-    </ns0:title>
-    <ns0:updated>2026-12-01T17:26:31Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/118985648?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>johyeongseob</ns0:name>
-      <ns0:uri>https://github.com/johyeongseob</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(pi05): mask padded actions in the loss (#5108)
-
-* test(pi05): reproduce padded actions counted in the loss
-
-PI05Policy.forward ignores action_is_pad: _reduce_training_rtc_loss only excludes the training RTC prefix, so padded end-of-episode steps are averaged into the loss and receive gradient, with or without training RTC. These tests fail until the loss masks them.
-
-* fix(pi05): mask padded actions in the loss
-
-PI05Policy.forward ignored action_is_pad: the loss mask only covered the training RTC prefix, so padded end-of-episode steps were averaged into the loss and received gradient. Combine action_is_pad with the RTC prefix into one loss mask for the loss and loss_per_dim, normalizing over valid (time, action) entries as in pi0 (#5106) and SmolVLA (#3434). The RTC prefix passed to the model is unchanged.
-
-* test(pi05): run padded-action tests without transformers
-
-The tests use stubbed model outputs and PI05Policy imports transformers lazily, so the importorskip skipped the whole file in Fast Tests for no reason.
-
-* refactor(pi05): rename loss mask to loss_mask and valid_mask
-
-* fix(pi05): validate action_is_pad shape, dtype and device
-
-Co-authored-by: Yida Weng &amp;lt;84164537+YidaWeng@users.noreply.github.com&amp;gt;
-
-* test(pi05): condense padded-action tests
-
----------
-
-Co-authored-by: Yida Weng &amp;lt;84164537+YidaWeng@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/87e01cf5aab339f988e0431c103df9b03475fc7d</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/87e01cf5aab339f988e0431c103df9b03475fc7d" />
-    <ns0:title>
-        chore(dependencies): bump rerun-sdk to &gt;=0.38.1,&lt;0.45.0 (#5294)
-    </ns0:title>
-    <ns0:updated>2026-12-01T17:17:30Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/14833076?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>oxkitsune</ns0:name>
-      <ns0:uri>https://github.com/oxkitsune</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): bump rerun-sdk to &amp;gt;=0.38.1,&amp;lt;0.45.0 (#5294)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>

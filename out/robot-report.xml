@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 00:54:48 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 20:21:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,164 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Inside Neuralink’s brain-controlled robot arm</title>
+		<link>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/</link>
+					<comments>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/#respond</comments>
+		
+		<dc:creator>The Robot Report Staff</dc:creator>
+		<pubDate>Wed, 09 Dec 2026 19:41:35 +0000</pubDate>
+				<category>Arms / Manipulators</category>
+		<category>Artificial Intelligence</category>
+		<category>Artificial Intelligence / Cognition</category>
+		<category>Design / Development</category>
+		<category>Healthcare Robotics</category>
+		<category>Markets / Industries</category>
+		<category>News</category>
+		<category>Robots / Platforms</category>
+		<category>Technologies</category>
+		<category>Neuralink</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590446</guid>
+
+					<description>&lt;p&gt;Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"&gt;Inside Neuralink’s brain-controlled robot arm&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe title="Neuralnauts | Billy" width="740" height="416" src="https://www.youtube.com/embed/8cfnbMmMzY4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Neuralink this week announced that users of its brain computer-interface (BCI), the N1 implant, can independently control robot arms.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.therobotreport.com/tag/neuralink/" target="_blank" rel="noopener"&gt;Neuralink&amp;#8217;s&lt;/a&gt; BCI is an implant that goes into the motor cortex, the brain region that controls movement. When someone intends to reach or grasp something, the N1 Implant records the signals, then translates them in real time into commands that move a robotic arm.&lt;/p&gt;
+&lt;p&gt;For the past two years, Neuralink has been working with clinical trial participants through virtual and in-person sessions to develop and test new features, and improve the overall safety, stability, and reliability of N1’s ability to control an assistive robotic arm.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;It recently received FDA approval to start the &lt;a href="https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/" target="_blank" rel="noopener"&gt;LINK Pivotal Study&lt;/a&gt;, to investigate independent robotic arm use with an implantable BCI. This allowed participants to handle everyday tasks on their own for the first time in years.&lt;/p&gt;
+&lt;p&gt;“This was the first Thanksgiving in nine years that I was able to feed myself, and my mom was able to sit down next to me and eat her own meal as opposed to feeding me… I already can’t imagine my life without the BCI and without this arm,” a Neuralinks study participant said of their experiences using the robot.&lt;/p&gt;
+&lt;p&gt;Now that users are able to experiment with the robotic arm on their own, Neuralink has access to large amounts of new data. This has allowed it to build, test, and deploy updates faster, it said. In recent months, Neuralink highlighted three key advancements:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Developing a compound calibration task to enable simultaneous control of multiple degrees of freedom (DoF) instead of one DoF at a time.&lt;/li&gt;
+&lt;li&gt;Incorporating nonlinear velocity mapping and low-speed independent-use data to reduce the incidence of stick-slip motion.&lt;/li&gt;
+&lt;li&gt;Applying continuous learning to filter and auto-classify independent-use data to further expand dynamic range.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This latest milestone is an early step in Neuralink&amp;#8217;s longer-term goal to allow people with paralysis to regain the ability to move their bodies by using implants to bridge the damaged connections between upper and lower motor neurons.&lt;/p&gt;
+&lt;p&gt;Noland Arbaugh, the world’s first human Neuralink user, talked about his experiences with the technology during the 2026 &lt;a href="https://www.roboticssummit.com/" target="_blank" rel="noopener"&gt;Robotics Summit &amp;amp; Expo&lt;/a&gt;, an event that is produced by &lt;em&gt;The Robot Report&lt;/em&gt;. Arbaugh also gave a live demonstration of the BCI in action by playing a virtual game of chess against an audience member.&amp;nbsp;&lt;/p&gt;
+&lt;div id="attachment_590449" style="width: 2570px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled.jpg"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590449" class="size-full wp-image-590449" src="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled.jpg" alt="Arbaugh at the 2026 Robotics Summit &amp;amp; Expo. " width="2560" height="1707" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled.jpg 2560w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-1024x683.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-1536x1024.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-2048x1366.jpg 2048w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-357x238.jpg 357w" sizes="(max-width: 2560px) 100vw, 2560px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590449" class="wp-caption-text"&gt;Noland Arbaugh, the world&amp;#8217;s first human Neuralink user, at 2026 Robotics Summit &amp;amp; Expo 2026.&lt;/p&gt;&lt;/div&gt;
+&lt;h2&gt;Adding more degrees of freedom&lt;/h2&gt;
+&lt;p&gt;When Neuralink started its clinical trials, it didn’t immediately jump to having a person control a robot with seven degrees of freedom (DoF). It started small, with having participants control a computer cursor with the BCI.&lt;/p&gt;
+&lt;p&gt;The cursor only requires encoding two independent degrees of freedom to move across the horizontal and vertical axes of a computer screen. The team worked their way up to controlling a much more complex robotic arm. But the robotic arm itself is a step along the way to controlling a human arm and hand, which together include more than 27 DoF.&lt;/p&gt;
+&lt;p&gt;Every DoF makes the decoding problem harder. Each DoF must be teased apart from the others within the sam stream of neural activity. At times, these patterns overlap, and one action, like rotating the wrist, can leak into another, like closing the hand. This is called cross contamination, and it gets harder to avoid it with each additional DoF.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Typical interfaces for controlling robotic arms require users to move in one or two axes at a time. Users have to toggle between modes to move from translating the hand to rotating the wrist to opening or closing the gripper. But natural reaching doesn&amp;#8217;t work this way. During a reach-to-grasp movement, the hand moves toward the object, rotates, and opens to fit it, all at the same time.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;The current hardware approved for the CONVOY study is a robotic arm with seven joints and a gripper. Participants control seven DoF at once, letting them complete everyday tasks without ever switching modes. Six degrees of freedom position and orient the hand in 3D space, while the seventh opens and closes the gripper.&lt;/p&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe title="Assistive Robotic Arm | Neuralink" width="740" height="416" src="https://www.youtube.com/embed/z3Cy5cSATbw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2&gt;Building towards complex movements&lt;/h2&gt;
+&lt;p&gt;Neuralink’s model training pipeline consists of two key tasks: open-loop (OL) data collection and closed-loop (CL) calibration.&lt;/p&gt;
+&lt;p&gt;OL involves showing a participant a virtual hand executing different motions (e.g., translating in 3D space, grasping, rolling, pitching, yawing) and asking them to imagine moving their own hand in the same way. This pairs neural activity with intended movements to train an initial decoder.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Next, the participant takes control of the virtual hand, guiding it toward target poses in CL calibration. Seeing the hand respond in real time lets the participant make adjustments, generating more precise data that updates the model and sharpens control.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Neuralink initially designed OL and CL calibration around one movement at a time. After a brief calibration, participants could control each of the seven DoF individually, yet struggled to blend them into fluid, combined motion. In practice, everyday actions demand exactly that: bringing a fork to your mouth requires translating, rolling, and pitching all at once.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;To understand why, Neuralink compared neural activity from single-axis and compound calibration blocks in its foundation model’s latent space, projected onto its principal components. Activity during a compound movement was not simply the superposition of each movement performed alone; it formed a distinct representation of its own.&lt;/p&gt;
+&lt;p&gt;The motor cortex composes movements nonlinearly, so a decoder trained only on isolated axes encountered compound intent out of distribution. To give the decoder the data it was missing, Neuralink said it built more naturalistic compound movement calibration tasks.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;In compound calibration, the participant is asked to imagine performing simultaneous, multi-axis movements. For example, rotating the wrist while moving the arm forward to open a door. Neuralink designed new visual cues to guide participants through more complex trajectories.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;The combination of multi- and single-axis calibration has resulted in visibly more natural movement and reduced eating cycle times by over 40%.&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;h2&gt;What comes next for Neuralink?&lt;/h2&gt;
+&lt;p&gt;Neuralink says that seven DoF is only the starting point. Making robotic arms and hands feel like natural extensions of the body will take work across machine learning, robot hardware and software, neuroscience, and more.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;It&amp;#8217;s next areas of exploration include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;High DoF control: full decoding of hands, fingers, and arms (over 27 DoF on each side), improving dexterity, and expanding to other regions of the brain important for motor control.&lt;/li&gt;
+&lt;li&gt;Stimulation feedback for sensation and proprioception: feeding force, speed, position, and sensation from the robot back to the user, so users can feel the world around them.&lt;/li&gt;
+&lt;li&gt;Foundation modeling: single and multi-participant foundation models that include neural dynamics and leverage increasingly large control data sets.&lt;/li&gt;
+&lt;li&gt;Shared autonomy: mixing human-in-the-loop control with the growing availability of physical AI and autonomous robotic systems to most effectively give users independence.&lt;/li&gt;
+&lt;li&gt;Providing superhuman ability: giving users abilities beyond those of able-bodied humans.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"&gt;Inside Neuralink’s brain-controlled robot arm&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>A surgeon’s take on J&amp;J’s Monarch robot for kidney stones</title>
+		<link>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/</link>
+					<comments>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/#respond</comments>
+		
+		<dc:creator>Brianna Wessling</dc:creator>
+		<pubDate>Wed, 09 Dec 2026 15:40:38 +0000</pubDate>
+				<category>Artificial Intelligence</category>
+		<category>Artificial Intelligence / Cognition</category>
+		<category>Design / Development</category>
+		<category>Food &amp; Drug Administration</category>
+		<category>Healthcare Robotics</category>
+		<category>Markets / Industries</category>
+		<category>News</category>
+		<category>Robots / Platforms</category>
+		<category>Surgical / Interventional Systems</category>
+		<category>Johnson &amp; Johnson</category>
+		<category>Johnson and Johnson</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590442</guid>
+
+					<description>&lt;p&gt;“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free."&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"&gt;A surgeon’s take on J&amp;#038;J’s Monarch robot for kidney stones&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;div id="attachment_590443" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590443" class="size-full wp-image-590443" src="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured.jpg" alt="Johnson &amp;amp; Johnson's Monarch Platform, featuring the surgeon console and three robotic arms. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-368x238.jpg 368w" sizes="auto, (max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590443" class="wp-caption-text"&gt;Johnson &amp;amp; Johnson said kidney stone surgery is Monarch&amp;#8217;s first application in urology, setting a foundation for applications across endourology. | Source: Johnson &amp;amp; Johnson&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;UCI Health last week completed the first commercial cases with Johnson &amp;amp; Johnson&amp;#8217;s Monarch Platform for Urology. The FDA cleared Monarch for urology in 2022.&lt;/p&gt;
+&lt;p&gt;Dr. Jaime Landman, chair of the Department of Urology and professor of urology &amp;amp; radiology, and Dr. Roshan Patel, vice chair and associate professor of clinical urology, performed the first procedures. Landman has worked on the Monarch platform for more than 10 years, dating back before &lt;a href="https://www.therobotreport.com/jj-acquires-auris-health-34b/"&gt;J&amp;amp;J acquired the technology along with Auris Health for $3.4 billion&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;“It was just unbelievably exciting,&amp;#8221; Landman told&amp;nbsp;&lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt; about the first procedure. &amp;#8220;The patient not only did well but was discharged very quickly and was stone free.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://www.jnjmedtech.com/en-US/products/robotics/monarch-platform/urology/" target="_blank" rel="noopener"&gt;Monarch Platform&lt;/a&gt; integrates robotic control with advanced instruments, electromagnetic guidance, and fluid management. The Monarch Platform has already been at work in lung bronchoscopy procedures since before &lt;a href="https://www.therobotreport.com/tag/johnson-johnson/" target="_blank" rel="noopener"&gt;J&amp;amp;J&lt;/a&gt; &lt;a href="https://www.therobotreport.com/jj-acquires-auris-health-34b/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; it in 2019. It gained FDA approval to access the urinary tract in 2022.&lt;/p&gt;
+&lt;p&gt;UCI Health is the University of California, Irvine’s academic health system. It comprises six hospitals, a comprehensive cancer center in Orange County, and dozens of outpatient locations in Southern California.&amp;nbsp;&lt;/p&gt;
+&lt;h2&gt;Current kidney stone treatment is lacking, Landman said&lt;/h2&gt;
+&lt;p&gt;The number of Americans struggling with kidney stones is rising, and existing treatments aren&amp;#8217;t consistently effective at removing them.&lt;/p&gt;
+&lt;p&gt;“Back in the 60s and 70s, 3% of the American population had [kidney stones]. We changed our diet and our food supply, among other things, and now it&amp;#8217;s 10% of the American population,” Landman said. J&amp;amp;J estimates the risk of recurrence is 50% or greater within 10 years of the initial episode.&lt;/p&gt;
+&lt;p&gt;In the last 30 years, Landman has seen many advances in the field. Surgeons have transitioned from rigid endoscopes to flexible endoscopes that can navigate the urinary tract. Now, surgeons use lasers to break up stones. Despite this, there’s still a lot of room for improvement, and &lt;a href="https://www.therobotreport.com/category/robots-platforms/surgical-intervention/" target="_blank" rel="noopener"&gt;surgical robotics&lt;/a&gt; could help.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;The very best stone surgeons have 55% stone free rates,&amp;#8221; Landman said. &amp;#8220;So, if you have a kidney stone or someone in your family does, the last thing you want to hear is that you could flip a coin and see if we’re actually going to be successful in eliminating what you came to surgery for.”&lt;/p&gt;
+&lt;div align="center"&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="The Next Era of Endourology Is Here: Introducing the MONARCH Platform for Urology | J&amp;amp;J MedTech" width="740" height="416" src="https://www.youtube.com/embed/vSfbfvT-VaA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2&gt;How Monarch helps surgeons access the kidney&lt;/h2&gt;
+&lt;p&gt;The FDA cleared Monarch for access to the urinary tract through the urethra, either alone or with access through the skin. In ureteroscopy, surgeons pass a small scope through the urethra and bladder to reach stones in the ureter or kidney. For larger kidney stones, surgeons often use percutaneous nephrolithotomy, a more technically demanding procedure that reaches the kidney through a small incision in the back, Landman said.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;You go through the patient’s back, punch a small needle through there, put a wire in, put either a balloon or dilators in, and then put a thick straw in the patient’s back. Then you use endoscopes to grind up that stone with either lasers or other technologies, and suck out the pieces or pull them out,” Landman said. “The problem is that simple task of getting that needle through somebody’s back into the kidney is not a simple task. It is incredibly difficult, and there are people who are masters of that. I am not. I use a very simple technique because I’m just not great at the very advanced techniques.”&lt;/p&gt;
+&lt;p&gt;Landman said Monarch makes it easier for him to place the needle.&lt;/p&gt;
+&lt;p&gt;“It’s just incredibly precise. If it’s more than a millimeter or two off now, I’m surprised,&amp;#8221; Landman said. &amp;#8220;Back in the day, if you got in and you were even close, you were happy.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;Landman highlighted the system’s electromagnetic navigation, which tracks the ureteroscope and a sensor-equipped needle to help guide the surgeon to a target inside the kidney.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;It’s able to take something that’s incredibly difficult and democratize it. It’s incredibly easy and more precise than any humans ever have been able to do before with the robot’s assistance,” Landman said. “The more subtle background things that this robot does beautifully is it has a bespoke fluid management system.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;With Monarch, the surgeon has control over how much irrigation fluid to use to help wash away blood and debris.&lt;/p&gt;
+&lt;h2&gt;A comfortable working environment&lt;/h2&gt;
+&lt;p&gt;Landman said Monarch makes the procedures easier for him to perform. With traditional endoscopes, a surgeon has to stand in an awkward position for long periods.&lt;/p&gt;
+&lt;p&gt;“A lot of surgeons have back and neck injuries because of the way we have to hold our scopes,&amp;#8221; Landman said. &amp;#8220;Now, you sit in a comfortable chair, and you’ve got your controller.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;This can translate to better focus for the surgeon. “The less cognitive load and stress load you have on your body, the more you can precisely concentrate on a very meticulous piece of surgery and do a better job,&amp;#8221; he said. &amp;#8220;Not only will that preserve the surgeon and their staff, but it will also, hopefully, provide better outcomes. Getting that stone-free rate from 55% closer to 100% is exactly what this robot’s about.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;Landman said systems like Monarch could make percutaneous access easier for new surgeons to learn. “I think the need to learn how to get percutaneous access will ultimately vaporize, because this is democratizing,&amp;#8221; he added. &amp;#8220;It allows anyone to do it really easily.&amp;#8221;&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;h2&gt;What comes next for Monarch?&lt;/h2&gt;
+&lt;p&gt;While the early results with Monarch have been promising, Landman said more data is needed to determine whether Monarch improves patient outcomes.&lt;/p&gt;
+&lt;p&gt;“Intuitively, I have a feeling this is going to help really improve outcomes. I’m going to be cautiously optimistic until we have some data,&amp;#8221; Landman said.&lt;/p&gt;
+&lt;p&gt;Landman sees a potential future application in &lt;a href="https://www.cancer.org/cancer/types/bladder-cancer/about/key-statistics.html" target="_blank" rel="noopener"&gt;upper tract urothelial carcinoma&lt;/a&gt;, a cancer that can arise in the lining of the ureter or the renal pelvis, the part of the kidney that collects urine.&lt;/p&gt;
+&lt;p&gt;“Bladder cancer disease, which is actually transitional cell carcinoma, doesn’t just exist in the bladder. It exists in that tube that goes up to the kidney and in the lining of the kidney. Those upper tract cancers are very difficult to manage because it’s pretty easy to get to the bladder. You can go through the urethra. This robot gets into the kidney and the ureter beautifully.”&lt;/p&gt;
+&lt;p&gt;Landman is working with Dr. Michael Daneshvar, a urologic oncologist at UCI Health, to explore the system’s potential for treating the disease. For selected patients, endoscopic ablation, which destroys tumor tissue in place, can be an option alongside surgery to remove affected tissue or organs. Landman is interested in whether the platform can help surgeons target tumors more precisely during ablation.&lt;/p&gt;
+&lt;p&gt;&amp;#8220;In the end, the mechanism by which we ablate tissue is far less important than the precise nature of the targeting,&amp;#8221; Landman said. &amp;#8220;I think we will have lots of opportunities to use electromagnetic targeting systems like this with fiducials to maybe partially eliminate the need for extirpative surgeries, which are much more invasive.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"&gt;A surgeon’s take on J&amp;#038;J’s Monarch robot for kidney stones&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Why biomechanical accuracy matters more than photorealism in humanoid training</title>
 		<link>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/</link>
 					<comments>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/#respond</comments>
@@ -38,17 +196,17 @@
 					<description>&lt;p&gt;1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"&gt;Why biomechanical accuracy matters more than photorealism in humanoid training&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;div id="attachment_590439" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590439" class="size-full wp-image-590439" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg" alt="screenshot of the nexus command center." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-368x238.jpg 368w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590439" class="wp-caption-text"&gt;Using X-ray view within the command center, an operator can view the underlying physics of the simulation, include forces and vectors. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+										<ns3:encoded>&lt;div id="attachment_590439" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590439" class="size-full wp-image-590439" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg" alt="screenshot of the nexus command center." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-368x238.jpg 368w" sizes="auto, (max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590439" class="wp-caption-text"&gt;Using X-ray view within the command center, an operator can view the underlying physics of the simulation, include forces and vectors. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;1HMX introduced Nexus, a physics-rich embodiment engine. Nexus turns small batches of biomechanically accurate human demonstrations into large-scale, multimodal training datasets for humanoid robots.&lt;/p&gt;
 &lt;p&gt;Nexus is an agentic solution that combines development agents with an embodied-agent SDK. Development agents can use APIs and natural-language instructions to build or modify virtual environments, place and configure objects, and connect applications to the engine. Embodied agents can control a simulated human avatar and receive the same kinds of sensory inputs available in the platform. This includes visual and physics-related data.&lt;/p&gt;
 &lt;p&gt;&amp;#8220;At 1HMX, our mission is to bridge the gap between humans and machines,&amp;#8221; said Joe Baddeley, the CEO of 1HMX. &amp;#8220;Nexus Engine closes that gap from both sides, letting humans step into lifelike digital bodies while distilling their experience into rich training data for the next generation of AI and robots.&amp;#8221;&lt;/p&gt;
 &lt;p&gt;The goal is to use a relatively small amount of human demonstration in a realistic, physics-rich simulation, then have agents generate many varied synthetic demonstrations at scale. The synchronized NXR data can include visual views alongside body movement, contact, forces, and object states. Jake Rubin, the president of immersive technology at &lt;a href="https://www.therobotreport.com/tag/1hmx/" target="_blank" rel="noopener"&gt;1HMX&lt;/a&gt;, described this as a way to expand human demonstration data. It&amp;#8217;s not a complete substitute for real-world training or the need for models to retarget and generalize to different embodiments and settings.&lt;/p&gt;
 &lt;p&gt;&amp;#8220;Nexus is designed to be an embodiment engine,&amp;#8221; Rubin told &lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;. &amp;#8220;So it&amp;#8217;s designed to combine all of the tools that you need for simulating the human body and putting humans or AI systems in that body.”&lt;/p&gt;
-&lt;div id="attachment_590440" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-590440" class="size-full wp-image-590440" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg" alt="screen show the nexus editor window." width="770" height="419" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-300x163.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-150x82.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-768x418.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-368x200.jpg 368w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590440" class="wp-caption-text"&gt;The simulated environment is a photorealistic world in which every element is interactive, with realistic physics. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+&lt;div id="attachment_590440" style="width: 780px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590440" class="size-full wp-image-590440" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg" alt="screen show the nexus editor window." width="770" height="419" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-300x163.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-150x82.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-768x418.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-368x200.jpg 368w" sizes="auto, (max-width: 770px) 100vw, 770px" /&gt;&lt;p id="caption-attachment-590440" class="wp-caption-text"&gt;The simulated environment is a photorealistic world in which every element is interactive, with realistic physics. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
 &lt;h2&gt;The key is accurate human representation&lt;/h2&gt;
 &lt;p&gt;Rubin continued, &amp;#8220;Nexus Engine is designed to provide one simulated human body and the infrastructure around it to simulate interactions with the environment that an AI agent can pilot for training or synthetic demonstration purposes. A robot can learn from, and a person can step into either for immersive experience or to generate training datasets.”&lt;/p&gt;
 &lt;p&gt;The tool enables the creation of physiologically accurate virtual human models. Nexus creates a digital human using a few simple body measurements and a custom anthropometric regression model. It estimates the person’s skeleton and body segments, joint locations and range of motion, and the force their muscle groups can apply. Rubin said the model is generally calibrated to the person’s body within about 5%.&lt;/p&gt;
-&lt;div id="attachment_590437" style="width: 510px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" aria-describedby="caption-attachment-590437" class="size-full wp-image-590437" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg" alt="1HMX Nexus avatar illustration." width="500" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg 500w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-300x300.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-150x150.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-238x238.jpg 238w" sizes="(max-width: 500px) 100vw, 500px" /&gt;&lt;p id="caption-attachment-590437" class="wp-caption-text"&gt;Within Nexus, users create highly accurate avatars to enable accurate feedback on actions and operations within the virtual world. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
+&lt;div id="attachment_590437" style="width: 510px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590437" class="size-full wp-image-590437" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg" alt="1HMX Nexus avatar illustration." width="500" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar.jpg 500w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-300x300.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-150x150.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-238x238.jpg 238w" sizes="auto, (max-width: 500px) 100vw, 500px" /&gt;&lt;p id="caption-attachment-590437" class="wp-caption-text"&gt;Within Nexus, users create highly accurate avatars to enable accurate feedback on actions and operations within the virtual world. | Credit: 1HMX&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;The focus is on biomechanical accuracy, rather than photorealistic appearance. The avatar is intended to move and interact like the person’s actual body, which Rubin said helps produce more accurate input data. The system also exposes avatar generation through an SDK, so developers can create populations of differently sized or shaped digital humans.&lt;/p&gt;
 &lt;p&gt;Rubin continued, “We really think that we have a way here to kind of short-circuit this fundamental trade-off of: do you go collect really expensive, time-consuming, not very scalable human data bit by bit, or do you simulate scale? It doesn&amp;#8217;t have to be either or.”&lt;/p&gt;
 &lt;p&gt;When combined with haptic gloves and 1HMX&amp;#8217;s &lt;a href="https://www.therobotreport.com/1hmx-introduces-nexus-nx1-for-full-body-motion-capture-teleoperation/" target="_blank" rel="noopener"&gt;Virtuix Omni One station&lt;/a&gt;, a human operator can experience an immersive virtual environment with sensory feedback.&lt;/p&gt;
@@ -740,143 +898,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Proception takes hands-first approach with Pro-1 robot</title>
-		<link>https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/</link>
-					<comments>https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/#respond</comments>
-		
-		<dc:creator>Steve Crowe</dc:creator>
-		<pubDate>Tue, 01 Dec 2026 17:08:29 +0000</pubDate>
-				<category>Academia / Research</category>
-		<category>Arms / Manipulators</category>
-		<category>End Effectors / Grippers</category>
-		<category>End of Arm Tooling</category>
-		<category>Grippers</category>
-		<category>News</category>
-		<category>Research</category>
-		<category>Startups</category>
-		<category>Technologies</category>
-		<category>Proception</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590391</guid>
-
-					<description>&lt;p&gt;Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"&gt;Proception takes hands-first approach with Pro-1 robot&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="Proception Launches Pro-1 robot for dexterous manipulation research" width="740" height="416" src="https://www.youtube.com/embed/PUUr5KV8iL8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;p&gt;Dexterous manipulation remains one of the most difficult and expensive challenges in robotics. Proception is looking to make the technology more accessible to developers with the introduction of Pro-1, a two-armed research robot designed to learn from human demonstrations.&lt;/p&gt;
-&lt;p&gt;The Mountain View, Calif.-based startup today introduced the Pro-1 for $65,000, including a pair of its tendon-driven ProHand Gen 2 dexterous hands. The hands alone retail for $50,000.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.proception.ai/" target="_blank" rel="noopener"&gt;Proception&lt;/a&gt; has already started shipping the Pro-1, which it is targeting at robotics researchers and industrial companies exploring dexterous manipulation applications. The robot consists of an upper torso mounted on a non-motorized, wheeled stand that can be manually moved between workstations.&lt;/p&gt;
-&lt;p&gt;Founded in 2024, Proception has 25 employees and has raised $11 million in seed funding. The company was co-founded by CEO Jay Li and Jack Xu, both of whom previously worked on &lt;a href="https://www.therobotreport.com/tag/tesla/"&gt;Tesla&amp;#8217;s Optimus humanoid&lt;/a&gt;. Li led tactile sensing efforts, while Xu led modeling infrastructure for simulation and control.&lt;/p&gt;
-&lt;p&gt;Tesla sued Li and Proception in June 2025, alleging misappropriation of trade secrets related to the Optimus humanoid robot. The parties reached a settlement in June 2026.&lt;/p&gt;
-&lt;h2&gt;Proception takes a hands-first approach&lt;/h2&gt;
-&lt;p&gt;The &lt;a href="https://www.proception.ai/product/pro/gen1" target="_blank" rel="noopener"&gt;Pro-1&lt;/a&gt; features 59 degrees of freedom (DoF), including 20 in each hand, seven in each arm, three in the waist, and two in the neck. Each arm has a payload capacity of 5 kg (11 lb.), excluding the weight of the hand.&lt;/p&gt;
-&lt;p&gt;The robot features compliant torque control, 1 kHz EtherCAT communication, and a RealSense camera mounted in its head. An NVIDIA Jetson Orin handles joint control, while policy inference runs on external compute.&lt;/p&gt;
-&lt;p&gt;The economics of the Pro-1 help explain Proception&amp;#8217;s development strategy. The standalone retail price of its dexterous hands represents approximately 77% of the purchase price of the entire robot.&lt;/p&gt;
-&lt;p&gt;“We started with the $50,000 problem first, then followed up with the $15,000 problem,” Li told &lt;em&gt;The Robot Report&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;Li said the upper body could eventually be integrated with a mobile platform, but the company&amp;#8217;s immediate priority is advancing manipulation capabilities.&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;h2&gt;Improving the reliability of tendon-driven hands&lt;/h2&gt;
-&lt;p&gt;One of the major engineering challenges facing developers of dexterous robot hands is balancing manipulation capabilities with reliability, cost, and manufacturability.&lt;/p&gt;
-&lt;p&gt;Proception has spent two years developing and refining its hands. Li, who also previously worked at Apple, said he has tried to bring the engineering discipline of the consumer electronics industry to robotics development.&lt;/p&gt;
-&lt;p&gt;“If we were to build a prototype, we would have done that in five months,” he said. “Essentially, we&amp;#8217;re building robots like consumer electronics.”&lt;/p&gt;
-&lt;p&gt;Proception&amp;#8217;s tendon-driven design allows it to house the motors in the forearm while maintaining a human-like hand form factor. This also provides additional space for active cooling.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://www.proception.ai/product/pro-hand/gen2" target="_blank" rel="noopener"&gt;ProHand Gen 2&lt;/a&gt; features six times the thermal margin of its predecessor, according to Proception. The company also said it has tested the hands for 2 million cycles. To address the challenge of tendons stretching over time, Proception uses an automated calibration process. When triggered, the hand moves its fingers to mechanical limits to reestablish their positions.&lt;/p&gt;
-&lt;p&gt;Proception sources its tendon materials from U.S.-based polymer suppliers and works with other suppliers on motors, actuation, metal structures, and printed circuit boards. Final assembly, testing, and calibration take place at its headquarters in California.&lt;/p&gt;
-&lt;div align="center"&gt;
-&lt;div style="width: 740px;" class="wp-video"&gt;&lt;video class="wp-video-shortcode" id="video-590391-2" width="740" height="416" preload="metadata" controls="controls"&gt;&lt;source type="video/mp4" src="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4?_=2" /&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4"&gt;https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4&lt;/a&gt;&lt;/video&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;h2&gt;Learning from human demonstration&lt;/h2&gt;
-&lt;p&gt;In addition to developing dexterous manipulation hardware, Proception is working to address another bottleneck in robotics: collecting high-quality training data.&lt;/p&gt;
-&lt;p&gt;The company&amp;#8217;s &lt;a href="https://www.proception.ai/product/pro-glove/gen2"&gt;Proception Glove&lt;/a&gt; enables humans to collect tactile data while performing manipulation tasks. The same tactile-sensing glove technology is used on the robot&amp;#8217;s hands, helping bridge the gap between human demonstrations and robot execution.&lt;/p&gt;
-&lt;p&gt;In recent research, Proception reported an average success rate of 81.7% across three short manipulation tasks using policies trained on human demonstrations without any on-robot training data.&lt;/p&gt;
-&lt;p&gt;Li said Proception collected 250 demonstration episodes per object in the study, which took a human approximately one to two hours. He estimated that collecting comparable data through conventional teleoperation could take more than 10 hours.&lt;/p&gt;
-&lt;p&gt;The researchers trained their models from scratch. Li said combining human demonstration data with existing pretrained models could further improve performance.&lt;/p&gt;
-&lt;p&gt;“This proves the point that this skill can be learned from human demonstration alone,” he said.&lt;/p&gt;
-&lt;p&gt;The Pro-1 also supports conventional teleoperation using Meta Quest hardware.&lt;/p&gt;
-&lt;p&gt;While Proception has demonstrated its hardware handling objects ranging from dumbbells to gallon milk containers, those demonstrations were teleoperated. Li acknowledged that considerable work remains to translate the hardware&amp;#8217;s capabilities into autonomous manipulation skills.&lt;/p&gt;
-&lt;p&gt;“I think at this moment it&amp;#8217;s fair to say that hardware is mostly there, but there&amp;#8217;s definitely still a lot of work to be done on the data collection and also the model training side,” he said.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"&gt;Proception takes hands-first approach with Pro-1 robot&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		<enclosure url="https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4" length="1872522" type="video/mp4" />
-
-			</item>
-		<item>
-		<title>How Generative Bionics built a humanoid robot in six months</title>
-		<link>https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/</link>
-					<comments>https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/#respond</comments>
-		
-		<dc:creator>The Robot Report Staff</dc:creator>
-		<pubDate>Tue, 01 Dec 2026 05:34:29 +0000</pubDate>
-				<category>Humanoids</category>
-		<category>News</category>
-		<category>Opinion</category>
-		<category>Podcast</category>
-		<category>Generative Bionics</category>
-		<category>humanoid</category>
-		<category>Samsung</category>
-		<category>XPENG Robotics</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590385</guid>
-
-					<description>&lt;p&gt;Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"&gt;How Generative Bionics built a humanoid robot in six months&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;iframe loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2447922366&amp;amp;color=%23ff5500&amp;amp;auto_play=false&amp;amp;hide_related=false&amp;amp;show_comments=true&amp;amp;show_user=true&amp;amp;show_reposts=false&amp;amp;show_teaser=true" width="100%" height="166" frameborder="no" scrolling="no"&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;"&gt;&lt;a style="color: #cccccc; text-decoration: none;" title="The Robot Report Podcast" href="https://soundcloud.com/robot-report-podcast" target="_blank" rel="noopener"&gt;The Robot Report Podcast&lt;/a&gt; · &lt;a style="color: #cccccc; text-decoration: none;" title="How Generative Bionics built a humanoid robot in six months" href="https://soundcloud.com/robot-report-podcast/how-generative-bionics-built-a" target="_blank" rel="noopener"&gt;How Generative Bionics built a humanoid robot in six months&lt;/a&gt;&lt;/div&gt;
-&lt;p&gt;In Episode 272 of &lt;a href="https://www.therobotreport.com/category/podcast/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt; Podcast&lt;/a&gt;, we talk with Daniele Pucci, CEO of Generative Robotics. This episode also features the final interview with cohost Gene Demaitre.&lt;/p&gt;
-&lt;div id="attachment_586309" style="width: 1010px" class="wp-caption aligncenter"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-586309" class="size-full wp-image-586309" src="https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured.jpg" alt="Daniele Pucci with four humanoid robots developed at IIT." width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured-768x498.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2025/12/Daniele_Pucci-generativebionics-featured-368x238.jpg 368w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /&gt;&lt;p id="caption-attachment-586309" class="wp-caption-text"&gt;Daniele Pucci, the CEO and co-founder of Generative Bionics. | Source: Generative Bionics&lt;/p&gt;&lt;/div&gt;
-&lt;p dir="ltr"&gt;Daniele Pucci received his bachelor&amp;#8217;s and master&amp;#8217;s degrees in Control Engineering with highest honors from &amp;#8220;Sapienza&amp;#8221; University of Rome in 2007 and 2009, respectively. In 2013, he earned his PhD with a thesis prepared at INRIA Sophia Antipolis, France.&lt;/p&gt;
-&lt;p dir="ltr"&gt;From 2013 to 2021, he worked at the Istituto Italiano di Tecnologia (IIT), first as a postdoc on the balancing problem of the iCub &lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/" target="_blank" rel="noopener"&gt;humanoid&lt;/a&gt; robot, then leading the Dynamic Interaction Control lab on iCub walking, where he also laid the foundations of &amp;#8220;Aerial Humanoid Robotics.&amp;#8221;&lt;/p&gt;
-&lt;p dir="ltr"&gt;From September 2021 to December 2025, he was Research Director of the Artificial and Mechanical Intelligence department at IIT, a team of about forty members that combines AI and mechanics to devise the next generation of the &lt;a href="https://www.therobotreport.com/?s=iCub" target="_blank" rel="noopener"&gt;iCub humanoid robot&lt;/a&gt;.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Since January 2026, he has been the CEO of &lt;a href="https://www.therobotreport.com/tag/generative-bionics/" target="_blank" rel="noopener"&gt;Generative Bionics&lt;/a&gt;, a spinoff of the Italian Institute of Technology that raised &lt;a href="https://www.therobotreport.com/from-icub-to-humanoids-generative-bionics-raises-81m/" target="_blank" rel="noopener"&gt;€70M in funding&lt;/a&gt; to design, build, and produce humanoid robot companions for &lt;a href="https://www.therobotreport.com/category/markets-industries/manufacturing/" target="_blank" rel="noopener"&gt;manufacturing&lt;/a&gt;, healthcare, and surveillance applications.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2&gt;Show timeline&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;4:18 &amp;#8211; News of the week&lt;/li&gt;
-&lt;li&gt;21:20 &amp;#8211; &lt;a href="https://www.linkedin.com/in/daniele-pucci-78428420/" target="_blank" rel="noopener"&gt;Daniele Pucci&lt;/a&gt;, CEO of &lt;a href="https://www.therobotreport.com/tag/generative-bionics/"&gt;Generative Bionics&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;h2&gt;News of the week&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.therobotreport.com/china-imposes-export-controls-on-robotics/" target="_blank" rel="noopener"&gt;China imposes export controls on robotics&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.therobotreport.com/china-imposes-export-controls-on-robotics/" target="_blank" rel="noopener"&gt;Samsung to unveil humanoid robot at CES 2027 (Reuters)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery" target="_blank" rel="noopener"&gt;XPENG debuts new humanoid version (Tech Radar)&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="XPENG’s New IRON 2.0 Robot Just Got a MASSIVE Upgrade…" width="740" height="416" src="https://www.youtube.com/embed/RNuceOMbUuo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h2&gt;Sponsors&lt;/h2&gt;
-&lt;p&gt;&lt;span data-contrast="auto"&gt;The future of robotics isn&amp;#8217;t just about building smarter machines. &lt;/span&gt;&lt;span data-ccp-props="{}"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span data-contrast="auto"&gt;It&amp;#8217;s about making them work in the real world.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span data-contrast="auto"&gt;Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span data-contrast="auto"&gt;From intelligent automation to advanced Physical AI, Intel provides the compute, software, and ecosystem to help turn robotics innovation into real-world impact.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span data-contrast="auto"&gt;Explore what&amp;#8217;s possible at &lt;/span&gt;&lt;a href="https://www.intel.com/content/www/us/en/products/details/robotics.html?utm_source=therobotreport&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=ih-q4-promo" target="_blank" rel="noopener"&gt;&lt;span data-contrast="none"&gt;intel.com/robotics&lt;/span&gt;&lt;/a&gt;&lt;span data-ccp-props="{}"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;To learn how you can sponsor a future episode of &lt;em&gt;The Robot Report&lt;/em&gt; Podcast, contact Jami Brownlee at &lt;a href="mailto:jbrownlee@arrowfly.com" target="_blank" rel="noopener"&gt;jbrownlee@arrowfly.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Would you like to be a guest on a future episode? Contact Mike Oitzman at &lt;a href="mailto:moitzman@arrowfly.com" target="_blank" rel="noopener"&gt;moitzman@arrowfly.com&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"&gt;How Generative Bionics built a humanoid robot in six months&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
