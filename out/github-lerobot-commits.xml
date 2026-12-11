@@ -4,7 +4,120 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-09T17:41:29Z</ns0:updated>
+  <ns0:updated>2026-12-10T16:23:43Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/09227cf4ec76287a2a3858645b532418b799cdf1</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/09227cf4ec76287a2a3858645b532418b799cdf1" />
+    <ns0:title>
+        chore(dependencies): bump hf_libero floor version (#5689)
+    </ns0:title>
+    <ns0:updated>2026-12-10T16:23:43Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): bump hf_libero floor version (#5689)
+
+* chore(dependecies): bump hf_libero floor version
+
+* chore: update uv.lock&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/d88a96edf6b07b5a2758ec167b83fa238305c692</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d88a96edf6b07b5a2758ec167b83fa238305c692" />
+    <ns0:title>
+        chore(dependencies): Bump lerobot to 0.7.2 (#5694)
+    </ns0:title>
+    <ns0:updated>2026-12-10T16:23:22Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): Bump lerobot to 0.7.2 (#5694)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/059f344f98de95cbe221819b7d62683f9a4a43c6</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/059f344f98de95cbe221819b7d62683f9a4a43c6" />
+    <ns0:title>
+        chore(dependencies): update uv.lock (#5685)
+    </ns0:title>
+    <ns0:updated>2026-12-10T15:20:33Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5685)
+
+Co-authored-by: github-actions[bot] &amp;lt;github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/2ad4c023d7d1cfeab543de4738fe1af1de2fedf1</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/2ad4c023d7d1cfeab543de4738fe1af1de2fedf1" />
+    <ns0:title>
+        fix(praxis): skip the last video step in the precomputed plan (#5684)
+    </ns0:title>
+    <ns0:updated>2026-12-10T15:19:47Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>hzhang86</ns0:name>
+      <ns0:uri>https://github.com/hzhang86</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(praxis): skip the last video step in the precomputed plan (#5684)
+
+The sampler skips of #5408 and the precompute of #5582 merged separately, and
+`plan_window_joint` kept decoding the video of every step. A refill from a
+plan therefore ran more of the video backbone than a refill that samples, and
+`precompute_context=true` made the refill slower.
+
+The plan now takes `skip_last_video` with the meaning it has in
+`sample_window_joint`: the last step runs without the video decoder, and its
+unguided pass runs only for action guidance. The policy passes the value it
+passes to the sampler (`not return_prediction`), and does not reuse a plan
+without a video when it has to return the prediction. The plan in the praxis
+repository has the same option.
+
+A plan then makes the trunk calls of the sampler, one for one, and the
+commands keep their bits. The new sampler test compares the calls, the video
+and the actions for each guidance case, with and without the skip.
+
+Refill time on one H100 in a 15 Hz loop, median of 8 refills:
+
+  praxis-1-droid  445 ms sampled, 575 ms from a plan before, 360 ms after
+  praxis-1-so101  1.26 s sampled, 1.47 s from a plan before, 1.19 s after
+
+Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/a1be88c23c542b33c8f762318751948c675d4350</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a1be88c23c542b33c8f762318751948c675d4350" />
+    <ns0:title>
+        docs(policies): add third-party policies page (#5688)
+    </ns0:title>
+    <ns0:updated>2026-12-10T11:26:12Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(policies): add third-party policies page (#5688)
+
+* docs(policies): add third-party policies page
+
+* docs(policies): add more third-party policy plugins&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/7317d6a0d3891c3d338e7287a504b279045e3846</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7317d6a0d3891c3d338e7287a504b279045e3846" />
@@ -677,118 +790,6 @@ Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;
 Adapt the Apache-2.0 RTC precompute from https://github.com/runwayml/praxis-1-oss/pull/4 to LeRobot policy playback. Stream the executed frames through the causal encoder and run the video backbone before the action expert receives the current pose.
 
 Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/3f3d493a0a2b3907f32838b34dd614ae087f6176</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3f3d493a0a2b3907f32838b34dd614ae087f6176" />
-    <ns0:title>
-        chore(dependencies): update uv.lock (#5310)
-    </ns0:title>
-    <ns0:updated>2026-12-09T09:16:04Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5310)
-
-Co-authored-by: github-actions[bot] &amp;lt;github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/83a9ac3d88f7426c9b460449d4e04bc3233c3a15" />
-    <ns0:title>
-        feat(ci): publish the CPU/GPU images on the Hub and cache CI image bu…
-    </ns0:title>
-    <ns0:updated>2026-12-08T16:45:47Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(ci): publish the CPU/GPU images on the Hub and cache CI image builds there (#5618)
-
-* ci: pilot HF registry build caching for simulation benchmarks
-
-* docs: clarify container opt-in and credential requirements
-
-* ci: allow a dedicated HF registry cache credential
-
-* ci(benchmark): cache simulator and policy builds in the Hub container registry, drop the pilot setup
-
-* ci: build GPU test images on the test runner, publish cpu/gpu images to the Hub with inline cache, log in with trusted publishers
-
-* tmp: let this branch write the benchmark cache (revert before merge)
-
-* feat(ci): publish release images as cr.hf.co/lerobot/lerobot:&amp;lt;version&amp;gt;-cpu and -gpu
-
-* Revert the temporary benchmark cache write from this branch
-
-* tmp: publish only to the Hub container registry from this branch (revert before merge)
-
-* fix(ci): pass CI and GITHUB_ACTIONS to the GPU test container
-
-* Revert the temporary Hub-only publish from this branch
-
-* ci: tag the Hub images nightly-&amp;lt;variant&amp;gt;, latest-&amp;lt;variant&amp;gt; and &amp;lt;version&amp;gt;-&amp;lt;variant&amp;gt;
-
-* ci: mention the latest tags in the release job comment
-
-* ci: simplify the Hub image tags and the GPU test container
-
-* ci: publish only the nightly to lerobot-images, log out of the registry and clean up the GPU test container&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/5a1a303a91d7cddc81cbd0f1ba5a3fdc0ddfc6d4</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/5a1a303a91d7cddc81cbd0f1ba5a3fdc0ddfc6d4" />
-    <ns0:title>
-        fix(deps): raise the Requests minimum to 2.32.5 (#5652)
-    </ns0:title>
-    <ns0:updated>2026-12-08T16:25:42Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(deps): raise the Requests minimum to 2.32.5 (#5652)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/c3aea914c5c510352a6551104bf3835527fdbe22</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/c3aea914c5c510352a6551104bf3835527fdbe22" />
-    <ns0:title>
-        chore(deps): support pandas 3.1 (#5656)
-    </ns0:title>
-    <ns0:updated>2026-12-08T16:03:18Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): support pandas 3.1 (#5656)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/5ed2c594db79478bfd4d97caf85b3f85df24cb81</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/5ed2c594db79478bfd4d97caf85b3f85df24cb81" />
-    <ns0:title>
-        chore(deps): allow OpenAI Python SDK 3 (#5655)
-    </ns0:title>
-    <ns0:updated>2026-12-08T14:59:43Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(deps): allow OpenAI Python SDK 3 (#5655)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
