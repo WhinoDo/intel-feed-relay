@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 18:53:46 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 23:32:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,76 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>The hidden data problem holding back physical AI</title>
+		<link>https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/</link>
+					<comments>https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/#respond</comments>
+		
+		<dc:creator>The Robot Report Staff</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 22:37:08 +0000</pubDate>
+				<category>Artificial Intelligence</category>
+		<category>Development Tools / SDKs / Libraries</category>
+		<category>News</category>
+		<category>Opinion</category>
+		<category>Podcast</category>
+		<category>amazon robotics</category>
+		<category>Intel</category>
+		<category>latentworlds</category>
+		<category>Neuralink</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=590480</guid>
+
+					<description>&lt;p&gt;Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/"&gt;The hidden data problem holding back physical AI&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>&lt;p&gt;&lt;iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2455215882&amp;amp;color=%23ff5500&amp;amp;auto_play=false&amp;amp;hide_related=false&amp;amp;show_comments=true&amp;amp;show_user=true&amp;amp;show_reposts=false&amp;amp;show_teaser=true" width="100%" height="166" frameborder="no" scrolling="no"&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;"&gt;&lt;a style="color: #cccccc; text-decoration: none;" title="The Robot Report Podcast" href="https://soundcloud.com/robot-report-podcast" target="_blank" rel="noopener"&gt;The Robot Report Podcast&lt;/a&gt; · &lt;a style="color: #cccccc; text-decoration: none;" title="The hidden data problem holding back physical AI" href="https://soundcloud.com/robot-report-podcast/the-hidden-data-problem" target="_blank" rel="noopener"&gt;The hidden data problem holding back physical AI&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;In Episode 274 of &lt;a href="https://www.therobotreport.com/category/podcast/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt; Podcast&lt;/a&gt;, we talk with &lt;span class="TextRun SCXW251838578 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW251838578 BCX2"&gt;&lt;span class="TextRun SCXW138903108 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW138903108 BCX2"&gt;Alejandro Daniel Noel,&lt;/span&gt;&lt;/span&gt;&lt;span class="TextRun SCXW138903108 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW138903108 BCX2"&gt; co-founder and CTO of LatentWorlds AI&lt;/span&gt;&lt;/span&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;div id="attachment_590482" style="width: 290px" class="wp-caption alignleft"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590482" class="size-full wp-image-590482" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot.jpg" alt="Headshot of Alejandro Daniel Noel, co-founder and CTO of Latent Worlds AI." width="280" height="350" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot.jpg 280w, https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot-240x300.jpg 240w, https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot-120x150.jpg 120w, https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot-190x238.jpg 190w" sizes="(max-width: 280px) 100vw, 280px" /&gt;&lt;p id="caption-attachment-590482" class="wp-caption-text"&gt;Alejandro Daniel Noel, co-founder and CTO of LatentWorlds AI. | Credit: LatentWorlds&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;LatentWorlds is building the deployment backend for Physical AI. Its core product, DataCore, handles robot fleet data infrastructure, including robot policy CI/CD, edge-to-cloud capture, synchronized retrieval, and reproducible datasets for debugging and training.&lt;/p&gt;
+&lt;p&gt;He graduated cum laude from TU Delft and spent three and a half years at Google Cloud in Zurich, where he helped build a product that is now deployed in millions of vehicles worldwide. With a background in machine learning, cloud infrastructure, robotics, and computer vision, including early work on an autonomous vehicle obstacle avoidance system showcased at Mobile World Congress in 2016.&lt;/p&gt;
+&lt;p&gt;Alejandro now leads LatentWorlds’ machine learning engineering and cloud infrastructure development.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;Show timeline&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;6:32 &amp;#8211; News of the week&lt;/li&gt;
+&lt;li&gt;18:18 &amp;#8211; &lt;span class="TextRun SCXW251838578 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW251838578 BCX2"&gt;&lt;span class="TextRun SCXW138903108 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW138903108 BCX2"&gt;Alejandro Daniel Noel,&lt;/span&gt;&lt;/span&gt;&lt;span class="TextRun SCXW138903108 BCX2" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW138903108 BCX2"&gt; co-founder and CTO of LatentWorlds&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2&gt;News of the week&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"&gt;Innovating the delivery experience with new, collaborative technology (Amazon Robotics Blog)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/" target="_blank" rel="noopener"&gt;Inside Neuralink’s brain-controlled robot arm &lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2&gt;Sponsors&lt;/h2&gt;
+&lt;p&gt;&lt;span data-contrast="auto"&gt;The future of robotics isn&amp;#8217;t just about building smarter machines. &lt;/span&gt;&lt;span data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-contrast="auto"&gt;It&amp;#8217;s about making them work in the real world.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-contrast="auto"&gt;Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-contrast="auto"&gt;From intelligent automation to advanced Physical AI, Intel provides the compute, software, and ecosystem to help turn robotics innovation into real-world impact.&lt;/span&gt;&lt;span data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span data-contrast="auto"&gt;Explore what&amp;#8217;s possible at &lt;/span&gt;&lt;a href="https://www.intel.com/content/www/us/en/products/details/robotics.html?utm_source=therobotreport&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=ih-q4-promo" target="_blank" rel="noopener"&gt;&lt;span data-contrast="none"&gt;intel.com/robotics&lt;/span&gt;&lt;/a&gt;&lt;span data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Smarter robots start with better data.&lt;/p&gt;
+&lt;p&gt;And the most effective data infrastructure for today’s physical AI systems is powered by LatentWorlds.&lt;/p&gt;
+&lt;p&gt;While other companies build new models, LatentWorlds helps gather, store, stream, and process the data that underpins them.&lt;/p&gt;
+&lt;p&gt;The LatentWorlds data layer allows robotics teams to learn from more real-world data, accelerate model development, and speed up product development.&lt;/p&gt;
+&lt;p&gt;Visit &lt;a href="https://latentworlds.ai/" target="_blank" rel="noopener"&gt;LatentWorlds.ai&lt;/a&gt; to discover data infrastructure for physical AI.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;To learn how you can sponsor a future episode of &lt;em&gt;The Robot Report&lt;/em&gt; Podcast, contact Jami Brownlee at &lt;a href="mailto:jbrownlee@arrowfly.com" target="_blank" rel="noopener"&gt;jbrownlee@arrowfly.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Would you like to be a guest on a future episode? Contact Mike Oitzman at &lt;a href="mailto:moitzman@arrowfly.com" target="_blank" rel="noopener"&gt;moitzman@arrowfly.com&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/"&gt;The hidden data problem holding back physical AI&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Why cataract surgery is an eye-opening challenge for robots</title>
 		<link>https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/</link>
 					<comments>https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/#respond</comments>
@@ -42,7 +112,7 @@
 					<description>&lt;p&gt;Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. &lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/"&gt;Why cataract surgery is an eye-opening challenge for robots&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;div id="attachment_590410" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg"&gt;&lt;img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-590410" class="size-full wp-image-590410" src="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg" alt="The Horizon Surgical System." width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-368x238.jpg 368w" sizes="(max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590410" class="wp-caption-text"&gt;Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems&lt;/p&gt;&lt;/div&gt;
+										<ns3:encoded>&lt;div id="attachment_590410" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590410" class="size-full wp-image-590410" src="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg" alt="The Horizon Surgical System." width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-368x238.jpg 368w" sizes="auto, (max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590410" class="wp-caption-text"&gt;Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems&lt;/p&gt;&lt;/div&gt;
 &lt;p&gt;Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide. Cataract surgery is one of the world’s most common operations, and robotic assistance for the procedure is still in early clinical testing.&lt;/p&gt;
 &lt;p&gt;Dr. Jean-Pierre Hubschman, co-founder and CEO of &lt;a href="https://www.therobotreport.com/tag/horizon-surgical-systems/"&gt;Horizon Surgical Systems&lt;/a&gt;, said the precision required to operate inside the eye makes it especially difficult to design a robot that improves on what surgeons can already do.&lt;/p&gt;
 &lt;p&gt;&amp;#8220;It’s a very tiny organ, and we need a level of precision which is unmatched in other &lt;a href="https://www.therobotreport.com/category/robots-platforms/surgical-intervention/"&gt;surgical fields&lt;/a&gt;,&amp;#8221; Hubschman told &lt;em&gt;The Robot Report&lt;/em&gt;. &amp;#8220;The bar to provide value to surgeons is higher in terms of visualization and so on.&amp;#8221;&lt;/p&gt;
@@ -50,7 +120,7 @@
 &lt;p&gt;&amp;#8220;You need to design a system that won&amp;#8217;t slow down the surgeon, and that will actually help the surgeon to do more cases,&amp;#8221; Hubschman said.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.therobotreport.com/tag/forsight-robotics/"&gt;ForSight Robotics&lt;/a&gt; is also developing a system for cataract surgery. In August 2026, the company said surgeons had used its JASPER Robotic Surgical Platform to complete cataract procedures in 26 patients as part of its early clinical work.&lt;/p&gt;
 &lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="Horizon Surgical Systems - JP Hubschman" width="740" height="416" src="https://www.youtube.com/embed/cRnsEYc9ybI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Horizon Surgical Systems - JP Hubschman" width="740" height="416" src="https://www.youtube.com/embed/cRnsEYc9ybI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;h2&gt;How Polaris helps surgeons see and manipulate delicate tissue&lt;/h2&gt;
 &lt;p&gt;Horizon developed &lt;a href="https://horizonsurgicalsystems.com/polaris/" target="_blank" rel="noopener"&gt;Polaris&lt;/a&gt; based on more than a decade of R&amp;amp;D, including research at UCLA. The company is starting with cataract surgery, and Hubschman hopes to extend the platform to other eye procedures.&lt;/p&gt;
@@ -59,7 +129,7 @@
 &lt;p&gt;Polaris combines real-time imaging with machine learning to help identify structures inside the eye. Horizon says it used more than 500,000 images to train Polaris’ AI models. Over time, Hubschman envisions using data from millions of procedures to help surgeons make decisions during surgery.&lt;/p&gt;
 &lt;p&gt;Horizon reports results from its first 10 cataract procedures&lt;/p&gt;
 &lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="Robotic-Assisted Cataract Surgery | Polaris by Horizon Surgical Systems" width="740" height="416" src="https://www.youtube.com/embed/dljnTvJqaJY?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe loading="lazy" title="Robotic-Assisted Cataract Surgery | Polaris by Horizon Surgical Systems" width="740" height="416" src="https://www.youtube.com/embed/dljnTvJqaJY?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;p&gt;In 2025, Horizon announced what it described as the world’s first robot-assisted cataract surgery. Surgeons used Polaris to perform cataract surgery in 10 patients as part of the company’s first-in-human study.&lt;/p&gt;
 &lt;p&gt;Hubschman said all 10 patients had good visual acuity a few days after surgery and that surgeons completed all 10 procedures without switching to manual surgery.&lt;/p&gt;
@@ -837,55 +907,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections</title>
-		<link>https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/</link>
-					<comments>https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/#respond</comments>
-		
-		<dc:creator>Brianna Wessling</dc:creator>
-		<pubDate>Thu, 03 Dec 2026 22:58:50 +0000</pubDate>
-				<category>Defense / Security</category>
-		<category>Humanoids</category>
-		<category>Markets / Industries</category>
-		<category>News</category>
-		<category>Robots / Platforms</category>
-		<category>Agility Robotics</category>
-		<category>Asylon</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590414</guid>
-
-					<description>&lt;p&gt;Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"&gt;U.S. Air Force to test Agility&amp;#8217;s Digit humanoid in aircraft inspections&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div id="attachment_590415" style="width: 1550px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured.jpg"&gt;&lt;img loading="lazy" decoding="async" aria-describedby="caption-attachment-590415" class="size-full wp-image-590415" src="https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured.jpg" alt="A Digit Humanoid behind the Agility and Asylon logos. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured-368x238.jpg 368w" sizes="auto, (max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;p id="caption-attachment-590415" class="wp-caption-text"&gt;Agility says its Digit 5 humanoids can lift up to 50 lbs. | Source: Agility Robotics&lt;/p&gt;&lt;/div&gt;
-&lt;p&gt;Agility Robotics today announced its first new test deployment since debuting on the stock market. Asylon Robotics will bring &lt;a href="https://www.therobotreport.com/tag/agility-robotics/" target="_blank" rel="noopener"&gt;Agility&amp;#8217;s&lt;/a&gt; Digit humanoid robot into a new defense application supporting aircraft inspections.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Digit will help perform autonomous aircraft inspections at the Warner Robins Air Logistics Complex (WR-ALC) at Robins Air Force Base, Georgia.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://asylonrobotics.com/" target="_blank" rel="noopener"&gt;Asylon&lt;/a&gt; earned a multi-million-dollar Small Business Innovation Research (SBIR) Direct-to-Phase II contract with the U.S. Air Force. During the 18-month long contract, Asylon will integrate &lt;a href="https://www.agilityrobotics.com/solutions/digit-5" target="_blank" rel="noopener"&gt;Digit&lt;/a&gt; into its DroneIQ command-and-control platform, which coordinates aerial, ground and humanoid robotic teams.&lt;/p&gt;
-&lt;p&gt;The companies said Digit will bring new humanoid capabilities to U.S. Air Force inspection operations. The humanoid will work alongside Asylon’s &lt;a href="https://asylonrobotics.com/solutions/guardiandrone/" target="_blank" rel="noopener"&gt;Guardian&lt;/a&gt; &lt;a href="https://www.therobotreport.com/category/robots-platforms/uav-drones/" target="_blank" rel="noopener"&gt;drones&lt;/a&gt; and &lt;a href="https://asylonrobotics.com/solutions/dronedog/" target="_blank" rel="noopener"&gt;DroneDog&lt;/a&gt; quadruped robots to perform tasks that require different forms of robotic mobility and manipulation.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;span class="TextRun SCXW164600410 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW164600410 BCX0"&gt;“&lt;/span&gt;&lt;span class="NormalTextRun SpellingErrorV2Themed SCXW164600410 BCX0"&gt;DroneIQ&lt;/span&gt;&lt;span class="NormalTextRun SCXW164600410 BCX0"&gt; gives one human operator command of aerial, ground, and humanoid teammates together to create highly efficient inspection teams,&amp;#8221; Damon Henry, the CEO of Asylon Robotics, said. &amp;#8220;Agility’s Digit gives that team the ability to do the detailed, hands-on work that a drone or a quadruped &lt;/span&gt;&lt;span class="NormalTextRun SCXW164600410 BCX0"&gt;can’t&lt;/span&gt;&lt;span class="NormalTextRun SCXW164600410 BCX0"&gt;, and it does so on a platform that is already in the field at Robins.”&lt;/span&gt;&lt;/span&gt;&lt;span class="EOP SCXW164600410 BCX0" data-ccp-props="{}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Digit will be handling detailed, hands-on work to complement Asylon’s existing robotic platforms. The program aims to improve safety and reduce aircraft inspection times from days or weeks to hours.&lt;/p&gt;
-&lt;p&gt;As part of the contract, Asylon will develop an agentic &lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noopener"&gt;AI&lt;/a&gt; fleet manager that enables a single human operator to oversee and assign tasks across aerial, ground and humanoid robots. The program aims to cut task completion time by up to 50%.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The effort builds on Asylon&amp;#8217;s existing work at WR-ALC. There, its drones and quadrupeds operate together under an active Phase III effort for General Visual Inspection. Asylon has completed more than 450,000 missions across commercial sites and multiple U.S. Air Force installations.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;iframe loading="lazy" title="Watch Automated Security Patrols with DroneDog + DroneIQ" width="740" height="416" src="https://www.youtube.com/embed/z6HF17mZM6k?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;h2&gt;Digit brings commercial logistics experience to Air Force operations&lt;/h2&gt;
-&lt;p&gt;This is a unique new venture for Digit. So far, Agility Robotics has only deployed the robot in logistics operations, primarily moving totes. The humanoid has completed more than 65,000 hours of real-world operation and work in industrial facilities with companies like GXO, Toyota Motor Manufacturing Canada, and Schaeffler.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;span class="TextRun SCXW79386924 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt;“&lt;a href="https://www.therobotreport.com/category/markets-industries/defense-security/" target="_blank" rel="noopener"&gt;Defense &lt;/a&gt;&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt;logistics&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; is a natural next market for Digit. Depots like Robins are designed around people and involve demanding, repetitive work that &lt;/span&gt;&lt;span class="NormalTextRun AdvancedProofingIssueV2Themed SCXW79386924 BCX0"&gt;has to&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; be done safely and on schedule,” said Daniel Diez, &lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt;the p&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt;resident&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; of&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; Agility Robotics. “Digit has already proven it can deliver value in commercial operations while working alongside other robotic platforms. This contract with &lt;/span&gt;&lt;span class="NormalTextRun SpellingErrorV2Themed SCXW79386924 BCX0"&gt;Asylon&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; demonstrates how those same capabilities can strengthen Air Force readiness by helping return &lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt;aircraft&lt;/span&gt;&lt;span class="NormalTextRun SCXW79386924 BCX0"&gt; to service faster while freeing Airmen to focus on higher-value work.”&lt;/span&gt;&lt;/span&gt;&lt;span class="EOP Selected SCXW79386924 BCX0" data-ccp-props="{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s been a busy year for Agility Robotics. In September, the company &lt;a href="https://www.therobotreport.com/agilitys-digit-5-humanoid-has-new-legs-batteries-safety-upgrades/" target="_blank" rel="noopener"&gt;unveiled&lt;/a&gt; Digit 5, which features new legs, upgraded batteries, and a more comprehensive safety architecture. Agility also confirmed to&amp;nbsp;&lt;em&gt;The Robot Report&lt;/em&gt; that the company is &lt;a href="https://www.therobotreport.com/agility-robotics-maker-of-digit-humanoid-exploring-wheeled-robots/" target="_blank" rel="noopener"&gt;exploring&lt;/a&gt; wheeled options.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Just last month, Agility &lt;a href="https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq/" target="_blank" rel="noopener"&gt;began&lt;/a&gt; trading on the Nasdaq Stock Market, after completing its merger with special-purpose acquisition company, or SPAC, Churchill Capital Corp XI. The stock opened at $11.26 per share, which was above the $10 per share price used in the&amp;nbsp;&lt;a href="https://www.therobotreport.com/tag/spac/" target="_blank" rel="noopener"&gt;SPAC&lt;/a&gt;&amp;nbsp;deal.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Since then, the stock has fluctuated. It hit a low On Nov. 24, at $5.17 a share, but has since started to climb back up. Today, the stock closed at $8.77 per share, up 4.03% from the prior day.&amp;nbsp;&lt;/p&gt;
-&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img loading="lazy" decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"&gt;U.S. Air Force to test Agility&amp;#8217;s Digit humanoid in aircraft inspections&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
