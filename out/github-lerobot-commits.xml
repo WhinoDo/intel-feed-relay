@@ -4,7 +4,88 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-10T16:23:43Z</ns0:updated>
+  <ns0:updated>2026-12-14T18:24:54Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/8912ef53d00283fb39fcceeeda51c014ad547f6a</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8912ef53d00283fb39fcceeeda51c014ad547f6a" />
+    <ns0:title>
+        fix(eval): persist recording datasets across sequential batches in ev…
+    </ns0:title>
+    <ns0:updated>2026-12-14T18:24:54Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/78837732?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>pgeedh</ns0:name>
+      <ns0:uri>https://github.com/pgeedh</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(eval): persist recording datasets across sequential batches in eval_policy (#4538)
+
+* fix(eval): persist recording datasets across sequential batches in eval_policy
+
+Create the recording datasets once in eval_policy and pass them to each
+rollout, so sequential batches append to the same per-env dataset instead
+of failing with FileExistsError (#4530). Rebased on main, using main&amp;#39;s
+episode_ends as the episode boundary. Tests pass the dict pipeline as
+env_postprocessor.
+
+* fix(eval): address review feedback on recording across batches
+
+Record only the episodes requested on a partial last batch, push to the Hub
+only after the eval loop succeeds (finalize stays in finally), drop the
+redundant clear_episode_buffer calls, restore policy.train placement, and
+merge the four recording tests into one parametrized test.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/d17a5dfc41676a18456321ee16e528816536b2d0</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d17a5dfc41676a18456321ee16e528816536b2d0" />
+    <ns0:title>
+        feat(processors): add get_step / get_steps / has_step to DataProcesso…
+    </ns0:title>
+    <ns0:updated>2026-12-14T17:07:44Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(processors): add get_step / get_steps / has_step to DataProcessorPipeline (#4765)
+
+* feat(processors): add get_step method + migration
+
+* refactor(processors): migrate remaining step lookups to get_step/get_steps
+
+* test(processors): use real pipelines in language processor factory test
+
+* refactor(processors): migrate the inference, planner, FastWAM and LongWAM step lookups to get_step
+
+* feat(processors): add DataProcessorPipeline.index and type steps as a list
+
+* refactor(processors): migrate the record keyboard lookup and the consent test to get_steps
+
+---------
+
+Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/aa0428e97b1cb2e31e4a5215d93f6972fab59cee</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/aa0428e97b1cb2e31e4a5215d93f6972fab59cee" />
+    <ns0:title>
+        Add lerobot-abb (ABB GoFa) to third-party robots (#5710)
+    </ns0:title>
+    <ns0:updated>2026-12-14T09:49:12Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/166741842?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>albsve2</ns0:name>
+      <ns0:uri>https://github.com/albsve2</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;Add lerobot-abb (ABB GoFa) to third-party robots (#5710)
+
+Signed-off-by: Albin Svensson &amp;lt;166741842+albsve2@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/09227cf4ec76287a2a3858645b532418b799cdf1</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/09227cf4ec76287a2a3858645b532418b799cdf1" />
@@ -627,169 +708,6 @@ LeRobot model.
 
 Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;
 Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/4692ec53aa0658f5bb2ccd57c67ed4f907b92cd8</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/4692ec53aa0658f5bb2ccd57c67ed4f907b92cd8" />
-    <ns0:title>
-        perf(praxis): skip the unused passes of the sampler; fixtures match t…
-    </ns0:title>
-    <ns0:updated>2026-12-09T09:52:05Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hzhang86</ns0:name>
-      <ns0:uri>https://github.com/hzhang86</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(praxis): skip the unused passes of the sampler; fixtures match their public copies (#5408)
-
-* perf(praxis): skip the unused unguided expert pass and the host syncs of the sampler
-
-Port of runwayml/praxis-1-oss a8eb983 to the vendored praxis_core.
-
-- With cfg_scale 1.0 (the recommended settings of praxis-1-droid and of the
-  YAM and SO-101 serve presets) the unguided pass ran the action expert, and
-  the guidance combine then returned the guided actions unchanged. The
-  unguided pass now runs the expert only when cfg_scale is not 1.0, as it
-  already decodes the video only when cfg_video_scale is not 1.0. A trace
-  keeps both parts.
-- The sampler loop made a host synchronize for each .to(device) of a small
-  pageable CPU tensor. RotaryEmbedding keeps one float64 copy of its
-  frequencies per device, and the encoder and decoder positions, the expert
-  token indices and the sampler noise go through to_device_async (pinned
-  memory, non_blocking=True).
-
-No output bit changes. tests/policies/praxis/test_praxis_sampler.py runs the
-tiny model with spies on the trunk and expert calls: an untraced call skips
-the expert pass and gives the bits of a traced call, which runs every pass.
-
-* perf(praxis): skip the video decoder of the last Euler step when no video is returned
-
-Port of the skip_last_video option of the praxis-1-oss sampler (bd0b693, the
-part of the sampler only; its real-time chunking server is not ported).
-
-The action expert reads only the encoder taps of the trunk, and guidance at
-scale 1.0 is the identity, so the video velocity of the last step moves only
-the returned video latent. With skip_last_video the last step runs its guided
-pass without the decoder, and its unguided pass only for action guidance, also
-without the decoder. The actions keep their bits; the call returns no video.
-
-- PraxisModel.sample_window_joint(skip_last_video=...), default the model&amp;#39;s
-  skip_last_video attribute (False). A traced call runs every pass.
-- PraxisPolicy skips it unless return_prediction reads the predicted video.
-
-The praxis repository&amp;#39;s Session passes skip_last_video since bd0b693, so the
-parity tests against that reference package failed on main with a TypeError;
-they pass against bd0b693 and 0779bb4.
-
-Tests: the sampler gives the same action bits with and without the skip on the
-tiny model, makes no decoder call on the last step, follows the model flag,
-keeps every pass under a trace, and select_action gives the commands of the
-sampler with the decoder.
-
-* test(praxis): the YAM fixture matches its public copy (&amp;quot;domain&amp;quot;: &amp;quot;yam&amp;quot;)
-
-tests/policies/praxis/checkpoint_configs/praxis-1-yam.json is a copy of the
-YAM checkpoint&amp;#39;s config.json; its normalization.domain now has the value of the
-public copy (praxis-1-oss tests/data/praxis-1-yam.json). Nothing reads the
-value.
-
-* test(praxis): the DROID and base fixtures match their public copies
-
-- The config.json fixture of praxis-1-droid takes the name of its public copy,
-  praxis-1-droid.json (praxis-1-oss tests/data/praxis-1-droid.json, the same
-  bytes).
-- The config of the earlier DROID checkpoint is no longer a fixture file: the
-  canvas tests build it from the praxis-1-droid config with its canvas (256 x 416
-  tiles, a plain resize), the only fields in which the two differ. praxis-1-oss
-  dropped that file too.
-- praxis-1-base.json: the provenance block has no step count, as in the public
-  copy.
-- The canvas tests name the checkpoints praxis-1-droid and &amp;quot;earlier&amp;quot;, and cite
-  the praxis-1-oss tests their pinned hashes come from.
-
-Nothing reads the changed values; the tests check the same canvases.
-
----------
-
-Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;
-Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/06625dcea12b871f1e45795b957dbc98caf86bfc</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/06625dcea12b871f1e45795b957dbc98caf86bfc" />
-    <ns0:title>
-        docs(praxis): the praxis-sim EnvHub Space (eval, rollout, record) (#5…
-    </ns0:title>
-    <ns0:updated>2026-12-09T09:39:20Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hzhang86</ns0:name>
-      <ns0:uri>https://github.com/hzhang86</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(praxis): the praxis-sim EnvHub Space (eval, rollout, record) (#5520)
-
-* feat(praxis): the praxis-sim rig as an EnvHub environment (eval, rollout, record, fine-tune)
-
-The guide reports closed-loop results in the praxis-sim MuJoCo rig, but LeRobot
-has no environment for it, so none of lerobot-eval, lerobot-rollout and
-lerobot-record could run Praxis-1 without a robot.
-
-- examples/praxis/sim_env/env.py (new): the rig as an EnvHub folder over the
-  praxis-sim package on PyPI. LEROBOT_SIM declares 15 Hz, the pose-and-gripper
-  names of the policy and the body `Franka`, so `praxis-1-droid` runs in it
-  without a rename map, as a batched env and as a sim robot. An unseeded reset
-  takes the next scene (a sim robot never seeds, and the simulator would repeat
-  one scene for every recorded episode); each step reports the task&amp;#39;s progress
-  and success tick as metrics.
-- docs/source/praxis.mdx: &amp;quot;Simulation&amp;quot;: the lerobot-eval, lerobot-rollout
-  (base and episodic recording), lerobot-record and LoRA fine-tune commands on
-  the rig, with what was measured.
-- tests/policies/praxis/test_praxis_sim_env.py (new): the conventions, the
-  suites, the seeds and metrics of an evaluation and the scenes of a sim robot,
-  on a stand-in for the package (CPU, no MuJoCo); one test reads the real
-  package when it is installed.
-
-* docs(praxis): the praxis-sim environment is an EnvHub Space; the guide links it
-
-Following the review: EnvHub environments live in a Space. The environment of this PR is now
-https://huggingface.co/spaces/runwayml/praxis-sim, with `env.py` (updated to `sim_settings()` with
-declared features, the current guide), its requirements, its tests, a README with the installation,
-the options and the tasks, and a page with the camera views and a rollout of each task.
-
-- `examples/praxis/sim_env/env.py` and `tests/policies/praxis/test_praxis_sim_env.py` move to the
-  Space; the `examples/praxis/README.md` section goes with them.
-- The &amp;quot;Simulation&amp;quot; section of the guide is short: the link, the served path first
-  (`lerobot-env-server --envhub=runwayml/praxis-sim@c2c89c0 --trust_remote_code=true --docker=true`),
-  `lerobot-eval` and `lerobot-rollout` against the server, and three notes on what limits them.
-  Installation and options are in the Space&amp;#39;s README.
-
----------
-
-Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/eb5ae1fcf85a0c9e1a9d468fc64acf929e22debf</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/eb5ae1fcf85a0c9e1a9d468fc64acf929e22debf" />
-    <ns0:title>
-        perf(praxis): precompute context during action playback (#5582)
-    </ns0:title>
-    <ns0:updated>2026-12-09T09:34:14Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hzhang86</ns0:name>
-      <ns0:uri>https://github.com/hzhang86</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(praxis): precompute context during action playback (#5582)
-
-Adapt the Apache-2.0 RTC precompute from https://github.com/runwayml/praxis-1-oss/pull/4 to LeRobot policy playback. Stream the executed frames through the causal encoder and run the video backbone before the action expert receives the current pose.
-
-Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
