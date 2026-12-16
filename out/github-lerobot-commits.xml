@@ -4,7 +4,200 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-14T18:24:54Z</ns0:updated>
+  <ns0:updated>2026-12-15T15:37:26Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/b532247e412417db34bbab27834f787a630b0b02</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b532247e412417db34bbab27834f787a630b0b02" />
+    <ns0:title>
+        refactor(processors): use specialized processors where possible (#4487)
+    </ns0:title>
+    <ns0:updated>2026-12-15T15:37:26Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(processors): use specialized processors where possible (#4487)
+
+* refactor(processors): use specialized processors where possible
+
+* document AddIKSolutionStep.ik_step in the checked Args form
+
+* fix(processors): match the ActionProcessorStep signature in Numpy2TorchActionProcessorStep
+
+* refactor(processors): use specialized bases for the single-field steps of g05, lawam, wall_oss_05, lingbot_vla_v2 and praxis
+
+* refactor(processors): raise on the removed gym-hil adapter and kinematics steps, trim comments
+
+* test(robots): merge the kinematics step tests into test_robot_kinematic_processor.py
+
+* test(processor): one parametrized skip_if_missing test over the single-field bases
+
+---------
+
+Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/6ec496f347aa4a7b4da26542e29dfa200333f445</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6ec496f347aa4a7b4da26542e29dfa200333f445" />
+    <ns0:title>
+        feat(robots): add the MakerMods Metal Arm (#4369)
+    </ns0:title>
+    <ns0:updated>2026-12-15T13:18:51Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/43310667?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>IsaacSinn</ns0:name>
+      <ns0:uri>https://github.com/IsaacSinn</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(robots): add the MakerMods Metal Arm (#4369)
+
+* fix(rebot_102_leader): support fractional joint_directions and centre the unwrap window
+
+joint_directions is a signed scale, but it was typed int, so a mapping such as -0.667 (a leader
+joint with more travel than the follower joint) could not be parsed.
+
+The unwrap window was centred on range*sign, which is the right raw angle only when |direction|
+is 1. With other scales its centre is off: for a -0.667 elbow onto [0, 180] the window ended at
+raw -270, so -271 unwrapped a full turn and the output jumped from 180 to 0. It is now centred
+on range/direction. A direction of 0 has no such centre and is rejected at construction; the
+default mappings give the same commands as before.
+
+* fix(robots): reject non-finite MIT joint targets
+
+clip_to_limits passed a NaN through and turned an infinite target into a joint
+limit, and MitController.set_target stored either. Both now raise ValueError,
+so the controller keeps its last valid target.
+
+* feat(robots): add the Metal follower on the YAM MIT controller
+
+* feat(robots): add the bimanual Metal follower
+
+* feat(teleoperators): add the Metal leader and its bimanual pair
+
+* feat(scripts): register the Metal follower and leader
+
+* docs(metal): add the Metal guide
+
+---------
+
+Co-authored-by: Ethan &amp;lt;dev@makermods.ai&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/81751d7ce7c1f08c1517f0260a7a20f194ec24b6</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/81751d7ce7c1f08c1517f0260a7a20f194ec24b6" />
+    <ns0:title>
+        fix(robots): reject non-finite MIT targets and fix reBot 102 leader s…
+    </ns0:title>
+    <ns0:updated>2026-12-15T11:09:27Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/43310667?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>IsaacSinn</ns0:name>
+      <ns0:uri>https://github.com/IsaacSinn</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(robots): reject non-finite MIT targets and fix reBot 102 leader scaling (#5696)
+
+* fix(rebot_102_leader): support fractional joint_directions and centre the unwrap window
+
+joint_directions is a signed scale, but it was typed int, so a mapping such as -0.667 (a leader
+joint with more travel than the follower joint) could not be parsed.
+
+The unwrap window was centred on range*sign, which is the right raw angle only when |direction|
+is 1. With other scales its centre is off: for a -0.667 elbow onto [0, 180] the window ended at
+raw -270, so -271 unwrapped a full turn and the output jumped from 180 to 0. It is now centred
+on range/direction. A direction of 0 has no such centre and is rejected at construction; the
+default mappings give the same commands as before.
+
+* fix(robots): reject non-finite MIT joint targets
+
+clip_to_limits passed a NaN through and turned an infinite target into a joint
+limit, and MitController.set_target stored either. Both now raise ValueError,
+so the controller keeps its last valid target.
+
+---------
+
+Co-authored-by: Ethan &amp;lt;dev@makermods.ai&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/00cd5bd68967ee0edc2abe6329c0c81eee067909</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/00cd5bd68967ee0edc2abe6329c0c81eee067909" />
+    <ns0:title>
+        docs(sensors): add lerobot_camera_kinect to third-party depth cameras…
+    </ns0:title>
+    <ns0:updated>2026-12-15T11:05:52Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/324140377?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Sophia-Thickums</ns0:name>
+      <ns0:uri>https://github.com/Sophia-Thickums</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(sensors): add lerobot_camera_kinect to third-party depth cameras (#5489)
+
+* docs(sensors): add lerobot_camera_kinect to third-party depth cameras
+
+The depth camera list runs through Berxel, ZED and OAK - all vendor SDKs, all
+costing multiples of a second-hand Kinect. There is no consumer depth sensor in
+it.
+
+lerobot_camera_kinect wraps the Microsoft Kinect v1 (Xbox 360) through
+libfreenect on open drivers: metric depth as (H,W,1) uint16 millimetres and RGB
+at 640x480, no vendor SDK and no CUDA, registered as the &amp;#39;kinect&amp;#39; camera type
+through the lerobot_camera_* package convention.
+
+It gives the same channel contract the RealSense plugin does - read(),
+read_depth(), read_latest(), read_latest_depth() - which is what the recording
+loop already expects.
+
+* docs(sensors): the Kinect plugin covers the v2 now, not just the v1
+
+The plugin gained Kinect v2 support (OpenNI2 through ctypes, no bindings to build), so the
+entry should say both sensors and both drivers.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/b0b47b5d032285d09413f8b56dc8c1b9701c0d21</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b0b47b5d032285d09413f8b56dc8c1b9701c0d21" />
+    <ns0:title>
+        fix(tests): give zenoh query deadline test headroom for CI jitter (#5…
+    </ns0:title>
+    <ns0:updated>2026-12-15T10:48:05Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/138571049?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>pkooij</ns0:name>
+      <ns0:uri>https://github.com/pkooij</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(tests): give zenoh query deadline test headroom for CI jitter (#5739)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/e73a5481ac7ce4f76003420b225ca33ae963f3f4</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e73a5481ac7ce4f76003420b225ca33ae963f3f4" />
+    <ns0:title>
+        fix(eval): don't create empty recording datasets for envs that record…
+    </ns0:title>
+    <ns0:updated>2026-12-15T10:31:53Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/78837732?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>pgeedh</ns0:name>
+      <ns0:uri>https://github.com/pgeedh</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(eval): don&amp;#39;t create empty recording datasets for envs that record no episode (#5736)
+
+When n_episodes is smaller than the batch size, eval_policy still created a
+recording dataset for every env. The extra envs never record an episode (the
+last batch is capped), so they were left as empty, unloadable dataset
+directories. Create only min(num_envs, n_episodes) datasets.
+
+Fixes #5735&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/8912ef53d00283fb39fcceeeda51c014ad547f6a</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8912ef53d00283fb39fcceeeda51c014ad547f6a" />
@@ -454,260 +647,6 @@ that the recorded value is the command sent, not a measurement.
 * docs(record): preserve existing action-clipping comments
 
 * docs(record): clarify opt-in clamped-action recording&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/6862348cc2d71e06d5ab09a0ddf5466d5540e546</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6862348cc2d71e06d5ab09a0ddf5466d5540e546" />
-    <ns0:title>
-        feat: use the Hugging Face container registry images in HF Jobs, CI a…
-    </ns0:title>
-    <ns0:updated>2026-12-09T14:18:52Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat: use the Hugging Face container registry images in HF Jobs, CI and the docs (#5639)
-
-* docs(docker): point to the Hugging Face container registry images
-
-* feat(jobs): default HF Jobs to the cr.hf.co/lerobot/lerobot:gpu image
-
-* ci: run profiling and the nightly image tests from cr.hf.co/lerobot/lerobot
-
-* ci: profile in the nightly cr.hf.co/lerobot/lerobot:gpu image
-
-* feat: use the nightly-&amp;lt;variant&amp;gt; and latest-&amp;lt;variant&amp;gt; Hub image tags
-
-* feat: use cr.hf.co/lerobot/lerobot-images:latest-&amp;lt;variant&amp;gt;, built nightly from main&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/348b4d1f82d173c8ea199251d67bcae47af9c587</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/348b4d1f82d173c8ea199251d67bcae47af9c587" />
-    <ns0:title>
-        refactor(config): enable trackio tracking by default (#5217)
-    </ns0:title>
-    <ns0:updated>2026-12-09T14:18:31Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(config): enable trackio tracking by default (#5217)
-
-* refactor(config): enable trackio tracking by default
-
-* chore(training): reduce bloat
-
-* refactor(training): simplify make_trackio_logger
-
-* docs(training): trim comments
-
-* chore(trackio): address feedback
-
----------
-
-Signed-off-by: Steven Palma &amp;lt;imstevenpmwork@ieee.org&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/ee71fefc172ed602244aff906c204e16332dfbf5</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/ee71fefc172ed602244aff906c204e16332dfbf5" />
-    <ns0:title>
-        fix(train): normalize RA-BC weights over the dataset instead of the b…
-    </ns0:title>
-    <ns0:updated>2026-12-09T13:52:37Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>HaomingSong</ns0:name>
-      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): normalize RA-BC weights over the dataset instead of the batch (#5609)
-
-* fix(train): divide weighted losses by the weight sum of the whole update
-
-* fix(train): normalize RA-BC weights over the dataset instead of the batch
-
-RA-BC divides its weights by their dataset mean. The trainer takes the mean of weight * loss.
-
-* refactor(rewards): rename RA-BC mean_weight to dataset_mean_weight
-
-* docs(sarm): describe how RA-BC weights are normalized&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/dce89ead3d1eed7ad3f47bab2ac397ba88b38867</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/dce89ead3d1eed7ad3f47bab2ac397ba88b38867" />
-    <ns0:title>
-        test: stabilize runner-sensitive tests (#5667)
-    </ns0:title>
-    <ns0:updated>2026-12-09T13:50:15Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;test: stabilize runner-sensitive tests (#5667)
-
-* test: stabilize runner-sensitive tests
-
-* test: narrow runner fixes to the most likely flakes&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/0129cbd3cc7fd349295a13bbaa4c4fd10ab93882</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/0129cbd3cc7fd349295a13bbaa4c4fd10ab93882" />
-    <ns0:title>
-        fix(datasets): fall back to default branch when revision is omitted o…
-    </ns0:title>
-    <ns0:updated>2026-12-09T13:27:10Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>HaomingSong</ns0:name>
-      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): fall back to default branch when revision is omitted on untagged repos (#5571)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/3ac057e58c993a2def47275c3aed4ae58bf676d6</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3ac057e58c993a2def47275c3aed4ae58bf676d6" />
-    <ns0:title>
-        feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or…
-    </ns0:title>
-    <ns0:updated>2026-12-09T09:57:21Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hzhang86</ns0:name>
-      <ns0:uri>https://github.com/hzhang86</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or two cameras) (#5409)
-
-* perf(praxis): skip the unused unguided expert pass and the host syncs of the sampler
-
-Port of runwayml/praxis-1-oss a8eb983 to the vendored praxis_core.
-
-- With cfg_scale 1.0 (the recommended settings of praxis-1-droid and of the
-  YAM and SO-101 serve presets) the unguided pass ran the action expert, and
-  the guidance combine then returned the guided actions unchanged. The
-  unguided pass now runs the expert only when cfg_scale is not 1.0, as it
-  already decodes the video only when cfg_video_scale is not 1.0. A trace
-  keeps both parts.
-- The sampler loop made a host synchronize for each .to(device) of a small
-  pageable CPU tensor. RotaryEmbedding keeps one float64 copy of its
-  frequencies per device, and the encoder and decoder positions, the expert
-  token indices and the sampler noise go through to_device_async (pinned
-  memory, non_blocking=True).
-
-No output bit changes. tests/policies/praxis/test_praxis_sampler.py runs the
-tiny model with spies on the trunk and expert calls: an untraced call skips
-the expert pass and gives the bits of a traced call, which runs every pass.
-
-* perf(praxis): skip the video decoder of the last Euler step when no video is returned
-
-Port of the skip_last_video option of the praxis-1-oss sampler (bd0b693, the
-part of the sampler only; its real-time chunking server is not ported).
-
-The action expert reads only the encoder taps of the trunk, and guidance at
-scale 1.0 is the identity, so the video velocity of the last step moves only
-the returned video latent. With skip_last_video the last step runs its guided
-pass without the decoder, and its unguided pass only for action guidance, also
-without the decoder. The actions keep their bits; the call returns no video.
-
-- PraxisModel.sample_window_joint(skip_last_video=...), default the model&amp;#39;s
-  skip_last_video attribute (False). A traced call runs every pass.
-- PraxisPolicy skips it unless return_prediction reads the predicted video.
-
-The praxis repository&amp;#39;s Session passes skip_last_video since bd0b693, so the
-parity tests against that reference package failed on main with a TypeError;
-they pass against bd0b693 and 0779bb4.
-
-Tests: the sampler gives the same action bits with and without the skip on the
-tiny model, makes no decoder call on the last step, follows the model flag,
-keeps every pass under a trace, and select_action gives the commands of the
-sampler with the decoder.
-
-* test(praxis): the YAM fixture matches its public copy (&amp;quot;domain&amp;quot;: &amp;quot;yam&amp;quot;)
-
-tests/policies/praxis/checkpoint_configs/praxis-1-yam.json is a copy of the
-YAM checkpoint&amp;#39;s config.json; its normalization.domain now has the value of the
-public copy (praxis-1-oss tests/data/praxis-1-yam.json). Nothing reads the
-value.
-
-* test(praxis): the DROID and base fixtures match their public copies
-
-- The config.json fixture of praxis-1-droid takes the name of its public copy,
-  praxis-1-droid.json (praxis-1-oss tests/data/praxis-1-droid.json, the same
-  bytes).
-- The config of the earlier DROID checkpoint is no longer a fixture file: the
-  canvas tests build it from the praxis-1-droid config with its canvas (256 x 416
-  tiles, a plain resize), the only fields in which the two differ. praxis-1-oss
-  dropped that file too.
-- praxis-1-base.json: the provenance block has no step count, as in the public
-  copy.
-- The canvas tests name the checkpoints praxis-1-droid and &amp;quot;earlier&amp;quot;, and cite
-  the praxis-1-oss tests their pinned hashes come from.
-
-Nothing reads the changed values; the tests check the same canvases.
-
-* feat(praxis): the SO-100 / SO-101 rig (joint-space checkpoint, one or two cameras)
-
-Port of the rig of runwayml/praxis-1-oss afef2e1 (praxis/so101.py and the
-so101 cases of praxis/checkpoint.py). Its policy server, real-time chunking
-and LeRobot client are not ported: LeRobot drives the SO-100 / SO-101
-follower itself.
-
-- praxis_core/so101.py (new): LeRobot joint units (SOFollower with
-  use_degrees=True: five joints in degrees, gripper.pos in 0..100) to the
-  model&amp;#39;s 6-D rows (joint radians relative to the chunk start, gripper
-  closure 0..1) and back; the fit-rule canvas of 1 or 2 views; the session
-  on the chunk grid. LeRobot reductions, as in bimanual.py: the
-  preprocessor&amp;#39;s tiles pass through the canvas (the fit rule leaves its own
-  tiles as they are), finish returns the targets array, no server hooks.
-- praxis_core/checkpoint.py: &amp;quot;embodiment&amp;quot;: &amp;quot;so101&amp;quot; loads (views exterior,
-  wrist; action_space.dim 6; pose_frame &amp;quot;joints&amp;quot;; native view 480x640).
-  praxis_core/bimanual.py: the helper names of upstream (resize_frames,
-  trim_centre).
-- PraxisConfig: state, action and command are the six joints for the so101
-  rig (SO101_JOINT_NAMES); one or two camera_keys; grip_closed and
-  grip_open, the follower&amp;#39;s gripper.pos at closure 1 and 0 (defaults 1.4
-  and 42.1, the medians of the training data).
-- Processors: tile_views_so101, the fit rule with tiles that follow the
-  cameras (640x480 -&amp;gt; 288x416); no pose or command step on the so101 rig.
-- PraxisPolicy: the so101 session, the joint rows of the state, the frames
-  of a tick kept as tiles when the fit rule leaves them as they are, the
-  predicted frames split at the width of each view; fine-tuning is refused
-  for every rig but the single-arm one.
-- examples/praxis/convert_checkpoint.py: the so101 features (one or two
-  camera keys, a 480x640 camera) and the serve settings of
-  configs/serve_so101.yaml (4 steps, flow shift 12.5, video guidance 4.0).
-- Docs: &amp;quot;The SO-100 / SO-101 checkpoint&amp;quot; in docs/source/praxis.mdx, with a
-  lerobot-rollout command at 15 Hz.
-- tests/policies/praxis/checkpoint_configs/praxis-1-so101.json: the
-  checkpoint&amp;#39;s config.json, with &amp;quot;domain&amp;quot;: &amp;quot;so101&amp;quot;.
-
-Tests: tests/policies/praxis/test_praxis_so101.py on a tiny random so101
-model: the config and its refusals, the units, the canvas (the tile step
-gives the session&amp;#39;s bytes and its tiles pass through), select_action against
-the praxis Session with its So101ServeSession bit for bit with one and two
-cameras, raw frames without the pipelines, the chunk API, the prediction
-split, the converter. The parity harness drops the sampler options that the
-praxis Session passes since e89c1bc (ctx_cache, overlap_expert, pair_cfg):
-they give the same bits in praxis, and the tests compare the glue around the
-LeRobot model.
-
----------
-
-Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;
-Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
