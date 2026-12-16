@@ -4,7 +4,127 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-15T15:37:26Z</ns0:updated>
+  <ns0:updated>2026-12-16T15:09:12Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/97683c4d08f458efd27f6fa67425fddfed0ca6c3</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/97683c4d08f458efd27f6fa67425fddfed0ca6c3" />
+    <ns0:title>
+        fix(datasets): merge datasets that use the older feature layout (#5734)
+    </ns0:title>
+    <ns0:updated>2026-12-16T15:09:12Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/39850140?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>samaritanhu</ns0:name>
+      <ns0:uri>https://github.com/samaritanhu</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): merge datasets that use the older feature layout (#5734)
+
+* fix(datasets): merge datasets that use the older feature layout
+
+features_equal_for_merge now ignores the per-feature fps and the legacy
+video_info dict (and the frame geometry the shape already covers), and
+aggregation casts bool per-episode min/max to float64 so older datasets
+like lerobot/pusht merge with ones created now.
+
+* fix(datasets): write merged features in the current layout
+
+When a legacy dataset came first, the merged features kept its
+per-feature fps and video_info. Convert every source to the current
+layout before merging, and fill in video info the first dataset lacks
+(the frame geometry) from the later ones.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/3ba613303a93aada9e2976d63c013287d54d4477</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3ba613303a93aada9e2976d63c013287d54d4477" />
+    <ns0:title>
+        Bump doc-builder for llms.txt sections and page descriptions (#5747)
+    </ns0:title>
+    <ns0:updated>2026-12-16T12:33:51Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;Bump doc-builder for llms.txt sections and page descriptions (#5747)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/caf8e96a1fdb765b0af1ea99a17818788ce79bfa</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/caf8e96a1fdb765b0af1ea99a17818788ce79bfa" />
+    <ns0:title>
+        feat(robots): add Asimov 1 locomotion and recording (#5059)
+    </ns0:title>
+    <ns0:updated>2026-12-16T12:33:18Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/60154720?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>cetiennec</ns0:name>
+      <ns0:uri>https://github.com/cetiennec</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(robots): add Asimov 1 locomotion and recording (#5059)
+
+* feat(robots): integrate Asimov 1 locomotion with Menlo SDK
+
+* test(asimov): retain mock teleoperator import after rebase
+
+* refactor(asimov): use the composite teleoperator configuration
+
+* feat(asimov): record onboard camera through the shared SDK connection
+
+* test(asimov): pass the keyboard mapping explicitly
+
+* test(asimov): verify keyboard and gamepad video recording
+
+* docs(asimov): include dependencies in validation command
+
+* docs(asimov): explain firmware-managed calibration
+
+* fix(asimov): default teleoperation to 0.3 m/s
+
+* fix(asimov): recover fresh camera frames after brief stalls
+
+* fix(asimov): wait briefly for fresh observation telemetry
+
+* docs(asimov): link gamepad troubleshooting and validated recording
+
+* refactor(asimov): reuse mobile input defaults and trim duplicate tests
+
+* refactor(asimov): extract shared joint and action constants
+
+* docs(asimov): add walking demo and focus the setup guide
+
+* fix(asimov): never re-enter MOVE on stop, tie video to the driven robot
+
+- Remove stop(): it trusted an unchecked mode and called balance(), which
+  re-enters MOVE from STAND. The SDK hold expires and close() sends zero.
+- Require --robot.sdk_robot for onboard video and check that the profile&amp;#39;s
+  UDP host resolves to robot.host, so video cannot come from another robot.
+- Wait for fresh telemetry on connect instead of failing on the first gap.
+- Warn once when the SDK clamps a command.
+- Widen the real-SDK hold-expiry test margin.
+
+* docs(asimov): center walking GIF and clarify SDK profile setup
+
+* docs(asimov): note competing online controllers
+
+* docs(asimov): place demo beside intro and name example profile
+
+* docs(asimov): prevent literal JSX whitespace in guide
+
+* fix(asimov): select telemetry address from route to robot
+
+* fix(asimov): replace source assertions with connection errors
+
+* docs(asimov): align example speeds with recording limits
+
+* fix(asimov): record SDK-clamped velocity commands
+
+* fix(asimov): count only clamping logs in warning test&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/b532247e412417db34bbab27834f787a630b0b02</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b532247e412417db34bbab27834f787a630b0b02" />
@@ -556,97 +676,6 @@ The optimizer package was importing it from inside lerobot.policies. The vendore
 * test(policies): round-trip only the registered policy configs
 
 * refactor(common): import TrackioConfig through the lerobot.configs package&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/a55ddc9e22ccd1868082b13a17c2f11bfa1caf23</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a55ddc9e22ccd1868082b13a17c2f11bfa1caf23" />
-    <ns0:title>
-        test(yam): avoid deadlock in mocked controller startup (#5677)
-    </ns0:title>
-    <ns0:updated>2026-12-09T14:32:35Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;test(yam): avoid deadlock in mocked controller startup (#5677)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/019c0e9e046523130ed8dbec1003c3725b38d39e</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/019c0e9e046523130ed8dbec1003c3725b38d39e" />
-    <ns0:title>
-        feat(datasets): load a dataset from a repository subfolder (#5521)
-    </ns0:title>
-    <ns0:updated>2026-12-09T14:24:41Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>HaomingSong</ns0:name>
-      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): load a dataset from a repository subfolder (#5521)
-
-* feat(datasets): load a dataset from a repository subfolder
-
-* fix(datasets): check legacy Hub download metadata at the repository root
-
-* fix(jobs): check and upload local dataset subfolders with shared validation
-
-* feat(datasets): support subfolder in dataset create and resume
-
-* docs(datasets): fix subfolder training example in dataset docs
-
-* feat(datasets): download and upload scores inside the dataset subfolder
-
-* refactor(datasets): validate subfolder at two entry points and make it keyword only
-
-* fix(jobs): check for meta/info.json on the Hub before skipping the dataset upload&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/a3dd48a161e2da6da1db01f9143e46e412ac063b</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a3dd48a161e2da6da1db01f9143e46e412ac063b" />
-    <ns0:title>
-        fix(record): save driver-clamped actions for opted-in robots (#5650)
-    </ns0:title>
-    <ns0:updated>2026-12-09T14:20:51Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/60154720?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>cetiennec</ns0:name>
-      <ns0:uri>https://github.com/cetiennec</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(record): save driver-clamped actions for opted-in robots (#5650)
-
-* feat(record): let robots record the action they actually sent
-
-Robots can set `record_sent_action = True` so lerobot-record stores the
-value returned by send_action() (e.g. velocities after clamping) instead
-of the teleop action. The record loop checks that the dataset and robot
-action names match before sending anything. Default behavior is unchanged.
-
-* fix(record): check sent-action features before creating the dataset
-
-lerobot-record now rejects a robot that records sent actions with an
-incompatible dataset action space before it creates the dataset or
-connects the robot. The error lists the missing and unexpected names.
-record_loop keeps the same check for direct callers.
-
-The record_sent_action comment now states the return-value contract and
-that the recorded value is the command sent, not a measurement.
-
-* refactor(record): keep sent-action validation minimal
-
-* refactor(record): remove action-name validation
-
-* test(record): trim clamped-action test setup
-
-* docs(record): preserve existing action-clipping comments
-
-* docs(record): clarify opt-in clamped-action recording&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
