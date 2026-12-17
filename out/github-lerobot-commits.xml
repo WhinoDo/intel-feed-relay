@@ -4,7 +4,39 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-16T15:09:12Z</ns0:updated>
+  <ns0:updated>2026-12-17T14:34:49Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/2dbf5ef70c8e3c0faa3eac9b063176510dd9d8ac</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/2dbf5ef70c8e3c0faa3eac9b063176510dd9d8ac" />
+    <ns0:title>
+        refactor(dataset): rename the temporal padding keys {key}_is_pad to p…
+    </ns0:title>
+    <ns0:updated>2026-12-17T14:34:49Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor(dataset): rename the temporal padding keys {key}_is_pad to pad.time.{key} (#5760)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/f77ac0d4368bc95c0fe02804dd6b75d2b2a5de69</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/f77ac0d4368bc95c0fe02804dd6b75d2b2a5de69" />
+    <ns0:title>
+        fix(configs): print the cause of a config validation error (#5745)
+    </ns0:title>
+    <ns0:updated>2026-12-17T13:56:27Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>HaomingSong</ns0:name>
+      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(configs): print the cause of a config validation error (#5745)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/97683c4d08f458efd27f6fa67425fddfed0ca6c3</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/97683c4d08f458efd27f6fa67425fddfed0ca6c3" />
@@ -526,156 +558,6 @@ Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): support subfolder in HF Storage Buckets and url_root (#5585)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/222007b79cdf5e65bb3c233d4af95a8fe17e78c7</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/222007b79cdf5e65bb3c233d4af95a8fe17e78c7" />
-    <ns0:title>
-        fix(datasets): set repo_type in metadata create and drop streaming_da…
-    </ns0:title>
-    <ns0:updated>2026-12-09T17:10:42Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>HaomingSong</ns0:name>
-      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): set repo_type in metadata create and drop streaming_data_root fallbacks (#5570)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/be0caf614a60ee92cf9bd05f4e843ba910e7da5c</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/be0caf614a60ee92cf9bd05f4e843ba910e7da5c" />
-    <ns0:title>
-        refactor: import other lerobot packages through their package API (#5…
-    </ns0:title>
-    <ns0:updated>2026-12-09T15:16:16Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/29127300?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>CarolinePascal</ns0:name>
-      <ns0:uri>https://github.com/CarolinePascal</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;refactor: import other lerobot packages through their package API (#5215)
-
-* docs(agents): document package imports and the utils and common boundaries
-
-State the cross-package import rule and its exceptions in one place, and describe what lerobot.utils and lerobot.common may import.
-
-* refactor(jobs): import lerobot.jobs symbols from the package
-
-* refactor(utils): define LANGUAGE_COLUMNS in utils.constants so lerobot.utils.collate needs no extra
-
-* refactor(motors): export the cross-module API from lerobot.motors
-
-* refactor(optim): export the cross-module API from lerobot.optim
-
-make_optimizer_and_scheduler is now re-exported: its TrainPipelineConfig and
-PreTrainedPolicy imports are type-only, which removes the configs &amp;lt;-&amp;gt; optim cycle.
-
-* refactor(configs): export the cross-module API from lerobot.configs
-
-TrainPipelineConfig, CheckpointFormat, TRAIN_CONFIG_NAME and EvalPipelineConfig stay
-importable only from lerobot.configs.train / lerobot.configs.eval to avoid an import
-cycle (noted in lerobot/configs/__init__.py).
-
-* refactor(rewards): export the cross-module API from lerobot.rewards
-
-* refactor(envs): export the cross-module API from lerobot.envs
-
-* refactor(teleoperators): import other lerobot packages through their package API
-
-* refactor(distributed): export the cross-module API from lerobot.distributed
-
-* refactor(common): import other lerobot packages through their package API
-
-* refactor(datasets): export the cross-module API from lerobot.datasets
-
-* refactor(processor): export the cross-module API from lerobot.processor
-
-* refactor(policies): export the cross-module API from lerobot.policies
-
-* refactor(robots): import other lerobot packages through their package API
-
-so_follower.robot_kinematic_processor and the unitree_g1 kinematics helpers are not
-re-exported (noted in the package __init__ files): the first pulls in lerobot.processor,
-and config_unitree_g1 imports lerobot.envs, which imports lerobot.robots.
-
-* refactor(cameras): import other lerobot packages through their package API
-
-* refactor(annotations): export the cross-module API from lerobot.annotations
-
-* refactor(utils): import other lerobot packages through their package API
-
-* test: patch distributed helpers on lerobot.distributed, where callers now look them up
-
-* refactor(tests): move doctest_utils from lerobot.utils to tests (pytest-only)
-
-* refactor(remote_inference): import other lerobot packages through their package API
-
-* refactor(rl): import other lerobot packages through their package API
-
-* refactor(rollout): import other lerobot packages through their package API
-
-* refactor: import __version__ through the lerobot package
-
-* refactor(scripts): import other lerobot packages through their package API
-
-* refactor(streaming): export the cross-module API from lerobot.streaming and require the dataset extra
-
-lerobot.streaming only exists to feed LeRobotDataset, so it now checks the
-dataset extra in its __init__ like lerobot.datasets, and imports pyarrow and
-av at module level like the rest of the dataset code.
-
-- lerobot.streaming re-exports the symbols other packages use, including
-  EpisodeParquetReader, and callers import them from the package.
-- StreamingSamplingStrategy moves to lerobot.configs.types, next to the other
-  config enums, so lerobot.configs no longer imports lerobot.streaming.
-- lerobot-build-mp4-sidecar keeps its --help working on a base install by
-  importing lerobot.streaming under the existing _datasets_available guard.
-- Streaming tests are marked `dataset` and skip without the extra;
-  test_streaming_core_imports.py is removed.
-
-* refactor(inference): import lerobot.utils helpers from their modules
-
-* docs(transport, data_processing): use the NOTE format for the not-re-exported comments
-
-* refactor(policies): import other lerobot packages through their package API in cosmos3 and g05
-
-* chore(reviews): answering reviews
-
-* chore(reviews): drop redundant av import guard in streaming tests
-
-* chore(reviews): patch LeRobotDatasetMetadata on lerobot.datasets in frame provider tests
-
-* chore(reviews): guard episode parquet reader tests on datasets
-
-* chore(reviews): guard lerobot.datasets imports on av as well as datasets
-
-lerobot.datasets requires both datasets and av at import, so guards that
-only checked _datasets_available crashed when av was missing. Also guard
-fit_fast_tokenizer&amp;#39;s pyarrow import on a new _pyarrow_available flag.
-
-* refactor: apply the package import rules to code added on main
-
-Export the cross-module API that main&amp;#39;s new code reaches into: the robot episode helpers from
-lerobot.robots, the protocol from lerobot.transport, describe_suite from lerobot.sim,
-safetensors_shard_names from lerobot.policies and RobotController from lerobot.robots.unitree_g1.
-Use relative imports inside praxis, nat_vla and sim, and import lerobot.utils helpers from their
-modules. The praxis optimizer, loaded lazily by lerobot.optim, is noted in lerobot.policies.
-
-* fixup! refactor: apply the package import rules to code added on main
-
-* refactor(optim): move the praxis AdamW into lerobot.optim
-
-The optimizer package was importing it from inside lerobot.policies. The vendored module re-exports the same names.
-
-* refactor(datasets): import __version__ through the lerobot package
-
-* test(policies): round-trip only the registered policy configs
-
-* refactor(common): import TrackioConfig through the lerobot.configs package&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
