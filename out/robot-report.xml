@@ -6,7 +6,7 @@
 	<ns0:link href="https://www.therobotreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.therobotreport.com/</link>
 	<description>Robotics news, research and analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 23:35:45 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 21:18:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>
 	hourly	</ns1:updatePeriod>
@@ -22,6 +22,746 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Boston Dynamics targets 2x speed improvement after Atlas pilot</title>
+		<link>https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/</link>
+					<comments>https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/#respond</comments>
+		
+		<dc:creator>Mike Oitzman</dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:44:04 +0000</pubDate>
+				<category>Automated Warehouse</category>
+		<category>Design / Development</category>
+		<category>Humanoids</category>
+		<category>Logistics</category>
+		<category>News</category>
+		<category>Boston Dynamics</category>
+		<category>Hyundai Motor Group</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=597642</guid>
+
+					<description>&lt;p&gt;Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"&gt;Boston Dynamics targets 2x speed improvement after Atlas pilot&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b4f024e&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b4f024e" class="wp-block-image aligncenter size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="665" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-1024x665.jpg" alt="" class="wp-image-597644" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured.jpg 1440w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;Boston Dynamics brought Atlas to Hyundai Motor Group Metaplant America (HMGMA) for a week-long proof-of-concept deployment. | Credit: Boston Dynamics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Boston Dynamics&amp;#8217; Atlas humanoid robot completed 98% of an end-to-end automotive parts-sequencing trial at Hyundai&amp;#8217;s Georgia facility during a week-long test, but ran roughly 2x slower than full production requires and still needed human interventions about once every 20 minutes.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The proof-of-concept marks a step in moving &lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/" target="_blank" rel="noreferrer noopener"&gt;humanoids&lt;/a&gt; from lab demos to multi-step industrial workflows, while exposing the practical gaps that remain before factory deployment:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;&lt;strong&gt;Workflow and performance:&lt;/strong&gt; Across a week-long trial at &lt;a href="https://therobotreport.com/tag/hyundai" target="_blank" rel="noreferrer noopener"&gt;Hyundai&amp;#8217;s&lt;/a&gt; Georgia plant, Atlas handled end-to-end automotive parts sequencing—reading MES orders, picking and scanning parts, loading dollies, discarding dropped items, and pausing near workers—reaching 98% sequence completion at 1 to 2 minutes per part (about half the required production pace) with human prompts roughly every 20 minutes.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;Three-tier control stack:&lt;/strong&gt; Boston Dynamics pairs a 50 Hz reinforcement-learning whole-body controller (System 0) and a 5 Hz unified manipulation-and-locomotion action model (System 1) with a ~1/3 Hz reasoning planner (System 2) built on failure-tuned Gemini ER.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;AI scaling lessons:&lt;/strong&gt; The company argues real factory work cannot rely on rigid, discrete skills or raw data scale alone, pointing to the &amp;#8220;success-starvation paradox&amp;#8221; (fewer rare failures during high-reliability runs starve data-heavy post-training) and prioritizing steerability, compositionality, and regression testing.&lt;/li&gt;
+
+
+
+&lt;li&gt;&lt;strong&gt;Rollout roadmap:&lt;/strong&gt; &lt;a href="https://www.therobotreport.com/tag/boston-dynamics" target="_blank" rel="noreferrer noopener"&gt;Boston Dynamics&lt;/a&gt; is broadening its Early Access Program beyond automotive while aiming for production readiness in 2027 and Hyundai Georgia sequencing deployment starting in 2028.&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We reached out to Alberto Rodriguez, the director of robot behavior for &lt;a href="https://bostondynamics.com/products/atlas/" target="_blank" rel="noreferrer noopener"&gt;Atlas&lt;/a&gt; at Boston Dynamics, for more details about the deployment.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Atlas Doing End-to-End Work at HMGMA | Boston Dynamics" width="800" height="450" src="https://www.youtube.com/embed/icy5PYYiqi8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;The Robot Report: The post reports a 98% completion rate. How many jobs and parts does that cover, and what did the remaining 2% look like?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; We focused this deployment experiment on one part type. If you are curious, this particular part is the lower center pillar cover; it goes on the interior of the car on one of the sides, in the pillar in between the seats. Atlas was sequencing 4 different variants, each for a different car model. This sequencing job covers a range of physical and reasoning behavior.&lt;br&gt;&lt;br&gt;In terms of physical skills, Atlas had to:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Extract parts from a particular slot from within several heights. The motions that Atlas has to do to pick up a part from the bottom of the container are very different from what it has to do to pick from the top&lt;/li&gt;
+
+
+
+&lt;li&gt;Insert parts at a particular slot from within a range of locations in the destination dolly that will carry them to the line&lt;/li&gt;
+
+
+
+&lt;li&gt;Navigate to any of the containers (to either their front or back)&lt;/li&gt;
+
+
+
+&lt;li&gt;Locate and scan the part barcode (done with the hand camera)&lt;/li&gt;
+
+
+
+&lt;li&gt;Pick parts from the floor if they ever drop&lt;/li&gt;
+
+
+
+&lt;li&gt;Place dropped parts on the exception shelf&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;System 1 is a single-action model that runs on the robot and controls all physical behavior. This model is steered through natural-language, short-horizon commands, for example, “extract part from slot number 5,” “navigate to container X,” or “pick the trim part on the floor behind you.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In terms of reasoning behavior, Atlas has to:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Read the job description (this is a prompt in natural text that explains what sequencing is, the happy path for how to do it, what containers to expect, where to find each part variant, and what to do in front of exceptions)&lt;/li&gt;
+
+
+
+&lt;li&gt;Interact with the factory&amp;#8217;s Manufacturing Execution System to receive and read the next order&lt;/li&gt;
+
+
+
+&lt;li&gt;Break down the job into subgoals, monitor their execution, and replan when something veers off the happy path.&lt;/li&gt;
+
+
+
+&lt;li&gt;Track which parts have been sequenced and which parts remain in each container&lt;/li&gt;
+
+
+
+&lt;li&gt;Recognize when a part has dropped, pick it up and discard it, then pick up a replacement&lt;/li&gt;
+
+
+
+&lt;li&gt;Do a safety stop when a person approaches within a 2-meter bubble&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The job harness in System 2 executes all of this and runs in the cloud.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The 2% are the situations where Atlas couldn&amp;#8217;t complete the job, and a remote intervention wasn&amp;#8217;t sufficient either. In these cases, a person had to manually intervene. For example, a part ended up under a container in a way Atlas couldn&amp;#8217;t recover it.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;What did Atlas do during the week that surprised you most, for better or worse, and never made it into the post?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; The experience was very different from previous deployment exercises. Atlas was sequencing parts within an hour of arriving at the factory. This time, we benefited from much more mature hardware, more reliable AI models, and a well-oiled deployment process, in part thanks to the Robotics Metaplant Application Center (RMAC) at the core of the factory.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;How did Hyundai’s workers react to a humanoid working nearby, and how did the pause-within-two-meters rule play out in practice?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; At the beginning, when we brought Atlas to the factory, there was a general sense of curiosity. However, we have had the center RMAC in the factory for a while now, so people are getting used to seeing a fleet of Atlas involved in either data collection or deployment experiments.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We ran many successful experiments of the “safety bubble” system. Since Atlas has an array of cameras on the head that gives it 360 vision, it can detect people when approaching from any direction. The pause system has been trained to reach a safe, low-energy state across a wide range of conditions: while carrying objects, navigating around containers in the environment, or manipulating parts.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Inside the Robotics Race | Boston Dynamics x Hyundai Motor Group x Bloomberg Media Studios" width="800" height="450" src="https://www.youtube.com/embed/CFS_zU1kWQw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;You are targeting speeds about twice as fast as Atlas is today. How does Atlas’ time per part compare with a person doing sequencing now, and what is the target?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; Targets depend a lot on specific applications. In manufacturing logistics, the key is consistency in keeping up with the pace at which the factory consumes those parts. Car manufacturing plants produce cars at roughly one per minute, so they need at least 60 parts per hour. In this deployment, we averaged ~30 per hour. We are pretty confident we can get there and beyond. Atlas is designed to move fast and precisely; the hardware is clearly not a limitation.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Who collected the ~400 hours of in-distribution data, how long did it take, and what would a second task cost in data and time?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; Our data operations team collected this data, mostly at RMAC. How long it takes isn&amp;#8217;t the most important part; it can take more or less depending on how much data-collection bandwidth you allocate. The total raw hours of data collection are the more important variable; they give you a sense of the effort needed, which is proportional to the cost.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;What we have seen is that the amount of data needed to hill-climb performance on a task or application keeps going down over time. It depends on the quality of Atlas’ pre-trained physical behavior model. The more diversity of tasks we add, the less data we need for any new task.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Early on, we decided to internalize our data collection operations so we could control data quality and efficiency, both key to the quality of the models we are building. We run a large data collection operation, distributed across different data farms, and we allocate that bandwidth depending on the needs of the day, distributed between:&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;ol class="wp-block-list"&gt;
+&lt;li&gt;Data diversity for model pre-training. We allocate a portion of our data collection bandwidth to collect demonstrations on a large variety of industrial tasks. This helps create a pre-trained model with general capability across physical tasks.&lt;/li&gt;
+
+
+
+&lt;li&gt;In-distribution data for model post-training. This is the data we collect to increase performance on a particular application. Much of this data focuses on failure modes. For this deployment, we collected ~400 hours distributed across the breadth of physical behavior.&lt;/li&gt;
+
+
+
+&lt;li&gt;Evaluations. We dedicate some of the data operations team&amp;#8217;s bandwidth to evaluating model performance on the tasks that matter.&lt;/li&gt;
+&lt;/ol&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Your stated metric is minimizing the cost and time to bring up a new deployment. How long did bring-up take at HMGMA, and what would you like it to be?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; This is a complex question and a complex metric to measure. We track how many post-training hours are needed to bring a task up to 90%, 95%, 99% reliability. To deliver on the value proposition of humanoids as a multi-task platform, the lower that number, the better. I think a realistic lighthouse, for example, is adapting a deployed robot to a new workflow or task within a day.&lt;br&gt;&lt;br&gt;In practice, however, the real cost of deploying a new application includes many other factors, like figuring out how to work with a new customer&amp;#8217;s IT department to integrate with the factory network, or working with the legal team to satisfy data privacy and security requirements. Those things take much longer. We benefit from having other products, Spot and Stretch, that have already addressed those deployment challenges with many customers.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We’ve learned from commercializing Spot and Stretch that minimizing site bring-up time is what makes automation economically viable; for instance, Stretch can be installed and operational in an existing warehouse in two weeks. With Atlas, we are applying that same philosophy as we expand beyond automotive into our Early Access Program (including our upcoming 2027 testing with GlobalFoundries)&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;If teleoperation interventions run out of steam as models improve, what replaces them? What does the agentic harness around the improvement loop look like in practice?&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Rodriguez&lt;/strong&gt; &lt;strong&gt;&amp;#8211;&lt;/strong&gt; Once you reach high reliability, you have to find ways to squeeze more value from every failure you observe. In practice, you identify the most recurrent failures and do targeted data collection to squash them. You can use manual data collection with teleoperation or UMIs to collect that data, or use reinforcement learning to explore improvements directly, but the key is not having to wait for these failures to happen naturally many times.&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;As we noted in the post, DAgger-style teleoperation runs into what we call the “success-starvation paradox.” Once a model only fails once every 30 minutes, an entire shift yields just 16 failures spread across different failure modes, not enough signal for data-hungry post-training.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Notably, even in this pilot, most interventions (at a 9.5% rate) were already natural-language prompts rather than teleoperation. Replacing teleop at scale requires stronger post-training infrastructure that can adapt models to specific jobs from sparse failure signals and rigorous evaluation infrastructure to verify real gains and prevent regressions across hundreds of deployments.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"&gt;Boston Dynamics targets 2x speed improvement after Atlas pilot&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>CreateMe wants to use robots to change how we make clothes, starting with T-shirts</title>
+		<link>https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/</link>
+					<comments>https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/#respond</comments>
+		
+		<dc:creator>Brianna Wessling</dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:18:33 +0000</pubDate>
+				<category>Arms</category>
+		<category>Artificial Intelligence</category>
+		<category>Industrial Robots</category>
+		<category>Manufacturing</category>
+		<category>Markets / Industries</category>
+		<category>News</category>
+		<category>Robots / Platforms</category>
+		<category>Technologies</category>
+		<category>CreateMe</category>
+		<category>CreateMe Technologies</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=597625</guid>
+
+					<description>&lt;p&gt;CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/"&gt;CreateMe wants to use robots to change how we make clothes, starting with T-shirts&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b514506&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b514506" class="wp-block-image aligncenter size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-1024x683.jpg" alt="An image of CreateMe's MeRA system." class="wp-image-597627" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-1024x683.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview.jpg 1428w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;MeRA gives CreateMe precise control over how fabric is shaped and joined, all without sewing. | Source: CreateMe&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;This week, CreateMe Technologies launched its first direct-to-consumer T-shirt built on its &lt;a href="https://www.createme.com/mera" target="_blank" rel="noreferrer noopener"&gt;MeRA&lt;/a&gt; robotic production line. Instead of being held together by stitches, the shirt is held together with precisely placed adhesives.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Robotic sewing has long presented many challenges for developers. Deformable objects, like fabrics, are hard for robots to work with, and sewing with thread makes that challenge even harder. This is why Cam Myers, the founder and CEO of &lt;a href="https://www.therobotreport.com/tag/createme/" target="_blank" rel="noreferrer noopener"&gt;CreateMe&lt;/a&gt;, wanted to take a fundamentally different approach with &lt;a href="https://www.createme.com/pixel" target="_blank" rel="noreferrer noopener"&gt;Pixel&lt;/a&gt;, its digital microadhesive.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“There’s actually some fundamental problems with sewing. In this industry, it’s not just a labor cost problem. It’s also a labor availability problem, particularly in the West, in terms of finding sewing talent,&amp;#8221; Myers told &lt;em&gt;The Robot Report&lt;/em&gt;. &amp;#8220;So, I thought, are there some learnings or some insights that you can take from other industries? Particularly, I looked at consumer electronics that had moved from an advanced manufacturing perspective.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Over the last 20 years, the consumer electronics industry has moved toward using laminated printed adhesives to assemble electronics. For example, a Nokia phone from the 2000s was held together with rivets and soldering, while your iPhone is held together with printed laminate adhesive.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Some parts of the apparel world have already started to embrace this technology. For example, sports shoes are commonly held together with adhesives instead of thread. But Myers wants to expand this to all kinds of garments.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The proprietary adhesive technology that CreateMe has developed is air-cured, which means the clothes can be ironed without users worrying about the glue melting. It also works across synthetic and organic fibers, including wool, cashmere, silk, and leather.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Why is it so hard to teach a robot to sew?&lt;/h2&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="We make clothes with robots. Here’s what that looks like." width="800" height="450" src="https://www.youtube.com/embed/1z2tHfeuVJI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“People have been trying to think about robotic sewing for about 40 years, basically since those kinds of industrial arms came onto the market,” Myers pointed out. “When you look at the foundational labs or research, they’re doing so many demos around folding laundry because it’s a bit of a flex at how difficult it is.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Besides the challenge of working with deformable, difficult-to-manipulate fabric, there are also challenges that come with using sewing machines themselves.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“You have a synchronization issue in trying to do robotic sewing because it’s not a clean pass; you’ve got a physical barrier of a needle going through, so it’s actually quite challenging to work around,&amp;#8221; Myers said. &amp;#8220;Then, secondly, you have occlusion issues of seeing the other side. Where, with adhesive, it’s single-sided access.”&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Additionally, sewing involves a constantly moving assembly process. A robot must carefully feed fabric into a machine, requiring complex movements and close attention to the seam. With adhesives, the assembly process becomes entirely static. A robot can simply place dots of the adhesive on a flat piece of fabric.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Rethinking the entire apparel manufacturing line&lt;/h2&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Can Robots Save US Fashion? Inside CreateMe’s Future Factory (With Tacos!)" width="800" height="450" src="https://www.youtube.com/embed/6JmjLqDbMiE?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;So far, a lot of automation that has been deployed into sewing has been point-solution-based. Developers are adding technology to solve very specific problems or bottlenecks, not to automate the entire process.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“We took a blank sheet approach. How would you design a process where you want to literally start with a roll of fabric and end with a finished garment?” Myers said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Myers said the apparel industry faces two main challenges. The first is its wide variability. One brand can have clothes across different styles, colors, and sizes. The second challenge is the industry&amp;#8217;s high velocity. Fashion trends can change on a dime, which means brands have to quickly make new garments available.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“The way we dealt with those problems, is we said, although there’s a lot of differences in apparel, are there commonalities about how something gets built? And yes, there are. So, we said, let’s build as much of the manufacturing process in two-dimensional space,” Cam said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;During this part of the process, CreateMe tackles the most common garment features. Whether it&amp;#8217;s a t-shirt or a pair of pants, that piece of clothing will need side seams. All shirts will have shoulder seams, regardless of the neckline.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“We do part of the garment in 2D, and then we have 3D finishing cells,” Myers said. The 2D part of the process follows typical automotive assembly line principles, he said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“The robot arms really start at that transfer step off of the 2D belt and into these modules that you have on the end,” Myers said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;This last step is where the most complex parts of a garment, like the necklines or sleeves. Right now, this last step still requires some human intervention, but CreateMe plans to completely automate it in the years to come.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="CreateMe: Reversible Adhesive – The Future of Apparel Assembly" width="800" height="450" src="https://www.youtube.com/embed/Y8GukHH6jtw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Robotics can add precision and even help reduce fashion waste&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;CreateMe&amp;#8217;s robots apply their adhesive in patterns that mimic stitches, giving their clothing the same stretch and durability as sewn clothing.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“When you think about sewing, you have different types of stitches to give different properties. It’s exactly the same thing, but a much higher degree of control that you can do there. So, it’s really bringing a software-driven approach to how you build apparel,” Myers said.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;With the reworked manufacturing process, Myers also said it&amp;#8217;s more flexible when producing clothing.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;“The real opportunity, from a waste perspective, is moving to their more demand-sense model. All the tooling is digitally controlled, meaning if you have to change the neckband or size or style, that’s programmed from CAD files. So, there aren’t these setup changes. What that means is we can be much more efficient,” Myers said. This allows the company to make smaller lot sizes, better matching production to customer demand.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;While CreateMe&amp;#8217;s first robot-made T-shirts are available now, the company isn&amp;#8217;t stopping here. The company plans to introduce women’s sizes and new styles of tops in 2027, with feedback from wearers helping shape future fabrics, silhouettes and garment categories.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/"&gt;CreateMe wants to use robots to change how we make clothes, starting with T-shirts&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>Intel’s VP of robotics on how physical AI can move from demos to deployments</title>
+		<link>https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/</link>
+					<comments>https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/#respond</comments>
+		
+		<dc:creator>Mike Oitzman</dc:creator>
+		<pubDate>Thu, 17 Dec 2026 16:27:38 +0000</pubDate>
+				<category>Opinion</category>
+		<category>Podcast</category>
+		<category>Intel</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=597619</guid>
+
+					<description>&lt;p&gt;Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"&gt;Intel&amp;#8217;s VP of robotics on how physical AI can move from demos to deployments&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;This is a transcript from our recent conversation on The Robot Report Podcast with Nagesh Puppala, VP of Robotics at Intel. Listen to the full audio conversation &lt;a href="https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/" target="_blank" rel="noreferrer noopener"&gt;here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;Mike Oitzman, The Robot Report:&lt;/strong&gt; What products are you responsible for at Intel, and what are you watching in robotics and computing?&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Nagesh Puppala:&lt;/strong&gt; A lot of people don&amp;#8217;t realize that Intel has been in robotics for 50 years. The first chip that went into a robot was the &lt;a href="https://en.wikipedia.org/wiki/Intel_4004" target="_blank" rel="noreferrer noopener"&gt;Intel 4004&lt;/a&gt; back in the 1970s. And of course the robotics market has gone up and down. So Intel has been addressing this market, but the robots have mainly been control-based, not as intelligent.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;What we&amp;#8217;re seeing different with physical AI is adding more intelligence. And that&amp;#8217;s how Intel is moving into robotics as well. We&amp;#8217;re building on the foundation of the real-time determinism, safety, and security features that we have built into our chips. Now we&amp;#8217;re adding more intelligence to it to bring more physical AI into robotics. Intel provides a range of SoCs. We have the software stack called Robotics AI Suite. We have a physical AI toolkit called &lt;a href="https://developer.robotics.intel.com/2026.3/development-stack/ai_resources/physical_ai_studio/index.html" target="_blank" rel="noreferrer noopener"&gt;Physical AI Studio&lt;/a&gt;, for everything that the developer needs from soup to nuts, and a physical AI framework to do the integration of those. So we have lots of different components beyond just the SoC to make a frictionless journey for developers, from starting with the models right towards the deployment.&lt;/p&gt;
+
+
+
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b52bdf8&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b52bdf8" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://developer.robotics.intel.com/2026.3/development-stack/_images/sdk_architecture.png" alt=""/&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;How do you advise customers on choosing the right robot for the job, and what matters when evaluating form factors and capabilities?&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Nagesh Puppala:&lt;/strong&gt; To choose the right robot, I would actually start with the problem, not the robot itself. I know there&amp;#8217;s a lot of excitement around humanoids right now, and I do share that excitement. But there isn&amp;#8217;t one ideal robot form factor. If you&amp;#8217;re doing precision assembly in a fixed location, an industrial arm may be the best answer. But if you&amp;#8217;re moving material around a warehouse, wheels are probably more efficient. If you need both mobility and manipulation, maybe it&amp;#8217;s a mobile manipulator. A humanoid becomes interesting when you really need that level of mobility and dexterity in an environment which is designed for people. But the generality has a cost. Every additional degree of freedom means more compute, more power, more control complexity, and ultimately more cost. So I always come back to: what problem are we solving? And does the economics work?&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The goal isn&amp;#8217;t to build the most human-like robot. It&amp;#8217;s to build the most effective robot for the job. That&amp;#8217;s what I tell my customers and my partners. It&amp;#8217;s not about the embodiment. It&amp;#8217;s about the utility driving the embodiment, not the other way around.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;What separates a compelling physical AI demo from a robot that delivers repeatable value in real-world conditions?&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Nagesh Puppala:&lt;/strong&gt; This is probably one of the biggest challenges in physical AI today. We&amp;#8217;re seeing lots of great demos, but when it goes from demos to deployment, delivering that value, that&amp;#8217;s where the real challenge comes in. A successful demo proves that something can work, but production requires proving that it works reliably and economically, shift after shift. A warehouse doesn&amp;#8217;t care that a robot makes one impressive pick. It cares about throughput over eight hours or 16 hours or 24 hours. What happens when the lighting changes, or the object is in a different position, or the floor changes, or the network goes down, or the robot encounters something it hasn&amp;#8217;t seen before?&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That&amp;#8217;s where physical AI is fundamentally different from digital AI. Digital AI can generate an answer; physical AI has to take an action in the real world. And once the machines are moving around people and equipment, reliability, real-time determinism, safety, and security become just as important, if not more, as model accuracy. That&amp;#8217;s the real-world boundary. For me, a demo proves capability, but production requires ability and trust, which include safety, security, real-time determinism, and reliability.&lt;/p&gt;
+
+
+
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b52d055&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b52d055" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="648" height="314" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/intel-geti-platform.jpg" alt="" class="wp-image-597626" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/intel-geti-platform.jpg 648w, https://www.therobotreport.com/wp-content/uploads/2026/12/intel-geti-platform-300x145.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/intel-geti-platform-150x73.jpg 150w" sizes="(max-width: 648px) 100vw, 648px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;&lt;strong&gt;Can you share examples of how you help customers right-size compute across the product life cycle, so they don&amp;#8217;t overspec the device early on?&lt;/strong&gt;&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Nagesh Puppala:&lt;/strong&gt; If you look at the number of models you have to run on a robot, you have perception, whole-body control, VLA models, world models, and world action models. There&amp;#8217;s a range of models that you need to run. But perception and whole-body control are probably the most critical to run on the robot itself, because you have to perceive what&amp;#8217;s in your environment and then take an action within milliseconds. For the VLAs, there&amp;#8217;s a portion that you can run on the robot itself and a portion that you can run at the edge. And for world models, do you really run the world model on the robot itself, or can you split that up to the edge? In a VLA model, there&amp;#8217;s reasoning and long-range planning that you can move toward the edge server.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A rule of thumb I would use is that if you can tolerate more than 500 milliseconds of latency, you can safely move that over to the edge server.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Catch the full conversation in the &lt;a href="https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/" target="_blank" rel="noreferrer noopener"&gt;complete podcast interview&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"&gt;Intel&amp;#8217;s VP of robotics on how physical AI can move from demos to deployments&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
+		<title>How to win your first customers in robotics</title>
+		<link>https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/</link>
+					<comments>https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/#respond</comments>
+		
+		<dc:creator>Rajat Bhageria</dc:creator>
+		<pubDate>Thu, 17 Dec 2026 15:55:53 +0000</pubDate>
+				<category>Business</category>
+		<category>Food / Beverage</category>
+		<category>Markets / Industries</category>
+		<category>News</category>
+		<category>chef robotics</category>
+		<guid isPermaLink="false">https://www.therobotreport.com/?p=597620</guid>
+
+					<description>&lt;p&gt;Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/"&gt;How to win your first customers in robotics&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</description>
+										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b5438a2&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b5438a2" class="wp-block-image aligncenter size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="540" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-1024x540.png" alt="Chef Robotics robots working at Amy's Kitchen." class="wp-image-597622" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-1024x540.png 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-300x158.png 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-150x79.png 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-768x405.png 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title.png 1160w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;Amy’s Kitchen became Chef Robotics’ first customer in 2022 and subsequently expanded its robot deployments. | Credit: Chef Robotics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track record can be challenging. Here’s what we’ve learned from our first customer relationships, from picking the right problem to solve to ensuring our deployments are successful.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Pick the right problem to solve&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Say you’ve built a robot that can fold towels twice as fast as a person. A commercial laundry tries it and still finishes the same number of loads. The folding team is already keeping up; what the laundry needs help with is something else. The washers are sitting idle because the crew can’t sort incoming laundry fast enough.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That’s why it’s critical to identify the bottleneck before you build a robot. Every operation has a step that limits throughput. Until you address that bottleneck, speeding up another step may not increase overall output.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Picking the right problem is one of the most important things you can do as a founder. Get it right, and everything else becomes easier. Your customer might have 10 projects on its list. If your robot solves problem No. 8, the customer might love it and still tell you, “Let’s revisit this next quarter.” But if you’re solving problem No. 1 or 2, the customer has a reason to make time and allocate budget for it now.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We had to figure out the right problem to solve when we started talking to food companies. If you cook at home, it’s easy to assume that cooking, rather than preparing ingredients or assembling meals, takes the most time in a commercial kitchen, too. If you lead with “Would you buy a robot that cooks faster?” you’ve already picked the problem. Instead, we asked manufacturers how their plants ran. Where does production get held up? What happens when the plant is short-staffed? What have they already tried? They kept coming back to staffing, and assembly, not cooking, was where they needed the most people.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;When an urgent problem has few workable solutions, a customer may be willing to take a chance on a startup. Think about the early days of SpaceX. Its first three Falcon 1 launches failed before the rocket reached orbit on its fourth flight in 2008. In 2009, a Malaysian customer flew its RazakSAT satellite aboard the fifth Falcon 1 flight, which successfully delivered the satellite to orbit. The example illustrates how a customer can be willing to work with a relatively unproven company.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;We saw a similar decision play out at Amy’s Kitchen, &lt;a href="https://www.chefrobotics.ai/case-studies/amys-kitchen" target="_blank" rel="noopener"&gt;our first customer in 2022&lt;/a&gt;. We’d initially focused on fast-casual restaurants and ghost kitchens, but the Amy’s team took us to a whiteboard and pointed us toward food manufacturing. They had demand for more meals and couldn’t hire enough people to assemble them. The automation they’d tried couldn’t handle the variety of meals and frequent line changeovers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;They took a chance on us even though we were a small startup. Why? Because the problem was so important to them, and they hadn’t found a suitable solution. That was one of our biggest lessons from those early conversations. Amy’s helped us see food manufacturing as a larger market and a better place to start.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Chef Robotics x Ameripak" width="800" height="450" src="https://www.youtube.com/embed/n5ZiE8MqV5o?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Talk to more customers to build the right product&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Amy’s showed us where our robots could help, but we still had to knock on a lot of doors to find out whether other manufacturers had the same problem. Hearing similar concerns from plant after plant helped us see how we could build a product for more than one or two customers.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Talking to manufacturers that ran their production lines differently helped us define our product requirements. Two plants could have the same staffing shortage but use different ingredients, tray formats, and conveyors. By putting their requirements side by side, we could decide what the first version of our robots needed to handle across facilities and which requests were specific to one plant. If we’d tailored the design too closely to our first few customers, we could have ended up with a robot that worked well on their lines but needed engineering changes for the next customer, making future sales harder.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Don’t spend a year chasing the biggest customer&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Many software-as-a-service (SaaS) startups sell to other startups first, then to small and midsize businesses, and eventually to large enterprises.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In robotics, many of the companies that could use your product are already big. If you’re building a warehouse robot, it’s easy to think, “Let’s go straight to &lt;a href="http://www.therobotreport.com/tag/amazon"&gt;Amazon&lt;/a&gt; or &lt;a href="http://www.therobotreport.com/tag/gxo"&gt;GXO&lt;/a&gt;.” Imagine spending six months pursuing a large customer, only to find yourself still waiting for a commitment as the goalposts keep moving. First, the customer asks what it would take to try the robot on one line. Then, it wants to see the robot working at another customer’s site before taking a chance.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;hr /&gt;
+
+&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
+&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
+
+&lt;hr /&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A midsize company with the same problem might be more willing to take the risk and try the robot sooner. Some may also be more open to trying new technology without looking for validation from others. They may be willing to act as design partners, working with you to shape the product. They can make time on their production lines and have their operators work alongside your engineers to figure out what the robot needs to do during a normal shift.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Once you can show the robot working in production, you have evidence to bring back to the larger companies that wanted to see it working somewhere else first.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;A proof of concept can reduce perceived technical risk&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Show customers your robot working in your lab before you ask them to try it in their production environment. A proof of concept (POC) lets them see how the robot handles the parts of their operation they’re most concerned about.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In the early days, we asked customers to send us their ingredients and trays, then set up a mock assembly line at our office. They could see the robots working with their food, watch a meal changeover, and see how to clean the robots. We even showed what happened if a tray was misaligned or missing. That helped prospective customers picture the robots on their own lines before making room for them in their plants.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Define clear performance criteria&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;A customer might be willing to try your robots on one production line before committing to buying or leasing them. Some customers have teams dedicated to evaluating new technology. A trial can be a relatively easy first step, but it’s critical to agree on what the robots need to achieve for your deployment to be successful. Otherwise, the customer can ask for one more thing every time you meet its previous request. That’s how you end up in pilot purgatory. You can spend a year improving your robots for one customer with no clear path to a sale, all while your cash runway shrinks.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;div class="wp-block-embed__wrapper"&gt;
+&lt;iframe title="Physical AI in Action: How Chef Robots Pick Discrete Food Items in Real Time" width="800" height="450" src="https://www.youtube.com/embed/PQzAPlKlJrk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Agree on clear key performance indicators (KPIs) with the customer. For us, these criteria answered questions such as: How many trays per minute do our robots need to handle? How consistent do the portions need to be? Where does the food need to be deposited, and what safety requirements must our robots meet? Depending on the application, even a modest return on investment (ROI) can be enough for an early customer to move forward.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Structure the contract around a site acceptance test&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;At &lt;a href="https://www.therobotreport.com/tag/chef-robotics/"&gt;Chef Robotics&lt;/a&gt;, we include those requirements in our contracts as the criteria for a seven-day site acceptance test (SAT). The customer pays a small upfront fee to help cover deployment costs, and we test the robots on its production line. The recurring fee starts once the robots pass the test. An equipment purchase can work the same way, with most of the payment due after acceptance.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That can make it easier for the customer to sign by reducing perceived risk and giving both parties a contract with clear acceptance criteria.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Don’t deploy robots for free! Even a small upfront payment can indicate that the customer is serious about making the deployment work. When an issue comes up, the customer may be more inclined to keep the work on schedule and assign someone from plant management to resolve the problem with you.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Make sure the early deployments are successful&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Make the success of your first customer deployments a priority. In the early days at Chef, our engineers took turns going to customer plants for shifts that started around 5 a.m. We worked with operators on the line, brought what we learned back to the engineering team, and tested improvements on a later shift. Even with only a few customers, word of how those deployments go can spread through the industry. A failed deployment can make a prospective customer hesitate. A customer who sees a return on investment has a reason to order more robots.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Our first customer, Amy’s Kitchen, went on to use Chef robots at additional facilities, giving us an opportunity to develop a case study with them. This gave us a reference when another manufacturer asked how our robots worked in production.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Success breeds success. When the first robots deliver, the customer has a reason to order more. And when the next customer asks, “Where can I see it working?” you have a case study that shows how the robots performed in production and why the first customer expanded its deployment.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That’s how a few early deployments help you win your next customers, including larger companies that wanted more proof before committing. When you enter a new country or industry, you may have to build that track record again.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+
+&lt;h2&gt;About the author&lt;/h2&gt;
+&lt;p&gt;&lt;img decoding="async" class="alignleft size-medium wp-image-597623" src="https://www.therobotreport.com/wp-content/uploads/2026/12/rajat-bhageria-019fcdaf-999b-74de-8d74-e75b09b0d1a4-300x300.jpg" alt="" width="300" height="300" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/rajat-bhageria-019fcdaf-999b-74de-8d74-e75b09b0d1a4-300x300.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/rajat-bhageria-019fcdaf-999b-74de-8d74-e75b09b0d1a4-150x150.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/rajat-bhageria-019fcdaf-999b-74de-8d74-e75b09b0d1a4.jpg 600w" sizes="(max-width: 300px) 100vw, 300px" /&gt;Rajat Bhageria is the founder and CEO of &lt;a href="https://www.chefrobotics.ai/post/how-chef-makes-robot-deployment-repeatable-at-scale" target="_blank" rel="noopener"&gt;Chef Robotics&lt;/a&gt;, a physical AI company that automates food production. Previously, he was a Founder and Managing Partner at Prototype Capital, a pre-seed venture capital fund investing in founders who apply new technology to old industries.&lt;/p&gt;
+&lt;p&gt;Before Prototype Capital, Rajat founded ThirdEye, a company that developed assistive technology for the visually impaired. ThirdEye was ultimately acquired. Rajat holds a Master’s degree in Robotics and Machine Learning and a Bachelor’s degree in Economics from the University of Pennsylvania.&lt;/p&gt;&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/"&gt;How to win your first customers in robotics&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
+</ns3:encoded>
+					
+					<ns4:commentRss>https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/feed/</ns4:commentRss>
+			<ns5:comments>0</ns5:comments>
+		
+		
+			</item>
+		<item>
 		<title>Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue</title>
 		<link>https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/</link>
 					<comments>https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/#respond</comments>
@@ -44,6 +784,23 @@
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"&gt;Agility Robotics expects $183M in expenses in 2026, with &amp;#8220;negligible&amp;#8221; revenue&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
 										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b55b379&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b55b379" class="wp-block-image aligncenter size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="682" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-1024x682.jpg" alt="Agility Robotics' Digit robot stopping as a person walks by." class="wp-image-597614" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-1024x682.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-1536x1024.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;Digit 5 includes Agility&amp;#8217;s proprietary human detection software and functional safety behaviors to allow it to work safely around people. | Source: Agility Robotics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
 &lt;p class="wp-block-paragraph"&gt;Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with &amp;#8220;negligible&amp;#8221; revenue.&lt;/p&gt;
 
 
@@ -106,7 +863,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157cf032&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157cf032" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="393" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png" alt="Two graphs showing Agility's bill of material." class="wp-image-597615" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-300x115.png 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-150x58.png 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-768x295.png 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1536x589.png 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-2048x785.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b55be8f&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b55be8f" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="393" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png" alt="Two graphs showing Agility's bill of material." class="wp-image-597615" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-300x115.png 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-150x58.png 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-768x295.png 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1536x589.png 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-2048x785.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -193,7 +950,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e4c68&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e4c68" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg" alt="illustrations of robotics investments by geography." class="wp-image-597585" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b55e232&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b55e232" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg" alt="illustrations of robotics investments by geography." class="wp-image-597585" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -226,7 +983,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e500c&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e500c" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2.jpg" alt="chart of investment dollars by deal size." class="wp-image-597586" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b55fd7b&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b55fd7b" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2.jpg" alt="chart of investment dollars by deal size." class="wp-image-597586" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-2-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -277,7 +1034,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e53c4&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e53c4" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3.jpg" alt="illustration of chinese deployments." class="wp-image-597587" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b573b53&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b573b53" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3.jpg" alt="illustration of chinese deployments." class="wp-image-597587" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-3-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -310,7 +1067,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e56e5&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e56e5" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4.jpg" alt="Public market table." class="wp-image-597588" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b57454b&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b57454b" class="wp-block-image size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4.jpg" alt="Public market table." class="wp-image-597588" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-times-figure-4-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -355,7 +1112,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e598f&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e598f" class="wp-block-image alignleft is-resized wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Sanjay-Aggarwal-250x250-1.jpg" alt="headshot of Sanjay Aggarwal." style="aspect-ratio:1;width:250px;height:auto"/&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b574ddc&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b574ddc" class="wp-block-image alignleft is-resized wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Sanjay-Aggarwal-250x250-1.jpg" alt="headshot of Sanjay Aggarwal." style="aspect-ratio:1;width:250px;height:auto"/&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -388,7 +1145,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b232157e5b8d&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b232157e5b8d" class="wp-block-image alignright is-resized wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Betsy-Mule-250x250-1.jpg" alt="" style="aspect-ratio:1;width:250px;height:auto"/&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b575414&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b575414" class="wp-block-image alignright is-resized wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Betsy-Mule-250x250-1.jpg" alt="" style="aspect-ratio:1;width:250px;height:auto"/&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -438,6 +1195,23 @@
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/"&gt;Human delivery drivers are showing Spot the way&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
 										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b58ce80&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b58ce80" class="wp-block-image aligncenter size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="667" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-unloading.jpg" alt="Spot quadruped delivering a package." class="wp-image-597582" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-unloading.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-unloading-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-unloading-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-unloading-768x512.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;The conveyor on top of Spot will be outfitted with stop sensors, making it possible to split a single payload into multiple deliveries. | Credit: Boston Dynamics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
 &lt;p class="wp-block-paragraph"&gt;&lt;a href="http://www.therobotreport.com/tag/boston-dynamics"&gt;Boston Dynamics&lt;/a&gt; today announced a partnership with Veho to test its Spot quadruped for last-mile delivery. A pilot is currently underway in Boston neighborhoods.&lt;/p&gt;
 
 
@@ -550,7 +1324,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b23215808181&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b23215808181" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="722" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg" alt="" class="wp-image-597583" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-300x212.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-150x106.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-767x541.jpg 767w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading.jpg 1440w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b58e2c8&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b58e2c8" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="722" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg" alt="" class="wp-image-597583" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-300x212.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-150x106.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-767x541.jpg 767w, https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading.jpg 1440w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -619,6 +1393,23 @@
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/"&gt;ABB wants AI developers to put its robots to work&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
 										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b5a426c&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b5a426c" class="wp-block-image aligncenter size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="563" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/ABB-Robot-Driver.jpg" alt="ABB cobot arms being teleoperated." class="wp-image-597575" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/ABB-Robot-Driver.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/ABB-Robot-Driver-300x169.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/ABB-Robot-Driver-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/ABB-Robot-Driver-768x432.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;OmniCore RobotDriver gives developers native C++ and Python interfaces, as well as an official ROS 2 driver. | Credit: ABB Robotics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
 &lt;p class="wp-block-paragraph"&gt;ABB Robotics is making it easier for AI developers to get their hands dirty with industrial robots. ABB Robotics today introduced OmniCore RobotDriver, a software library that enables developers to control its industrial robots and &lt;a href="https://www.therobotreport.com/category/robots-platforms/collaborative-robot/"&gt;collaborative robots&lt;/a&gt; using some of the newer programming tools in robotics.&lt;/p&gt;
 
 
@@ -651,7 +1442,7 @@
 
 
 
-&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b23215809332&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b23215809332" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/RobotDriver-VI-1024x683.jpg" alt="ABB robots being teleoperated." class="wp-image-597576"/&gt;&lt;button
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b5a4d6c&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b5a4d6c" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/RobotDriver-VI-1024x683.jpg" alt="ABB robots being teleoperated." class="wp-image-597576"/&gt;&lt;button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -715,6 +1506,23 @@
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/"&gt;From trailer to pallet, Pixmo robots pull double duty at Saddle Creek&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
 										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b5a7273&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b5a7273" class="wp-block-image aligncenter size-full wp-lightbox-container"&gt;&lt;img decoding="async" width="1000" height="560" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotic-saddle-featured.jpg" alt="Pixmo robot palletizes onto a pallet." class="wp-image-597565" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotic-saddle-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotic-saddle-featured-300x168.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotic-saddle-featured-150x84.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotic-saddle-featured-768x430.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;Anyware Pixmo robots can perform multiple operations on the warehouse floor, including trailer unloading and palletizing/depalletizing. | Credit: Anyware Robotics&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
 &lt;p class="wp-block-paragraph"&gt;Anyware Robotics and Saddle Creek Logistics Services are expanding automation at Saddle Creek’s Modesto, Calif., facility. Two Pixmo mobile manipulators are now performing double duty, unloading cases from trailers and containers and stacking them on pallets for storage.&lt;/p&gt;
 
 
@@ -808,6 +1616,23 @@
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/"&gt;Meet the robots helping FedEx deliver packages through the holidays&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
 										<ns3:encoded>
+&lt;figure data-wp-context="{&amp;quot;imageId&amp;quot;:&amp;quot;6b25a4b5bd22c&amp;quot;}" data-wp-interactive="core/image" data-wp-key="6b25a4b5bd22c" class="wp-block-image aligncenter size-large wp-lightbox-container"&gt;&lt;img decoding="async" width="1024" height="665" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-1024x665.jpg" alt="On the left, Berkshire Grey's Scoop system, and on the right, Dexterity's Mech system." class="wp-image-597531" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured-1536x997.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/fedex-featured.jpg 1540w" sizes="(max-width: 1024px) 100vw, 1024px" /&gt;&lt;button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		&gt;
+			&lt;svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12"&gt;
+				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" /&gt;
+			&lt;/svg&gt;
+		&lt;/button&gt;&lt;figcaption class="wp-element-caption"&gt;On the left, Berkshire Grey&amp;#8217;s Scoop system, and on the right, Dexterity&amp;#8217;s Mech system. | Source: FedEx&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
 &lt;p class="wp-block-paragraph"&gt;Alongside the many human workers in FedEx facilities and delivering packages this holiday season, there are also robots making the job easier. FedEx is using AI-powered robots to load and unload packages into trailers, and is even exploring autonomous trucking technology to better utilize its entire fleet. &lt;/p&gt;
 
 
@@ -1019,7 +1844,8 @@
 					<description>&lt;p&gt;Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. &lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/"&gt;Why cataract surgery is an eye-opening challenge for robots&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;p&gt;Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide. Cataract surgery is one of the world’s most common operations, and robotic assistance for the procedure is still in early clinical testing.&lt;/p&gt;
+										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597520" aria-describedby="caption-attachment-597520" style="width: 1540px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597520" src="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1.jpg" alt="The Horizon Surgical System." width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured-1-1536x997.jpg 1536w" sizes="(max-width: 1540px) 100vw, 1540px" /&gt;&lt;figcaption id="caption-attachment-597520" class="wp-caption-text"&gt;Horizon&amp;#8217;s Polaris surgical system brings together advanced robotics and intelligent imaging. | Source: Horizon Surgical Systems&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
+&lt;p&gt;Surgeons perform an estimated 3.8 million cataract procedures annually in the U.S. and more than 20 million worldwide. Cataract surgery is one of the world’s most common operations, and robotic assistance for the procedure is still in early clinical testing.&lt;/p&gt;
 &lt;p&gt;Dr. Jean-Pierre Hubschman, co-founder and CEO of &lt;a href="https://www.therobotreport.com/tag/horizon-surgical-systems/"&gt;Horizon Surgical Systems&lt;/a&gt;, said the precision required to operate inside the eye makes it especially difficult to design a robot that improves on what surgeons can already do.&lt;/p&gt;
 &lt;p&gt;&amp;#8220;It’s a very tiny organ, and we need a level of precision which is unmatched in other &lt;a href="https://www.therobotreport.com/category/robots-platforms/surgical-intervention/"&gt;surgical fields&lt;/a&gt;,&amp;#8221; Hubschman told &lt;em&gt;The Robot Report&lt;/em&gt;. &amp;#8220;The bar to provide value to surgeons is higher in terms of visualization and so on.&amp;#8221;&lt;/p&gt;
 &lt;p&gt;Cataract surgery is commonly performed in outpatient settings, including ambulatory surgery centers. For Hubschman, that makes it important to fit Polaris into an already efficient surgical workflow.&lt;/p&gt;
@@ -1075,7 +1901,8 @@
 					<description>&lt;p&gt;HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft).&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/"&gt;How Hai Robotics doubled its contracted robots in three months&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;p&gt;Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026. This is double the figure announced at its 10,000-robot milestone in August 2026.&lt;/p&gt;
+										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597510" aria-describedby="caption-attachment-597510" style="width: 1000px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597510" src="https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured-1.jpg" alt="HaiPick Climb mobile robots holding bins and navigating an aisle next to racking." width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured-1.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured-1-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured-1-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured-1-768x498.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;figcaption id="caption-attachment-597510" class="wp-caption-text"&gt;HaiPick Climb in operation at Sportswear company ANTA&amp;#8217;s warehouse. | Source: Hai Robotics&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
+&lt;p&gt;Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026. This is double the figure announced at its 10,000-robot milestone in August 2026.&lt;/p&gt;
 &lt;p&gt;“Reaching the next 10,000 in just months reflects growing customer confidence in HaiPick Climb,” said Richie Chen, Founder and CEO of Hai Robotics. “Some customers are planning larger systems from the outset. Others are expanding after seeing how the system performs in live operations. Both point to a shift from evaluating a new solution to making it part of a long-term automation strategy.”&lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://www.therobotreport.com/tag/hai-robotics/" target="_blank" rel="noopener"&gt;company&lt;/a&gt; first released HaiPick Climb two years ago. &lt;a href="https://www.hairobotics.com/solutions/haipick-climb" target="_blank" rel="noopener"&gt;HaiPick Climb&lt;/a&gt; is a simplified automated storage and retrieval system (&lt;a href="https://www.therobotreport.com/tag/asrs/" target="_blank" rel="noopener"&gt;ASRS&lt;/a&gt;) that uses tall, mobile robots to navigate narrow aisles and pick bins up to 12 meters (39.4 ft) high. The system can handle up to 4,000 totes per hour.&lt;/p&gt;
 &lt;p&gt;The company won a 2022 &lt;a href="https://www.therobotreport.com/rbr50-company-2022/hai-robotics-acrs-significantly-improve-goods-to-person-picking/" target="_blank" rel="noopener"&gt;RBR50 Innovation Award&lt;/a&gt;.&lt;/p&gt;
@@ -1170,7 +1997,8 @@
 					<description>&lt;p&gt;The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"&gt;Teradyne Robotics sues China’s Dobot over cobot patents&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
 </description>
-										<ns3:encoded>&lt;p&gt;Teradyne Robotics A/S, a Denmark-based subsidiary of Teradyne, is suing Chinese collaborative robot arm maker Dobot and several of its European distributors. The lawsuit alleges infringement of patents related to Universal Robots’ technology. Universal Robots, owned by Teradyne, has sold more than 100,000 collaborative robot arms since its founding in 2005.&lt;/p&gt;
+										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597511" aria-describedby="caption-attachment-597511" style="width: 1000px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597511" src="https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured.jpg" alt="With Gen 7, UR said its customers and partners can deploy advanced AI-powered applications into industrial operations with the same world-class robot experience operators, technicians, engineers and integrators prefer to work with every day." width="1000" height="649" srcset="https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured.jpg 1000w, https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured-768x498.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /&gt;&lt;figcaption id="caption-attachment-597511" class="wp-caption-text"&gt;With Gen 7, UR said its customers and partners can deploy advanced AI-powered applications into industrial operations with the same world-class robot experience operators, technicians, engineers and integrators prefer to work with every day. | Source: Universal Robots&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
+&lt;p&gt;Teradyne Robotics A/S, a Denmark-based subsidiary of Teradyne, is suing Chinese collaborative robot arm maker Dobot and several of its European distributors. The lawsuit alleges infringement of patents related to Universal Robots’ technology. Universal Robots, owned by Teradyne, has sold more than 100,000 collaborative robot arms since its founding in 2005.&lt;/p&gt;
 &lt;p&gt;The case is before the Unified Patent Court’s (UPC) local division in Copenhagen, where Teradyne Robotics brought a similar &lt;a href="https://www.therobotreport.com/teradyne-robotics-sues-jaka-over-3-universal-robots-patents/"&gt;patent case against JAKA Robotics in August 2026&lt;/a&gt;. The new suit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. Teradyne Robotics alleges the distributors sell products in the European Union that infringe its patents.&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&amp;#8220;Protecting our intellectual property means addressing every link in the chain that brings infringing products to market,&amp;#8221; said Teradyne Robotics president Jean-Pierre Hathout. &amp;#8220;We will keep enforcing our patents against what we consider to be illegal and unfair copying and infringement – and that includes the companies that help sell those products in Europe.&amp;#8221;&lt;/p&gt;
 &lt;p&gt;&amp;#8220;Our customers rely on automation to keep their businesses running and productive, and they need solutions that are innovative,&amp;#8221; he added. &amp;#8220;We remain resolute in protecting our technologies and R&amp;amp;D investments and will continue to challenge what we consider to be copycat products in Europe, because European IP rules must apply equally to everyone in the market.&amp;#8221;&lt;/p&gt;
@@ -1186,259 +2014,6 @@
 </ns3:encoded>
 					
 					<ns4:commentRss>https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>ARLOG turns AutoStore ports into 24/7 automated picking stations</title>
-		<link>https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/</link>
-					<comments>https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/#respond</comments>
-		
-		<dc:creator>Mike Oitzman</dc:creator>
-		<pubDate>Wed, 09 Dec 2026 23:29:14 +0000</pubDate>
-				<category>Collaborative Robots</category>
-		<category>Logistics</category>
-		<category>News</category>
-		<category>Packaging &amp; Palletizing</category>
-		<category>The Robot Report</category>
-		<category>ARLOG</category>
-		<category>AutoStore</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590447</guid>
-
-					<description>&lt;p&gt;ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"&gt;ARLOG turns AutoStore ports into 24/7 automated picking stations&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597509" aria-describedby="caption-attachment-597509" style="width: 770px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597509" src="https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot-1.jpg" alt="a six axis robot arm picks items from a bin." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot-1.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot-1-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot-1-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot-1-768x499.jpg 768w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;figcaption id="caption-attachment-597509" class="wp-caption-text"&gt;ARLOG installs a collaborative robot arm in an AutoStore port to pick items from inventory for customer orders. | Credit: ARLOG&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;Odense, Denmark-based warehouse automation provider &lt;a href="https://arlog.dk/en/" target="_blank" rel="noopener"&gt;ARLOG&lt;/a&gt; has introduced a robotic piece-picking platform that converts &lt;a href="https://www.therobotreport.com/tag/AutoStore/" target="_blank" rel="noopener"&gt;AutoStore&lt;/a&gt; ports into automated picking stations for 24/7 operation. Combining &lt;a href="https://www.therobotreport.com/category/design-development/ai-cognition/" target="_blank" rel="noopener"&gt;AI vision&lt;/a&gt;, automated tool changing, and a robot arm for part singulation, ARLOG designed the system to move beyond manual station picking. It handles soft and hard goods across varied shapes, sizes, and packaging types without breaks.&lt;/p&gt;
-&lt;p&gt;The ARLOG solution uses an AI vision system to recognize and control objects of varying shapes and sizes during picking, paired with auto-tool change capabilities.&lt;/p&gt;
-&lt;p&gt;Rune Nielsen, CEO and co-founder of &lt;a href="https://www.therobotreport.com/tag/arlog" target="_blank" rel="noopener"&gt;ARLOG&lt;/a&gt;, told &lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;, &amp;#8220;Pick time keeps improving as the robot learns the assortment. Each pick at our site includes a full bin change and identifying the item from its label, and we tune for reliable picks rather than peak speed.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;A human in the loop monitors production, and addresses any issues quickly. Nielsen continued, &amp;#8220;Every robot is monitored live from our remote support center, where we see each pick, the robot&amp;#8217;s status, and the camera images in real time. If something goes wrong, our team gets an alert right away and can step in remotely, often before the customer notices. Our remote assist lets an operator simply click the right item in the camera image, and the robot picks it. That way, one operator can support many robots.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;According to Nielsen, &amp;#8220;Accuracy depends on the assortment, so we look at it per customer. We log every pick and its result with the camera image, and every failed pick goes straight back into training. So the hard items quickly become easy ones.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;The solution continually learns, and Nielsen asserted that there is no item training, and no single generic model either. He stated, &amp;#8220;We use AI where it makes the robot reliable in daily work: it picks new items from day one and learns from every pick, both in general and on every single product it handles. So it gets better on the customer&amp;#8217;s own assortment, not just on average.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;h2&gt;The system handles all types of products&lt;/h2&gt;
-&lt;p&gt;The system supports both soft and hard goods across tested categories. This includes shoes and clothing, beauty and cosmetics (including small or fragile items), and outdoor and car care gear (including irregular shapes and robust packaging).&lt;/p&gt;
-&lt;p&gt;The robots are already in daily operation in Danish warehouses, including at a Danish retailer.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;A standard installation is done the same day the robot arrives on site. There is no safety fence,&amp;#8221; said Nielsen. &amp;#8220;The cell is protected by a safety laser scanner, so it fits right next to the port without rebuilding anything around it. No changes are needed to the customer&amp;#8217;s AutoStore or port PC. After that, the robot keeps learning the assortment while it runs.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;Many warehouses have automated storage with systems like AutoStore, but the picking at the port is still manual. That is the last manual step ARLOG wants to remove. The robot uses cameras and its own AI vision to find each item, choose the right grip, and change tools when an item requires it.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;Most picking robots are built for the very largest warehouses, running several shifts with large budgets. We want to bring robotic picking to warehouses that run one shift and do not have millions to put into a project,&amp;#8221; Nielsen said.&lt;/p&gt;
-&lt;p&gt;That is why ARLOG offers flexible pricing that also works for warehouses running one shift. The robot fits a range of ports, including AutoStore and other automated storage and retrieval systems, such as &lt;a href="http://therobotreport.com/tag/exotec" target="_blank" rel="noopener"&gt;Exotec&lt;/a&gt;, &lt;a href="https://www.therobotreport.com/tag/geek/" target="_blank" rel="noopener"&gt;Geek+&lt;/a&gt;, &lt;a href="https://www.therobotreport.com/tag/knapp/" target="_blank" rel="noopener"&gt;Knapp&lt;/a&gt;, and &lt;a href="https://www.therobotreport.com/tag/dematic" target="_blank" rel="noopener"&gt;Dematic&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;CEO Rune Nielsen founded ARLOG in 2023. The company is a member of the NVIDIA Inception program and Odense Robotics. It has received support from Innovation Fund Denmark through Innobooster.&lt;/p&gt;
-&lt;p&gt;&lt;iframe title="Robot picking at an AutoStore carousel port in daily operation | ARLOG" width="800" height="450" src="https://www.youtube.com/embed/YUkUch1YIDk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"&gt;ARLOG turns AutoStore ports into 24/7 automated picking stations&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Inside Neuralink’s brain-controlled robot arm</title>
-		<link>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/</link>
-					<comments>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/#comments</comments>
-		
-		<dc:creator>The Robot Report Staff</dc:creator>
-		<pubDate>Wed, 09 Dec 2026 19:41:35 +0000</pubDate>
-				<category>Arms</category>
-		<category>Artificial Intelligence</category>
-		<category>Design / Development</category>
-		<category>Healthcare</category>
-		<category>Markets / Industries</category>
-		<category>News</category>
-		<category>Robots / Platforms</category>
-		<category>Technologies</category>
-		<category>The Robot Report</category>
-		<category>Neuralink</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590446</guid>
-
-					<description>&lt;p&gt;Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"&gt;Inside Neuralink’s brain-controlled robot arm&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="Neuralnauts | Billy" width="800" height="450" src="https://www.youtube.com/embed/8cfnbMmMzY4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;p&gt;Neuralink this week announced that users of its brain computer-interface (BCI), the N1 implant, can independently control robot arms.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.therobotreport.com/tag/neuralink/" target="_blank" rel="noopener"&gt;Neuralink&amp;#8217;s&lt;/a&gt; BCI is an implant that goes into the motor cortex, the brain region that controls movement. When someone intends to reach or grasp something, the N1 Implant records the signals, then translates them in real time into commands that move a robotic arm.&lt;/p&gt;
-&lt;p&gt;For the past two years, Neuralink has been working with clinical trial participants through virtual and in-person sessions to develop and test new features, and improve the overall safety, stability, and reliability of N1’s ability to control an assistive robotic arm.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;It recently received FDA approval to start the &lt;a href="https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/" target="_blank" rel="noopener"&gt;LINK Pivotal Study&lt;/a&gt;, to investigate independent robotic arm use with an implantable BCI. This allowed participants to handle everyday tasks on their own for the first time in years.&lt;/p&gt;
-&lt;p&gt;“This was the first Thanksgiving in nine years that I was able to feed myself, and my mom was able to sit down next to me and eat her own meal as opposed to feeding me… I already can’t imagine my life without the BCI and without this arm,” a Neuralinks study participant said of their experiences using the robot.&lt;/p&gt;
-&lt;p&gt;Now that users are able to experiment with the robotic arm on their own, Neuralink has access to large amounts of new data. This has allowed it to build, test, and deploy updates faster, it said. In recent months, Neuralink highlighted three key advancements:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Developing a compound calibration task to enable simultaneous control of multiple degrees of freedom (DoF) instead of one DoF at a time.&lt;/li&gt;
-&lt;li&gt;Incorporating nonlinear velocity mapping and low-speed independent-use data to reduce the incidence of stick-slip motion.&lt;/li&gt;
-&lt;li&gt;Applying continuous learning to filter and auto-classify independent-use data to further expand dynamic range.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;This latest milestone is an early step in Neuralink&amp;#8217;s longer-term goal to allow people with paralysis to regain the ability to move their bodies by using implants to bridge the damaged connections between upper and lower motor neurons.&lt;/p&gt;
-&lt;p&gt;Noland Arbaugh, the world’s first human Neuralink user, talked about his experiences with the technology during the 2026 &lt;a href="https://www.roboticssummit.com/" target="_blank" rel="noopener"&gt;Robotics Summit &amp;amp; Expo&lt;/a&gt;, an event that is produced by &lt;em&gt;The Robot Report&lt;/em&gt;. Arbaugh also gave a live demonstration of the BCI in action by playing a virtual game of chess against an audience member.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;figure id="attachment_597524" aria-describedby="caption-attachment-597524" style="width: 2560px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1.jpg"&gt;&lt;img decoding="async" class="size-full wp-image-597524" src="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1.jpg" alt="Arbaugh at the 2026 Robotics Summit &amp;amp; Expo. " width="2560" height="1707" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1.jpg 2560w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-300x200.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-1024x683.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-150x100.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-768x512.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-1536x1024.jpg 1536w, https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled-1-2048x1366.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /&gt;&lt;/a&gt;&lt;figcaption id="caption-attachment-597524" class="wp-caption-text"&gt;Noland Arbaugh, the world&amp;#8217;s first human Neuralink user, at 2026 Robotics Summit &amp;amp; Expo 2026.&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;h2&gt;Adding more degrees of freedom&lt;/h2&gt;
-&lt;p&gt;When Neuralink started its clinical trials, it didn’t immediately jump to having a person control a robot with seven degrees of freedom (DoF). It started small, with having participants control a computer cursor with the BCI.&lt;/p&gt;
-&lt;p&gt;The cursor only requires encoding two independent degrees of freedom to move across the horizontal and vertical axes of a computer screen. The team worked their way up to controlling a much more complex robotic arm. But the robotic arm itself is a step along the way to controlling a human arm and hand, which together include more than 27 DoF.&lt;/p&gt;
-&lt;p&gt;Every DoF makes the decoding problem harder. Each DoF must be teased apart from the others within the sam stream of neural activity. At times, these patterns overlap, and one action, like rotating the wrist, can leak into another, like closing the hand. This is called cross contamination, and it gets harder to avoid it with each additional DoF.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Typical interfaces for controlling robotic arms require users to move in one or two axes at a time. Users have to toggle between modes to move from translating the hand to rotating the wrist to opening or closing the gripper. But natural reaching doesn&amp;#8217;t work this way. During a reach-to-grasp movement, the hand moves toward the object, rotates, and opens to fit it, all at the same time.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The current hardware approved for the CONVOY study is a robotic arm with seven joints and a gripper. Participants control seven DoF at once, letting them complete everyday tasks without ever switching modes. Six degrees of freedom position and orient the hand in 3D space, while the seventh opens and closes the gripper.&lt;/p&gt;
-&lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="Assistive Robotic Arm | Neuralink" width="800" height="450" src="https://www.youtube.com/embed/z3Cy5cSATbw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;h2&gt;Building towards complex movements&lt;/h2&gt;
-&lt;p&gt;Neuralink’s model training pipeline consists of two key tasks: open-loop (OL) data collection and closed-loop (CL) calibration.&lt;/p&gt;
-&lt;p&gt;OL involves showing a participant a virtual hand executing different motions (e.g., translating in 3D space, grasping, rolling, pitching, yawing) and asking them to imagine moving their own hand in the same way. This pairs neural activity with intended movements to train an initial decoder.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Next, the participant takes control of the virtual hand, guiding it toward target poses in CL calibration. Seeing the hand respond in real time lets the participant make adjustments, generating more precise data that updates the model and sharpens control.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Neuralink initially designed OL and CL calibration around one movement at a time. After a brief calibration, participants could control each of the seven DoF individually, yet struggled to blend them into fluid, combined motion. In practice, everyday actions demand exactly that: bringing a fork to your mouth requires translating, rolling, and pitching all at once.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;To understand why, Neuralink compared neural activity from single-axis and compound calibration blocks in its foundation model’s latent space, projected onto its principal components. Activity during a compound movement was not simply the superposition of each movement performed alone; it formed a distinct representation of its own.&lt;/p&gt;
-&lt;p&gt;The motor cortex composes movements nonlinearly, so a decoder trained only on isolated axes encountered compound intent out of distribution. To give the decoder the data it was missing, Neuralink said it built more naturalistic compound movement calibration tasks.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;In compound calibration, the participant is asked to imagine performing simultaneous, multi-axis movements. For example, rotating the wrist while moving the arm forward to open a door. Neuralink designed new visual cues to guide participants through more complex trajectories.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;The combination of multi- and single-axis calibration has resulted in visibly more natural movement and reduced eating cycle times by over 40%.&lt;/p&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;h2&gt;What comes next for Neuralink?&lt;/h2&gt;
-&lt;p&gt;Neuralink says that seven DoF is only the starting point. Making robotic arms and hands feel like natural extensions of the body will take work across machine learning, robot hardware and software, neuroscience, and more.&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s next areas of exploration include:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;High DoF control: full decoding of hands, fingers, and arms (over 27 DoF on each side), improving dexterity, and expanding to other regions of the brain important for motor control.&lt;/li&gt;
-&lt;li&gt;Stimulation feedback for sensation and proprioception: feeding force, speed, position, and sensation from the robot back to the user, so users can feel the world around them.&lt;/li&gt;
-&lt;li&gt;Foundation modeling: single and multi-participant foundation models that include neural dynamics and leverage increasingly large control data sets.&lt;/li&gt;
-&lt;li&gt;Shared autonomy: mixing human-in-the-loop control with the growing availability of physical AI and autonomous robotic systems to most effectively give users independence.&lt;/li&gt;
-&lt;li&gt;Providing superhuman ability: giving users abilities beyond those of able-bodied humans.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"&gt;Inside Neuralink’s brain-controlled robot arm&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/feed/</ns4:commentRss>
-			<ns5:comments>2</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>A surgeon’s take on J&amp;J’s Monarch robot for kidney stones</title>
-		<link>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/</link>
-					<comments>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/#respond</comments>
-		
-		<dc:creator>Brianna Wessling</dc:creator>
-		<pubDate>Wed, 09 Dec 2026 15:40:38 +0000</pubDate>
-				<category>Artificial Intelligence</category>
-		<category>Design / Development</category>
-		<category>Healthcare</category>
-		<category>Markets / Industries</category>
-		<category>News</category>
-		<category>Robots / Platforms</category>
-		<category>Surgical / Interventional Systems</category>
-		<category>The Robot Report</category>
-		<category>Johnson &amp; Johnson</category>
-		<category>Johnson and Johnson</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590442</guid>
-
-					<description>&lt;p&gt;“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free."&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"&gt;A surgeon’s take on J&amp;#038;J’s Monarch robot for kidney stones&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597523" aria-describedby="caption-attachment-597523" style="width: 1540px" class="wp-caption aligncenter"&gt;&lt;a href="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1.jpg"&gt;&lt;img decoding="async" class="size-full wp-image-597523" src="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1.jpg" alt="Johnson &amp;amp; Johnson's Monarch Platform, featuring the surgeon console and three robotic arms. " width="1540" height="1000" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1.jpg 1540w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1-1024x665.jpg 1024w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1-768x499.jpg 768w, https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured-1-1536x997.jpg 1536w" sizes="(max-width: 1540px) 100vw, 1540px" /&gt;&lt;/a&gt;&lt;figcaption id="caption-attachment-597523" class="wp-caption-text"&gt;Johnson &amp;amp; Johnson said kidney stone surgery is Monarch&amp;#8217;s first application in urology, setting a foundation for applications across endourology. | Source: Johnson &amp;amp; Johnson&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;UCI Health last week completed the first commercial cases with Johnson &amp;amp; Johnson&amp;#8217;s Monarch Platform for Urology. The FDA cleared Monarch for urology in 2022.&lt;/p&gt;
-&lt;p&gt;Dr. Jaime Landman, chair of the Department of Urology and professor of urology &amp;amp; radiology, and Dr. Roshan Patel, vice chair and associate professor of clinical urology, performed the first procedures. Landman has worked on the Monarch platform for more than 10 years, dating back before &lt;a href="https://www.therobotreport.com/jj-acquires-auris-health-34b/"&gt;J&amp;amp;J acquired the technology along with Auris Health for $3.4 billion&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;“It was just unbelievably exciting,&amp;#8221; Landman told&amp;nbsp;&lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt; about the first procedure. &amp;#8220;The patient not only did well but was discharged very quickly and was stone free.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://www.jnjmedtech.com/en-US/products/robotics/monarch-platform/urology/" target="_blank" rel="noopener"&gt;Monarch Platform&lt;/a&gt; integrates robotic control with advanced instruments, electromagnetic guidance, and fluid management. The Monarch Platform has already been at work in lung bronchoscopy procedures since before &lt;a href="https://www.therobotreport.com/tag/johnson-johnson/" target="_blank" rel="noopener"&gt;J&amp;amp;J&lt;/a&gt; &lt;a href="https://www.therobotreport.com/jj-acquires-auris-health-34b/" target="_blank" rel="noopener"&gt;acquired&lt;/a&gt; it in 2019. It gained FDA approval to access the urinary tract in 2022.&lt;/p&gt;
-&lt;p&gt;UCI Health is the University of California, Irvine’s academic health system. It comprises six hospitals, a comprehensive cancer center in Orange County, and dozens of outpatient locations in Southern California.&amp;nbsp;&lt;/p&gt;
-&lt;h2&gt;Current kidney stone treatment is lacking, Landman said&lt;/h2&gt;
-&lt;p&gt;The number of Americans struggling with kidney stones is rising, and existing treatments aren&amp;#8217;t consistently effective at removing them.&lt;/p&gt;
-&lt;p&gt;“Back in the 60s and 70s, 3% of the American population had [kidney stones]. We changed our diet and our food supply, among other things, and now it&amp;#8217;s 10% of the American population,” Landman said. J&amp;amp;J estimates the risk of recurrence is 50% or greater within 10 years of the initial episode.&lt;/p&gt;
-&lt;p&gt;In the last 30 years, Landman has seen many advances in the field. Surgeons have transitioned from rigid endoscopes to flexible endoscopes that can navigate the urinary tract. Now, surgeons use lasers to break up stones. Despite this, there’s still a lot of room for improvement, and &lt;a href="https://www.therobotreport.com/category/robots-platforms/surgical-intervention/" target="_blank" rel="noopener"&gt;surgical robotics&lt;/a&gt; could help.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;The very best stone surgeons have 55% stone free rates,&amp;#8221; Landman said. &amp;#8220;So, if you have a kidney stone or someone in your family does, the last thing you want to hear is that you could flip a coin and see if we’re actually going to be successful in eliminating what you came to surgery for.”&lt;/p&gt;
-&lt;div align="center"&gt;
-&lt;p&gt;&lt;iframe title="The Next Era of Endourology Is Here: Introducing the MONARCH Platform for Urology | J&amp;amp;J MedTech" width="800" height="450" src="https://www.youtube.com/embed/vSfbfvT-VaA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;h2&gt;How Monarch helps surgeons access the kidney&lt;/h2&gt;
-&lt;p&gt;The FDA cleared Monarch for access to the urinary tract through the urethra, either alone or with access through the skin. In ureteroscopy, surgeons pass a small scope through the urethra and bladder to reach stones in the ureter or kidney. For larger kidney stones, surgeons often use percutaneous nephrolithotomy, a more technically demanding procedure that reaches the kidney through a small incision in the back, Landman said.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;You go through the patient’s back, punch a small needle through there, put a wire in, put either a balloon or dilators in, and then put a thick straw in the patient’s back. Then you use endoscopes to grind up that stone with either lasers or other technologies, and suck out the pieces or pull them out,” Landman said. “The problem is that simple task of getting that needle through somebody’s back into the kidney is not a simple task. It is incredibly difficult, and there are people who are masters of that. I am not. I use a very simple technique because I’m just not great at the very advanced techniques.”&lt;/p&gt;
-&lt;p&gt;Landman said Monarch makes it easier for him to place the needle.&lt;/p&gt;
-&lt;p&gt;“It’s just incredibly precise. If it’s more than a millimeter or two off now, I’m surprised,&amp;#8221; Landman said. &amp;#8220;Back in the day, if you got in and you were even close, you were happy.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;Landman highlighted the system’s electromagnetic navigation, which tracks the ureteroscope and a sensor-equipped needle to help guide the surgeon to a target inside the kidney.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;It’s able to take something that’s incredibly difficult and democratize it. It’s incredibly easy and more precise than any humans ever have been able to do before with the robot’s assistance,” Landman said. “The more subtle background things that this robot does beautifully is it has a bespoke fluid management system.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;With Monarch, the surgeon has control over how much irrigation fluid to use to help wash away blood and debris.&lt;/p&gt;
-&lt;h2&gt;A comfortable working environment&lt;/h2&gt;
-&lt;p&gt;Landman said Monarch makes the procedures easier for him to perform. With traditional endoscopes, a surgeon has to stand in an awkward position for long periods.&lt;/p&gt;
-&lt;p&gt;“A lot of surgeons have back and neck injuries because of the way we have to hold our scopes,&amp;#8221; Landman said. &amp;#8220;Now, you sit in a comfortable chair, and you’ve got your controller.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;This can translate to better focus for the surgeon. “The less cognitive load and stress load you have on your body, the more you can precisely concentrate on a very meticulous piece of surgery and do a better job,&amp;#8221; he said. &amp;#8220;Not only will that preserve the surgeon and their staff, but it will also, hopefully, provide better outcomes. Getting that stone-free rate from 55% closer to 100% is exactly what this robot’s about.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;Landman said systems like Monarch could make percutaneous access easier for new surgeons to learn. “I think the need to learn how to get percutaneous access will ultimately vaporize, because this is democratizing,&amp;#8221; he added. &amp;#8220;It allows anyone to do it really easily.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;&lt;hr /&gt;
-
-&lt;div style="text-align: center;"&gt;&lt;a href="https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"&gt;
-&lt;img decoding="async" class="aligncenter size-full wp-image-568305" src="https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg" alt="Submissions open now for TRR50" width="728" height="90" /&gt;&lt;/a&gt;&lt;b&gt;Submit your innovation now!&lt;/b&gt;&lt;/div&gt;
-
-&lt;hr /&gt;&lt;/p&gt;
-&lt;h2&gt;What comes next for Monarch?&lt;/h2&gt;
-&lt;p&gt;While the early results with Monarch have been promising, Landman said more data is needed to determine whether Monarch improves patient outcomes.&lt;/p&gt;
-&lt;p&gt;“Intuitively, I have a feeling this is going to help really improve outcomes. I’m going to be cautiously optimistic until we have some data,&amp;#8221; Landman said.&lt;/p&gt;
-&lt;p&gt;Landman sees a potential future application in &lt;a href="https://www.cancer.org/cancer/types/bladder-cancer/about/key-statistics.html" target="_blank" rel="noopener"&gt;upper tract urothelial carcinoma&lt;/a&gt;, a cancer that can arise in the lining of the ureter or the renal pelvis, the part of the kidney that collects urine.&lt;/p&gt;
-&lt;p&gt;“Bladder cancer disease, which is actually transitional cell carcinoma, doesn’t just exist in the bladder. It exists in that tube that goes up to the kidney and in the lining of the kidney. Those upper tract cancers are very difficult to manage because it’s pretty easy to get to the bladder. You can go through the urethra. This robot gets into the kidney and the ureter beautifully.”&lt;/p&gt;
-&lt;p&gt;Landman is working with Dr. Michael Daneshvar, a urologic oncologist at UCI Health, to explore the system’s potential for treating the disease. For selected patients, endoscopic ablation, which destroys tumor tissue in place, can be an option alongside surgery to remove affected tissue or organs. Landman is interested in whether the platform can help surgeons target tumors more precisely during ablation.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;In the end, the mechanism by which we ablate tissue is far less important than the precise nature of the targeting,&amp;#8221; Landman said. &amp;#8220;I think we will have lots of opportunities to use electromagnetic targeting systems like this with fiducials to maybe partially eliminate the need for extirpative surgeries, which are much more invasive.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"&gt;A surgeon’s take on J&amp;#038;J’s Monarch robot for kidney stones&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/feed/</ns4:commentRss>
-			<ns5:comments>0</ns5:comments>
-		
-		
-			</item>
-		<item>
-		<title>Why biomechanical accuracy matters more than photorealism in humanoid training</title>
-		<link>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/</link>
-					<comments>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/#respond</comments>
-		
-		<dc:creator>The Robot Report Staff</dc:creator>
-		<pubDate>Wed, 09 Dec 2026 00:01:30 +0000</pubDate>
-				<category>Agentic AI</category>
-		<category>Development Tools / SDKs / Libraries</category>
-		<category>Humanoids</category>
-		<category>News</category>
-		<category>The Robot Report</category>
-		<category>1HMX</category>
-		<guid isPermaLink="false">https://www.therobotreport.com/?p=590435</guid>
-
-					<description>&lt;p&gt;1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"&gt;Why biomechanical accuracy matters more than photorealism in humanoid training&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</description>
-										<ns3:encoded>&lt;p&gt;&lt;figure id="attachment_597515" aria-describedby="caption-attachment-597515" style="width: 770px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597515" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-1.jpg" alt="screenshot of the nexus command center." width="770" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-1.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-1-300x195.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-1-150x97.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured-1-768x499.jpg 768w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;figcaption id="caption-attachment-597515" class="wp-caption-text"&gt;Using X-ray view within the command center, an operator can view the underlying physics of the simulation, include forces and vectors. | Credit: 1HMX&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;1HMX introduced Nexus, a physics-rich embodiment engine. Nexus turns small batches of biomechanically accurate human demonstrations into large-scale, multimodal training datasets for humanoid robots.&lt;/p&gt;
-&lt;p&gt;Nexus is an agentic solution that combines development agents with an embodied-agent SDK. Development agents can use APIs and natural-language instructions to build or modify virtual environments, place and configure objects, and connect applications to the engine. Embodied agents can control a simulated human avatar and receive the same kinds of sensory inputs available in the platform. This includes visual and physics-related data.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;At 1HMX, our mission is to bridge the gap between humans and machines,&amp;#8221; said Joe Baddeley, the CEO of 1HMX. &amp;#8220;Nexus Engine closes that gap from both sides, letting humans step into lifelike digital bodies while distilling their experience into rich training data for the next generation of AI and robots.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;The goal is to use a relatively small amount of human demonstration in a realistic, physics-rich simulation, then have agents generate many varied synthetic demonstrations at scale. The synchronized NXR data can include visual views alongside body movement, contact, forces, and object states. Jake Rubin, the president of immersive technology at &lt;a href="https://www.therobotreport.com/tag/1hmx/" target="_blank" rel="noopener"&gt;1HMX&lt;/a&gt;, described this as a way to expand human demonstration data. It&amp;#8217;s not a complete substitute for real-world training or the need for models to retarget and generalize to different embodiments and settings.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;Nexus is designed to be an embodiment engine,&amp;#8221; Rubin told &lt;a href="https://www.therobotreport.com/" target="_blank" rel="noopener"&gt;&lt;em&gt;The Robot Report&lt;/em&gt;&lt;/a&gt;. &amp;#8220;So it&amp;#8217;s designed to combine all of the tools that you need for simulating the human body and putting humans or AI systems in that body.”&lt;/p&gt;
-&lt;p&gt;&lt;figure id="attachment_597507" aria-describedby="caption-attachment-597507" style="width: 770px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597507" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-1.jpg" alt="screen show the nexus editor window." width="770" height="419" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-1.jpg 770w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-1-300x163.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-1-150x82.jpg 150w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Editor_Window-1-768x418.jpg 768w" sizes="(max-width: 770px) 100vw, 770px" /&gt;&lt;figcaption id="caption-attachment-597507" class="wp-caption-text"&gt;The simulated environment is a photorealistic world in which every element is interactive, with realistic physics. | Credit: 1HMX&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;h2&gt;The key is accurate human representation&lt;/h2&gt;
-&lt;p&gt;Rubin continued, &amp;#8220;Nexus Engine is designed to provide one simulated human body and the infrastructure around it to simulate interactions with the environment that an AI agent can pilot for training or synthetic demonstration purposes. A robot can learn from, and a person can step into either for immersive experience or to generate training datasets.”&lt;/p&gt;
-&lt;p&gt;The tool enables the creation of physiologically accurate virtual human models. Nexus creates a digital human using a few simple body measurements and a custom anthropometric regression model. It estimates the person’s skeleton and body segments, joint locations and range of motion, and the force their muscle groups can apply. Rubin said the model is generally calibrated to the person’s body within about 5%.&lt;/p&gt;
-&lt;p&gt;&lt;figure id="attachment_597516" aria-describedby="caption-attachment-597516" style="width: 500px" class="wp-caption aligncenter"&gt;&lt;img decoding="async" class="size-full wp-image-597516" src="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-1.jpg" alt="1HMX Nexus avatar illustration." width="500" height="500" srcset="https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-1.jpg 500w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-1-300x300.jpg 300w, https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Avatar-1-150x150.jpg 150w" sizes="(max-width: 500px) 100vw, 500px" /&gt;&lt;figcaption id="caption-attachment-597516" class="wp-caption-text"&gt;Within Nexus, users create highly accurate avatars to enable accurate feedback on actions and operations within the virtual world. | Credit: 1HMX&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;The focus is on biomechanical accuracy, rather than photorealistic appearance. The avatar is intended to move and interact like the person’s actual body, which Rubin said helps produce more accurate input data. The system also exposes avatar generation through an SDK, so developers can create populations of differently sized or shaped digital humans.&lt;/p&gt;
-&lt;p&gt;Rubin continued, “We really think that we have a way here to kind of short-circuit this fundamental trade-off of: do you go collect really expensive, time-consuming, not very scalable human data bit by bit, or do you simulate scale? It doesn&amp;#8217;t have to be either or.”&lt;/p&gt;
-&lt;p&gt;When combined with haptic gloves and 1HMX&amp;#8217;s &lt;a href="https://www.therobotreport.com/1hmx-introduces-nexus-nx1-for-full-body-motion-capture-teleoperation/" target="_blank" rel="noopener"&gt;Virtuix Omni One station&lt;/a&gt;, a human operator can experience an immersive virtual environment with sensory feedback.&lt;/p&gt;
-&lt;p&gt;&amp;#8220;Experience is the best teacher, for people and for robots,&amp;#8221; said Joe Michaels, the senior global vice president at 1HMX. &amp;#8220;Nexus Engine lets our customers capture the skills of their best people, down to every motion and touch, and put that experience to work across their whole workforce, human and robotic.&amp;#8221;&lt;/p&gt;
-&lt;h2&gt;A new tool for humanoid robot developers&lt;/h2&gt;
-&lt;p&gt;Rubin presents Nexus as a way for &lt;a href="https://www.therobotreport.com/category/robots-platforms/humanoids/" target="_blank" rel="noopener"&gt;humanoid&lt;/a&gt; robot developers to capture human skills in simulation and turn a relatively small amount of human demonstration into much larger training datasets. The platform combines realistic human-body simulation with synchronized data, including vision, movement, contact forces, muscle activity, and object states. Developers can use that data to train or retarget robot policies, then use embodied agents to generate synthetic variations of tasks and environments at scale.&lt;/p&gt;
-&lt;p&gt;He describes it as one component of a broader training pipeline, not a complete solution to real-world generalization. Developers still need models that can transfer skills to a robot’s embodiment and handle situations beyond the demonstrations. Rubin’s value proposition is that Nexus can provide richer human demonstration data, in task-specific simulated environments, more efficiently than collecting all the data directly in the physical world.&lt;/p&gt;
-&lt;p&gt;“So once you have a critical mass of data from our system in these kitchen environments, you can use the embodied AI SDK and your model of choice to then generate as many variants as you want.&lt;em&gt;&amp;#8221; &lt;/em&gt;stated Rubin.&lt;/p&gt;
-&lt;p&gt;He believes Nexus lets developers deliver higher-quality, more multimodal data at much greater scale. Nexus Engine is running a &lt;a href="https://embodimentengine.com/" target="_blank" rel="noopener"&gt;private beta program&lt;/a&gt; now.&lt;/p&gt;
-&lt;p&gt;&lt;iframe title="Nexus Engine: First embodiment engine for AI, robotics, VR" width="800" height="450" src="https://www.youtube.com/embed/LqbILbA-IHI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"&gt;Why biomechanical accuracy matters more than photorealism in humanoid training&lt;/a&gt; appeared first on &lt;a href="https://www.therobotreport.com"&gt;The Robot Report&lt;/a&gt;.&lt;/p&gt;
-</ns3:encoded>
-					
-					<ns4:commentRss>https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/feed/</ns4:commentRss>
 			<ns5:comments>0</ns5:comments>
 		
 		
