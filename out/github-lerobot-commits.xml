@@ -4,7 +4,322 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-17T14:34:49Z</ns0:updated>
+  <ns0:updated>2026-12-18T15:24:17Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/822ae5f0ec819d363db869d706ef4aa5a307a252</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/822ae5f0ec819d363db869d706ef4aa5a307a252" />
+    <ns0:title>
+        feat(datasets): discover installed lerobot_dataset_* reader plugins a…
+    </ns0:title>
+    <ns0:updated>2026-12-18T15:24:17Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/658557?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>sarwarbhuiyan</ns0:name>
+      <ns0:uri>https://github.com/sarwarbhuiyan</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): discover installed lerobot_dataset_* reader plugins automatically (#4576)
+
+* feat(datasets): discover storage backends through entry points
+
+A storage format is currently reachable only if something in the running
+process has already called register_dataset_reader(). That works for the
+built-in formats, which storage.py registers itself, but not for a backend
+shipped as a separate package: the code that opens the dataset
+(lerobot-dataset-viz, lerobot-train, a user&amp;#39;s training script) has no reason
+to import it, so an installed third-party backend is simply never found.
+
+Let a package advertise its format instead:
+
+    [project.entry-points.&amp;quot;lerobot.dataset_readers&amp;quot;]
+    my_format = &amp;quot;my_package.my_reader&amp;quot;
+
+Entry points are scanned on first registry lookup, not at import, so the
+default format pays nothing. They are read for their names only -- the module
+is still imported lazily on first use -- so a backend&amp;#39;s optional dependencies
+stay optional. Registration goes through register_dataset_reader(), whose
+existing validation is what keeps built-ins safe: an entry point cannot claim
+&amp;quot;lerobot&amp;quot; or &amp;quot;lance&amp;quot;. A plugin that fails to register is skipped with a
+warning rather than breaking dataset loading for everything else.
+
+Adds seven tests, including one that puts a real .dist-info on sys.path so
+the importlib.metadata plumbing is covered rather than mocked, and documents
+the backend contract under &amp;quot;Bring your own storage backend&amp;quot;.
+
+* fix(datasets): fail on a contested storage format instead of picking one
+
+Review catch: two installed packages declaring the same entry point name
+both reached register_dataset_reader(), the second was rejected, and
+discovery swallowed the rejection as a warning. Whichever package
+entry_points() listed first therefore won -- and that order follows
+sys.path, so the same set of installed packages could read a dataset
+differently on different machines. A library warning nobody has configured
+logging for is effectively silent.
+
+Collect claims per format before touching the registry, so the outcome no
+longer depends on scan order at all. A format claimed by exactly one module
+registers as before; a format claimed by two different modules registers
+nothing and is recorded as contested.
+
+The conflict is warned about at discovery and raised when that format is
+actually opened, rather than at discovery itself: a conflict between two
+unrelated plugins must not stop a &amp;quot;lerobot&amp;quot; dataset from loading. The error
+names every claimant by distribution, version and module, so the user knows
+what to uninstall, and register_dataset_reader() now clears a conflict --
+on either side of discovery -- so the documented way out actually works.
+
+Three smaller robustness fixes fall out: a malformed entry point value is
+caught where .module is parsed rather than masked by the register call, two
+packages naming the same module is not a conflict, and localize_remote_root
+reports unresolved conflicts instead of letting them read as &amp;quot;no dataset
+found&amp;quot;.
+
+Adds eight tests, including two real .dist-info directories on sys.path so
+the message is built from genuine importlib.metadata rather than a fake.
+
+* fix(datasets): run plugin discovery once under a lock
+
+Discovery is triggered by first registry lookup, so two threads opening
+datasets at the same time can reach it together. The scan-once flag was set
+before the scan, which meant the second thread skipped discovery and went
+straight to the registry -- reading it while the first thread was still
+filling it in, and raising &amp;quot;Unknown storage_format&amp;quot; for a format that was
+about to be registered.
+
+Guard the scan with a lock and set the flag after it, in a finally: a thread
+arriving mid-scan now waits for the registry to be built, and a failing scan
+still is not retried on every subsequent lookup.
+
+The scan body moves to _scan_plugin_readers() so the locking stays readable.
+No behavior change for single-threaded callers.
+
+The new test starts eight threads on a barrier against a deliberately slow
+scan; it fails on the previous flag-before-scan version.
+
+* feat(datasets): discover storage backends through entry points
+
+A storage format is currently reachable only if something in the running
+process has already called register_dataset_reader(). That works for the
+built-in formats, which storage.py registers itself, but not for a backend
+shipped as a separate package: the code that opens the dataset
+(lerobot-dataset-viz, lerobot-train, a user&amp;#39;s training script) has no reason
+to import it, so an installed third-party backend is simply never found.
+
+Let a package advertise its format instead:
+
+    [project.entry-points.&amp;quot;lerobot.dataset_readers&amp;quot;]
+    my_format = &amp;quot;my_package.my_reader&amp;quot;
+
+Entry points are scanned on first registry lookup, not at import, so the
+default format pays nothing. They are read for their names only -- the module
+is still imported lazily on first use -- so a backend&amp;#39;s optional dependencies
+stay optional. Registration goes through register_dataset_reader(), whose
+existing validation is what keeps built-ins safe: an entry point cannot claim
+&amp;quot;lerobot&amp;quot; or &amp;quot;lance&amp;quot;. A plugin that fails to register is skipped with a
+warning rather than breaking dataset loading for everything else.
+
+Adds seven tests, including one that puts a real .dist-info on sys.path so
+the importlib.metadata plumbing is covered rather than mocked, and documents
+the backend contract under &amp;quot;Bring your own storage backend&amp;quot;.
+
+* fix(datasets): fail on a contested storage format instead of picking one
+
+Review catch: two installed packages declaring the same entry point name
+both reached register_dataset_reader(), the second was rejected, and
+discovery swallowed the rejection as a warning. Whichever package
+entry_points() listed first therefore won -- and that order follows
+sys.path, so the same set of installed packages could read a dataset
+differently on different machines. A library warning nobody has configured
+logging for is effectively silent.
+
+Collect claims per format before touching the registry, so the outcome no
+longer depends on scan order at all. A format claimed by exactly one module
+registers as before; a format claimed by two different modules registers
+nothing and is recorded as contested.
+
+The conflict is warned about at discovery and raised when that format is
+actually opened, rather than at discovery itself: a conflict between two
+unrelated plugins must not stop a &amp;quot;lerobot&amp;quot; dataset from loading. The error
+names every claimant by distribution, version and module, so the user knows
+what to uninstall, and register_dataset_reader() now clears a conflict --
+on either side of discovery -- so the documented way out actually works.
+
+Three smaller robustness fixes fall out: a malformed entry point value is
+caught where .module is parsed rather than masked by the register call, two
+packages naming the same module is not a conflict, and localize_remote_root
+reports unresolved conflicts instead of letting them read as &amp;quot;no dataset
+found&amp;quot;.
+
+Adds eight tests, including two real .dist-info directories on sys.path so
+the message is built from genuine importlib.metadata rather than a fake.
+
+* fix(datasets): run plugin discovery once under a lock
+
+Discovery is triggered by first registry lookup, so two threads opening
+datasets at the same time can reach it together. The scan-once flag was set
+before the scan, which meant the second thread skipped discovery and went
+straight to the registry -- reading it while the first thread was still
+filling it in, and raising &amp;quot;Unknown storage_format&amp;quot; for a format that was
+about to be registered.
+
+Guard the scan with a lock and set the flag after it, in a finally: a thread
+arriving mid-scan now waits for the registry to be built, and a failing scan
+still is not retried on every subsequent lookup.
+
+The scan body moves to _scan_plugin_readers() so the locking stays readable.
+No behavior change for single-threaded callers.
+
+The new test starts eight threads on a barrier against a deliberately slow
+scan; it fails on the previous flag-before-scan version.
+
+* test(datasets): preserve reader plugin contracts after rebase
+
+* no-mistakes(review): Isolate broken plugin probes and sanitize errors
+
+* no-mistakes(review): Restore fixed probe hints; contested is inconclusive
+
+* no-mistakes(review): Treat missing optional deps as not found again
+
+* feat(datasets): discover storage backends through entry points
+
+A storage format is currently reachable only if something in the running
+process has already called register_dataset_reader(). That works for the
+built-in formats, which storage.py registers itself, but not for a backend
+shipped as a separate package: the code that opens the dataset
+(lerobot-dataset-viz, lerobot-train, a user&amp;#39;s training script) has no reason
+to import it, so an installed third-party backend is simply never found.
+
+Let a package advertise its format instead:
+
+    [project.entry-points.&amp;quot;lerobot.dataset_readers&amp;quot;]
+    my_format = &amp;quot;my_package.my_reader&amp;quot;
+
+Entry points are scanned on first registry lookup, not at import, so the
+default format pays nothing. They are read for their names only -- the module
+is still imported lazily on first use -- so a backend&amp;#39;s optional dependencies
+stay optional. Registration goes through register_dataset_reader(), whose
+existing validation is what keeps built-ins safe: an entry point cannot claim
+&amp;quot;lerobot&amp;quot; or &amp;quot;lance&amp;quot;. A plugin that fails to register is skipped with a
+warning rather than breaking dataset loading for everything else.
+
+Adds seven tests, including one that puts a real .dist-info on sys.path so
+the importlib.metadata plumbing is covered rather than mocked, and documents
+the backend contract under &amp;quot;Bring your own storage backend&amp;quot;.
+
+* fix(datasets): fail on a contested storage format instead of picking one
+
+Review catch: two installed packages declaring the same entry point name
+both reached register_dataset_reader(), the second was rejected, and
+discovery swallowed the rejection as a warning. Whichever package
+entry_points() listed first therefore won -- and that order follows
+sys.path, so the same set of installed packages could read a dataset
+differently on different machines. A library warning nobody has configured
+logging for is effectively silent.
+
+Collect claims per format before touching the registry, so the outcome no
+longer depends on scan order at all. A format claimed by exactly one module
+registers as before; a format claimed by two different modules registers
+nothing and is recorded as contested.
+
+The conflict is warned about at discovery and raised when that format is
+actually opened, rather than at discovery itself: a conflict between two
+unrelated plugins must not stop a &amp;quot;lerobot&amp;quot; dataset from loading. The error
+names every claimant by distribution, version and module, so the user knows
+what to uninstall, and register_dataset_reader() now clears a conflict --
+on either side of discovery -- so the documented way out actually works.
+
+Three smaller robustness fixes fall out: a malformed entry point value is
+caught where .module is parsed rather than masked by the register call, two
+packages naming the same module is not a conflict, and localize_remote_root
+reports unresolved conflicts instead of letting them read as &amp;quot;no dataset
+found&amp;quot;.
+
+Adds eight tests, including two real .dist-info directories on sys.path so
+the message is built from genuine importlib.metadata rather than a fake.
+
+* fix(datasets): run plugin discovery once under a lock
+
+Discovery is triggered by first registry lookup, so two threads opening
+datasets at the same time can reach it together. The scan-once flag was set
+before the scan, which meant the second thread skipped discovery and went
+straight to the registry -- reading it while the first thread was still
+filling it in, and raising &amp;quot;Unknown storage_format&amp;quot; for a format that was
+about to be registered.
+
+Guard the scan with a lock and set the flag after it, in a finally: a thread
+arriving mid-scan now waits for the registry to be built, and a failing scan
+still is not retried on every subsequent lookup.
+
+The scan body moves to _scan_plugin_readers() so the locking stays readable.
+No behavior change for single-threaded callers.
+
+The new test starts eight threads on a barrier against a deliberately slow
+scan; it fails on the previous flag-before-scan version.
+
+* test(datasets): preserve reader plugin contracts after rebase
+
+* no-mistakes(review): Isolate broken plugin probes and sanitize errors
+
+* no-mistakes(review): Restore fixed probe hints; contested is inconclusive
+
+* no-mistakes(review): Treat missing optional deps as not found again
+
+* feat(datasets): discover reader plugins by package convention
+
+* fix: Resolve late dataset plugin claims and isolate CLI discovery
+
+* fix: Defer all plugin claims to lookup and always release discovery
+
+* fix: Resolve finished plugin claims before explicit registration
+
+* fix: Document claim resolution on explicit dataset reader registration
+
+* fix: Note private dataset plugin scanner import in datasets init
+
+* Simplify dataset plugin discovery and keep remote probe errors in scope
+
+* fix: Match documented plugin conflict error to actual message
+
+* Trim redundant dataset plugin tests and surface real backend errors
+
+- Log plugin import failures with logger.exception.
+- When no backend recognizes a remote root, re-raise the first error that is
+  not FileNotFoundError/ImportError, with the attempts added as a note, and
+  list attempts one per line.
+- Drop tests already covered elsewhere and fold the same-module case into the
+  conflict test; keep only the local entry of the installed-plugin test.
+
+* fix: Document how localize_root errors surface when no backend matches
+
+---------
+
+Co-authored-by: Caroline Pascal &amp;lt;caroline8.pascal@gmail.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/b663efeebf1255b4c34ff13345474d5dec1bf683</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b663efeebf1255b4c34ff13345474d5dec1bf683" />
+    <ns0:title>
+        feat(sim): add RoboWild in-tree integration (#5762)
+    </ns0:title>
+    <ns0:updated>2026-12-18T11:47:30Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Maximellerbach</ns0:name>
+      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(sim): add RoboWild in-tree integration (#5762)
+
+* feat(sim): add RoboWild in-tree integration
+
+* build(sim): drop the arm64 variant of the RoboWild image
+
+* refactor(sim): import RoboWild modules at the top where Kit allows it
+
+* fix(sim): per-task RoboWild control rate and per-simulator served setup timeout&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/2dbf5ef70c8e3c0faa3eac9b063176510dd9d8ac</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/2dbf5ef70c8e3c0faa3eac9b063176510dd9d8ac" />
@@ -522,42 +837,6 @@ Refill time on one H100 in a 15 Hz loop, median of 8 refills:
   praxis-1-so101  1.26 s sampled, 1.47 s from a plan before, 1.19 s after
 
 Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/a1be88c23c542b33c8f762318751948c675d4350</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/a1be88c23c542b33c8f762318751948c675d4350" />
-    <ns0:title>
-        docs(policies): add third-party policies page (#5688)
-    </ns0:title>
-    <ns0:updated>2026-12-10T11:26:12Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(policies): add third-party policies page (#5688)
-
-* docs(policies): add third-party policies page
-
-* docs(policies): add more third-party policy plugins&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/7317d6a0d3891c3d338e7287a504b279045e3846</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7317d6a0d3891c3d338e7287a504b279045e3846" />
-    <ns0:title>
-        feat(datasets): support subfolder in HF Storage Buckets and url_root …
-    </ns0:title>
-    <ns0:updated>2026-12-09T17:41:29Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/109958190?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>HaomingSong</ns0:name>
-      <ns0:uri>https://github.com/HaomingSong</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(datasets): support subfolder in HF Storage Buckets and url_root (#5585)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
