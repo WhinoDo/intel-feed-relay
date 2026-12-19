@@ -4,7 +4,23 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-18T15:24:17Z</ns0:updated>
+  <ns0:updated>2026-12-19T09:32:30Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/7b8becc3678ce997f3ed942d2f46db538642b266</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7b8becc3678ce997f3ed942d2f46db538642b266" />
+    <ns0:title>
+        fix(train): guard the destination of periodic reward checkpoints (#5603)
+    </ns0:title>
+    <ns0:updated>2026-12-19T09:32:30Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>zhangyue19921010</ns0:name>
+      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): guard the destination of periodic reward checkpoints (#5603)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/822ae5f0ec819d363db869d706ef4aa5a307a252</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/822ae5f0ec819d363db869d706ef4aa5a307a252" />
@@ -798,45 +814,6 @@ Signed-off-by: Albin Svensson &amp;lt;166741842+albsve2@users.noreply.github.com
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5685)
 
 Co-authored-by: github-actions[bot] &amp;lt;github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/2ad4c023d7d1cfeab543de4738fe1af1de2fedf1</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/2ad4c023d7d1cfeab543de4738fe1af1de2fedf1" />
-    <ns0:title>
-        fix(praxis): skip the last video step in the precomputed plan (#5684)
-    </ns0:title>
-    <ns0:updated>2026-12-10T15:19:47Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/11545281?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>hzhang86</ns0:name>
-      <ns0:uri>https://github.com/hzhang86</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(praxis): skip the last video step in the precomputed plan (#5684)
-
-The sampler skips of #5408 and the precompute of #5582 merged separately, and
-`plan_window_joint` kept decoding the video of every step. A refill from a
-plan therefore ran more of the video backbone than a refill that samples, and
-`precompute_context=true` made the refill slower.
-
-The plan now takes `skip_last_video` with the meaning it has in
-`sample_window_joint`: the last step runs without the video decoder, and its
-unguided pass runs only for action guidance. The policy passes the value it
-passes to the sampler (`not return_prediction`), and does not reuse a plan
-without a video when it has to return the prediction. The plan in the praxis
-repository has the same option.
-
-A plan then makes the trunk calls of the sampler, one for one, and the
-commands keep their bits. The new sampler test compares the calls, the video
-and the actions for each guidance case, with and without the skip.
-
-Refill time on one H100 in a 15 Hz loop, median of 8 refills:
-
-  praxis-1-droid  445 ms sampled, 575 ms from a plan before, 360 ms after
-  praxis-1-so101  1.26 s sampled, 1.47 s from a plan before, 1.19 s after
-
-Co-authored-by: hzhang86 &amp;lt;11545281+hzhang86@users.noreply.github.com&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
