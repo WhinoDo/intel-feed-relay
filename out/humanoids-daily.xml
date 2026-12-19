@@ -7,9 +7,29 @@
       <language>en-us</language>
       <managingEditor>contact@humanoidsdaily.com (Humanoids Daily Staff)</managingEditor>
       <webMaster>contact@humanoidsdaily.com (Humanoids Daily Staff)</webMaster>
-      <lastBuildDate>Sat, 19 Dec 2026 09:38:09 GMT</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 12:36:43 GMT</lastBuildDate>
       <ns0:link href="https://www.humanoidsdaily.com/feed.xml" rel="self" type="application/rss+xml" />
       
+  <item>
+    <guid isPermaLink="false">https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt</guid>
+    <title>Unitree Open-Sources RobotSkills, Letting Claude, GPT and DeepSeek Run Its Robots</title>
+    <link>https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt</link>
+    <description>Unitree's RobotSkills library gives coding agents such as Claude Code and Codex 13 written skills for its R1-D, R1-7a and G1-D robots, from chess to sandwich making, with no robot training data. The model looks and decides, while hand-written code moves the arms.</description>
+    <pubDate>Sat, 19 Dec 2026 12:36:43 GMT</pubDate>
+    <author>contact@humanoidsdaily.com (Humanoids Daily Staff)</author>
+    <category>ai-agents</category><category>Unitree Robotics</category><category>OpenAI</category><category>Software</category><category>open-source</category><category>Anthropic</category><category>China</category><category>DeepSeek</category><category>R1</category>
+  </item>
+
+  <item>
+    <guid isPermaLink="false">https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation</guid>
+    <title>NVIDIA's SuperSONIC Runs Stairs, Doors and Pickups on a Unitree G1 From One Policy</title>
+    <link>https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation</link>
+    <description>NVIDIA's GEAR lab trained one camera-driven policy for navigation, stair climbing, pick-and-place and doors on a Unitree G1, running onboard a Jetson Thor. GPT-6 Astra and Skydive can drive it as the planner.</description>
+    <pubDate>Sat, 19 Dec 2026 10:35:44 GMT</pubDate>
+    <author>contact@humanoidsdaily.com (Humanoids Daily Staff)</author>
+    <category>reinforcement-learning</category><category>Dr Jim Fan</category><category>NVIDIA</category><category>G1</category><category>ai-agents</category><category>Unitree Robotics</category><category>OpenAI</category><category>US</category><category>GR00T</category><category>Research</category><category>simulation</category>
+  </item>
+
   <item>
     <guid isPermaLink="false">https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward</guid>
     <title>EngineAI's T800 Lands Standing Triple Flips, Backwards and Forwards</title>
@@ -288,26 +308,6 @@
     <pubDate>Tue, 08 Dec 2026 15:44:00 GMT</pubDate>
     <author>contact@humanoidsdaily.com (Humanoids Daily Staff)</author>
     <category>logistics</category><category>tactile sensing</category><category>hands</category><category>manufacturing</category><category>China</category><category>embodied-ai</category>
-  </item>
-
-  <item>
-    <guid isPermaLink="false">https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus</guid>
-    <title>REK's Starbase Robot Fight Shows Which Humanoids Americans Can Actually Use</title>
-    <link>https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus</link>
-    <description>REK put EngineAI T800s in a cage fight for 7,000 SpaceX employees at Starbase. Optimus could not have been booked: no US-built legged humanoid is on open sale yet.</description>
-    <pubDate>Tue, 08 Dec 2026 10:38:05 GMT</pubDate>
-    <author>contact@humanoidsdaily.com (Humanoids Daily Staff)</author>
-    <category>Optimus</category><category>1X Technologies</category><category>Tesla</category><category>EngineAI</category><category>US</category><category>Figure</category><category>REK</category><category>Elon Musk</category><category>China</category><category>Agility Robotics</category><category>Entertainment</category>
-  </item>
-
-  <item>
-    <guid isPermaLink="false">https://www.humanoidsdaily.com/news/proception-pro-1-robot-shipping-price-interview</guid>
-    <title>Proception Starts Shipping Its $65,000 Pro-1 Robot, Aims to Bring the Price Below $20,000</title>
-    <link>https://www.humanoidsdaily.com/news/proception-pro-1-robot-shipping-price-interview</link>
-    <description>The former Tesla Optimus engineers behind Proception told Humanoids Daily how their two-armed research robot learns from a tactile glove, who is buying it, and what comes next after teleoperated launch demos.</description>
-    <pubDate>Mon, 07 Dec 2026 19:54:09 GMT</pubDate>
-    <author>contact@humanoidsdaily.com (Humanoids Daily Staff)</author>
-    <category>Interview</category><category>teleoperation</category><category>Humanoids Summit</category><category>Dexterity</category><category>tactile sensing</category><category>hands</category><category>proception</category><category>robotic hand</category>
   </item>
 
   </channel>
