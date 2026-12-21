@@ -4,7 +4,134 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-19T09:32:30Z</ns0:updated>
+  <ns0:updated>2026-12-21T16:39:23Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/e7a398e1a91c0ff465f0ed907ca80631b4caf18c</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e7a398e1a91c0ff465f0ed907ca80631b4caf18c" />
+    <ns0:title>
+        fix(datasets): recursively unpack nested FixedSizeList columns in Lan…
+    </ns0:title>
+    <ns0:updated>2026-12-21T16:39:23Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/5351546?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Xuanwo</ns0:name>
+      <ns0:uri>https://github.com/Xuanwo</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): recursively unpack nested FixedSizeList columns in LanceDatasetReader (#5442)
+
+* fix(datasets): recursively unpack nested FixedSizeList columns in LanceDatasetReader
+
+* test(datasets): trim redundant nested FixedSizeList test cases
+
+* test(datasets): update temporal pad key to pad.time.* after #5760&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/3d39d2b0f540f32d36604390076876849f64b4dc</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/3d39d2b0f540f32d36604390076876849f64b4dc" />
+    <ns0:title>
+        fix(datasets): decode Lance RGB video with PyAV when TorchCodec canno…
+    </ns0:title>
+    <ns0:updated>2026-12-21T16:39:02Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/5351546?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Xuanwo</ns0:name>
+      <ns0:uri>https://github.com/Xuanwo</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): decode Lance RGB video with PyAV when TorchCodec cannot load (#5440)
+
+* fix(datasets): decode Lance RGB video with PyAV when needed
+
+The Lance reader required TorchCodec for RGB video and ignored
+video_backend, so Lance video datasets could not be opened where
+TorchCodec has no wheel or cannot load FFmpeg&amp;#39;s shared libraries.
+
+Pick the RGB decoder from video_backend, defaulting through
+get_safe_default_video_backend so a TorchCodec that cannot load FFmpeg
+falls back to PyAV. The PyAV path decodes each sample from the existing
+sparse blob byte-range source, so remote roots still work and only the
+bytes a window needs are fetched. Frame selection, tolerance, dtype,
+layout and transforms stay identical to TorchCodec. An explicitly
+requested TorchCodec that cannot be imported fails at open, and decode
+errors from the selected backend are never retried with the other one.
+
+Tests compare RGB output against TorchCodec, including transforms,
+delta windows and uint8; force PyAV without TorchCodec; simulate both a
+missing install and missing FFmpeg libraries; decode an MP4 blob whose
+ranges are fetched on demand; and check that decode errors propagate.
+
+* test(datasets): keep importlib.metadata available in the PyAV fallback test
+
+Replacing import_utils.importlib with a bare namespace hid importlib.metadata
+from require_package(), so the fallback test only passed after another test
+had cached the lancedb availability check. Forward every attribute except the
+two lookups the test replaces, and run each case in isolation.
+
+* refactor(datasets): share video backend resolution and TorchCodec probing
+
+Move backend-name resolution (platform default, video_reader alias,
+unknown-name error) into video_utils.resolve_video_backend and reuse it
+in decode_video_frames and the Lance reader. The generic decoder keeps
+its behavior: an explicit torchcodec still fails at decode time with
+TorchCodec&amp;#39;s own error, not earlier.
+
+Factor TorchCodec&amp;#39;s FFmpeg probe into import_utils so
+get_safe_default_video_backend and the new is_torchcodec_available share
+the same check. The Lance reader uses it to fail at open when an
+explicitly requested TorchCodec cannot decode on the platform.
+
+Focus the tests as requested in review: drop the no-retry and direct
+sparse-source tests, exercise sparse blob reads through the reader with
+prefetch disabled, move unknown-backend coverage to the shared resolver,
+and use a require_torchcodec test wrapper.
+
+* docs(datasets): describe TorchCodec load failures in the Lance reader
+
+The reader now fails at open when TorchCodec cannot load FFmpeg, not only when it cannot be imported.
+
+* test(datasets): trim redundant Lance video decoding checks&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/fd04f491430475780f2eb202855520cd3ab4da9a</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/fd04f491430475780f2eb202855520cd3ab4da9a" />
+    <ns0:title>
+        fix(datasets): key remote Lance metadata cache by meta table version …
+    </ns0:title>
+    <ns0:updated>2026-12-21T15:20:14Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/5351546?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Xuanwo</ns0:name>
+      <ns0:uri>https://github.com/Xuanwo</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): key remote Lance metadata cache by meta table version (#5441)
+
+* fix(datasets): key remote Lance metadata cache by meta table version
+
+* test(datasets): drop redundant URI parametrization in remote meta cache test
+
+* refactor(datasets): address review feedback on Lance meta cache&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/f1b159e6a25318fce933166d3b8ec4615992299f</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/f1b159e6a25318fce933166d3b8ec4615992299f" />
+    <ns0:title>
+        perf(datasets): externalize Lance video locations from worker pickles…
+    </ns0:title>
+    <ns0:updated>2026-12-21T15:19:34Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/2283778?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>yanghua</ns0:name>
+      <ns0:uri>https://github.com/yanghua</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;perf(datasets): externalize Lance video locations from worker pickles (#5356)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/7b8becc3678ce997f3ed942d2f46db538642b266</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/7b8becc3678ce997f3ed942d2f46db538642b266" />
@@ -742,78 +869,6 @@ merge the four recording tests into one parametrized test.&lt;/pre&gt;
 ---------
 
 Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/aa0428e97b1cb2e31e4a5215d93f6972fab59cee</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/aa0428e97b1cb2e31e4a5215d93f6972fab59cee" />
-    <ns0:title>
-        Add lerobot-abb (ABB GoFa) to third-party robots (#5710)
-    </ns0:title>
-    <ns0:updated>2026-12-14T09:49:12Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/166741842?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>albsve2</ns0:name>
-      <ns0:uri>https://github.com/albsve2</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;Add lerobot-abb (ABB GoFa) to third-party robots (#5710)
-
-Signed-off-by: Albin Svensson &amp;lt;166741842+albsve2@users.noreply.github.com&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/09227cf4ec76287a2a3858645b532418b799cdf1</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/09227cf4ec76287a2a3858645b532418b799cdf1" />
-    <ns0:title>
-        chore(dependencies): bump hf_libero floor version (#5689)
-    </ns0:title>
-    <ns0:updated>2026-12-10T16:23:43Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): bump hf_libero floor version (#5689)
-
-* chore(dependecies): bump hf_libero floor version
-
-* chore: update uv.lock&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/d88a96edf6b07b5a2758ec167b83fa238305c692</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d88a96edf6b07b5a2758ec167b83fa238305c692" />
-    <ns0:title>
-        chore(dependencies): Bump lerobot to 0.7.2 (#5694)
-    </ns0:title>
-    <ns0:updated>2026-12-10T16:23:22Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): Bump lerobot to 0.7.2 (#5694)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/059f344f98de95cbe221819b7d62683f9a4a43c6</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/059f344f98de95cbe221819b7d62683f9a4a43c6" />
-    <ns0:title>
-        chore(dependencies): update uv.lock (#5685)
-    </ns0:title>
-    <ns0:updated>2026-12-10T15:20:33Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>imstevenpmwork</ns0:name>
-      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5685)
-
-Co-authored-by: github-actions[bot] &amp;lt;github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
