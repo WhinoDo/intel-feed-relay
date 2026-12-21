@@ -5,7 +5,7 @@
 	<ns0:link href="https://lexfridman.com/feed/podcast/" rel="self" type="application/rss+xml" />
 	<link>https://lexfridman.com/</link>
 	<description>Conversations that explore technology, history, philosophy, physics, mathematics, biology, chemistry, engineering, AI, robotics, programming, music, film, art, sports, psychology, neuroscience, geopolitics, business, economics, religion, astronomy, and the human condition with people from all walks of life.</description>
-	<lastBuildDate>Sun, 20 Dec 2026 21:24:25 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 22:41:25 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>hourly</ns1:updatePeriod>
 	<ns1:updateFrequency>1</ns1:updateFrequency>
@@ -33,6 +33,76 @@
 	<ns3:podping usesPodping="true" />
 	<ns3:guid>7eeae9d1-141e-5133-9e8f-6c1da695e40c</ns3:guid>
 	<ns4:subscribe feed="https://lexfridman.com/feed/podcast/" itunes="https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584" tunein="https://tunein.com/podcasts/Technology-Podcasts/Artificial-Intelligence-p1153019/" spotify="https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL" youtube="https://youtube.com/@lexfridman" />
+	<item>
+		<title>#507 – Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming</title>
+		<link>https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=boris-cherny-katelyn-lesse</link>
+		<pubDate>Sun, 20 Dec 2026 22:41:25 +0000</pubDate>
+		<guid isPermaLink="false">https://lexfridman.com/?p=7849</guid>
+		<comments>https://lexfridman.com/boris-cherny-katelyn-lesse/#respond</comments>
+		<ns5:commentRss>https://lexfridman.com/boris-cherny-katelyn-lesse/feed/</ns5:commentRss>
+		<ns6:comments>0</ns6:comments>
+		<category>Podcast</category>
+		<description>&lt;p&gt;Boris Cherny is the creator &amp;#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.&lt;br /&gt;
+Thank you for listening ❤ Check out our sponsors: &lt;a href="https://lexfridman.com/sponsors/ep507-sc"&gt;https://lexfridman.com/sponsors/ep507-sc&lt;/a&gt;&lt;br /&gt;
+See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Transcript:&lt;/b&gt;&lt;br /&gt;
+&lt;a href="https://lexfridman.com/boris-cherny-katelyn-lesse-transcript"&gt;https://lexfridman.com/boris-cherny-katelyn-lesse-transcript&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;CONTACT LEX:&lt;/b&gt;&lt;br /&gt;
+&lt;b&gt;Feedback&lt;/b&gt; &amp;#8211; give feedback to Lex: &lt;a href="https://lexfridman.com/survey"&gt;https://lexfridman.com/survey&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;AMA&lt;/b&gt; &amp;#8211; submit questions, videos or call-in: &lt;a href="https://lexfridman.com/ama"&gt;https://lexfridman.com/ama&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Hiring&lt;/b&gt; &amp;#8211; join our team: &lt;a href="https://lexfridman.com/hiring"&gt;https://lexfridman.com/hiring&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Other&lt;/b&gt; &amp;#8211; other ways to get in touch: &lt;a href="https://lexfridman.com/contact"&gt;https://lexfridman.com/contact&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;EPISODE LINKS:&lt;/b&gt;&lt;br /&gt;
+Boris&amp;#8217;s X: &lt;a href="https://x.com/bcherny"&gt;https://x.com/bcherny&lt;/a&gt;&lt;br /&gt;
+Katelyn&amp;#8217;s X: &lt;a href="https://x.com/katelyn_lesse"&gt;https://x.com/katelyn_lesse&lt;/a&gt;&lt;br /&gt;
+Boris&amp;#8217;s Website: &lt;a href="https://borischerny.com/"&gt;https://borischerny.com/&lt;/a&gt;&lt;br /&gt;
+Katelyn&amp;#8217;s Website: &lt;a href="https://katelynlesse.com"&gt;https://katelynlesse.com&lt;/a&gt;&lt;br /&gt;
+Claude: &lt;a href="https://claude.ai"&gt;https://claude.ai&lt;/a&gt;&lt;br /&gt;
+Claude Code: &lt;a href="https://claude.com/product/claude-code"&gt;https://claude.com/product/claude-code&lt;/a&gt;&lt;br /&gt;
+Anthropic: &lt;a href="https://anthropic.com"&gt;https://anthropic.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;SPONSORS:&lt;/b&gt;&lt;br /&gt;
+To support this podcast, check out our sponsors &amp;#38; get discounts:&lt;br /&gt;
+&lt;b&gt;Crosby:&lt;/b&gt; AI law firm for commercial contracts.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/crosby-ep507-sc"&gt;https://crosby.ai/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Shop:&lt;/b&gt; Turns any AI agent into your personal shopper.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/shop-ep507-sc"&gt;https://shop.md/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;LMNT:&lt;/b&gt; Zero-sugar electrolyte drink mix.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/lmnt-ep507-sc"&gt;https://drinklmnt.com/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;NetSuite:&lt;/b&gt; Business management software.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/netsuite-ep507-sc"&gt;https://netsuite.ai/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Plaud:&lt;/b&gt; AI-powered note-taking devices and software.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/plaud-ep507-sc"&gt;https://plaud.ai/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Higgsfield AI:&lt;/b&gt; AI-based video generation, filmmaking, and creative studio.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/higgsfield-ep507-sc"&gt;https://higgsfield.ai&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Perplexity:&lt;/b&gt; AI-powered answer engine.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/perplexity-ep507-sc"&gt;https://perplexity.ai/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;OUTLINE:&lt;/b&gt;&lt;br /&gt;
+(00:00) &amp;#8211; Introduction&lt;br /&gt;
+(03:04) &amp;#8211; Sponsors, Comments, and Reflections&lt;br /&gt;
+(09:50) &amp;#8211; Engineering behind Claude &amp;#38; Claude Code&lt;br /&gt;
+(11:19) &amp;#8211; Claude writes 100% of Claude Code&lt;br /&gt;
+(25:00) &amp;#8211; Strategies of working with Claude&lt;br /&gt;
+(35:46) &amp;#8211; 10x to 100x programming productivity gains&lt;br /&gt;
+(1:01:24) &amp;#8211; Multi-agent AI systems&lt;br /&gt;
+(1:14:03) &amp;#8211; The Bitter Lesson&lt;br /&gt;
+(1:26:00) &amp;#8211; Hiring engineers and advice for young people&lt;br /&gt;
+(1:31:57) &amp;#8211; Claude vs competition&lt;br /&gt;
+(1:49:45) &amp;#8211; AI swarms&lt;br /&gt;
+(1:59:22) &amp;#8211; AI effect on jobs and meaning&lt;br /&gt;
+(2:09:40) &amp;#8211; Harness engineering&lt;br /&gt;
+(2:29:39) &amp;#8211; Nature of intelligence&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;PODCAST LINKS:&lt;/b&gt;&lt;br /&gt;
+&amp;#8211; Podcast Website: &lt;a href="https://lexfridman.com/podcast"&gt;https://lexfridman.com/podcast&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Apple Podcasts: &lt;a href="https://apple.co/2lwqZIr"&gt;https://apple.co/2lwqZIr&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Spotify: &lt;a href="https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL"&gt;https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; RSS: &lt;a href="https://lexfridman.com/feed/podcast/"&gt;https://lexfridman.com/feed/podcast/&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Podcast Playlist: &lt;a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4"&gt;https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Clips Channel: &lt;a href="https://www.youtube.com/lexclips"&gt;https://www.youtube.com/lexclips&lt;/a&gt;&lt;/p&gt;</description>
+		<enclosure url="https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3" length="115784705" type="audio/mpeg" />
+		<ns2:episodeType>full</ns2:episodeType>
+		<ns2:duration>2:40:26</ns2:duration>
+		<ns4:pid>156372203</ns4:pid>
+	</item>
 	<item>
 		<title>#506 – Threat of Superintelligent AI and the Future of Human Civilization</title>
 		<link>https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=daniel-kokotajlo</link>
@@ -2028,73 +2098,6 @@ Go to &lt;a href="https://lexfridman.com/s/ag1-ep478-sc"&gt;https://drinkag1.com
 		<ns2:episodeType>full</ns2:episodeType>
 		<ns2:duration>10:35:13</ns2:duration>
 		<ns4:pid>147986052</ns4:pid>
-	</item>
-	<item>
-		<title>#477 – Keyu Jin: China’s Economy, Tariffs, Trade, Trump, Communism &amp; Capitalism</title>
-		<link>https://lexfridman.com/keyu-jin/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=keyu-jin</link>
-		<pubDate>Wed, 13 Aug 2025 21:29:29 +0000</pubDate>
-		<guid isPermaLink="false">https://lexfridman.com/?p=6278</guid>
-		<comments>https://lexfridman.com/keyu-jin/#respond</comments>
-		<ns5:commentRss>https://lexfridman.com/keyu-jin/feed/</ns5:commentRss>
-		<ns6:comments>0</ns6:comments>
-		<category>Podcast</category>
-		<description>&lt;p&gt;Keyu Jin is an economist specializing in China&amp;#8217;s economy, international macroeconomics, global trade imbalances, and financial policy. She is the author of The New China Playbook: Beyond Socialism and Capitalism.&lt;br /&gt;
-Thank you for listening ❤ Check out our sponsors: &lt;a href="https://lexfridman.com/sponsors/ep477-sc"&gt;https://lexfridman.com/sponsors/ep477-sc&lt;/a&gt;&lt;br /&gt;
-See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Transcript:&lt;/b&gt;&lt;br /&gt;
-&lt;a href="https://lexfridman.com/keyu-jin-transcript"&gt;https://lexfridman.com/keyu-jin-transcript&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;CONTACT LEX:&lt;/b&gt;&lt;br /&gt;
-&lt;b&gt;Feedback&lt;/b&gt; &amp;#8211; give feedback to Lex: &lt;a href="https://lexfridman.com/survey"&gt;https://lexfridman.com/survey&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;AMA&lt;/b&gt; &amp;#8211; submit questions, videos or call-in: &lt;a href="https://lexfridman.com/ama"&gt;https://lexfridman.com/ama&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Hiring&lt;/b&gt; &amp;#8211; join our team: &lt;a href="https://lexfridman.com/hiring"&gt;https://lexfridman.com/hiring&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Other&lt;/b&gt; &amp;#8211; other ways to get in touch: &lt;a href="https://lexfridman.com/contact"&gt;https://lexfridman.com/contact&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;EPISODE LINKS:&lt;/b&gt;&lt;br /&gt;
-Keyu&amp;#8217;s X: &lt;a href="https://x.com/KeyuJin"&gt;https://x.com/KeyuJin&lt;/a&gt;&lt;br /&gt;
-Keyu&amp;#8217;s Website: &lt;a href="https://keyujin.com/"&gt;https://keyujin.com/&lt;/a&gt;&lt;br /&gt;
-The New China Playbook (Book): &lt;a href="https://amzn.to/4lpgmyK"&gt;https://amzn.to/4lpgmyK&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;SPONSORS:&lt;/b&gt;&lt;br /&gt;
-To support this podcast, check out our sponsors &amp;#38; get discounts:&lt;br /&gt;
-&lt;b&gt;Allio Capital&lt;/b&gt;&lt;br /&gt;
-&lt;b&gt;UPLIFT Desk:&lt;/b&gt; Standing desks and office ergonomics.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/uplift_desk-ep477-sc"&gt;https://upliftdesk.com/lex&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Hampton:&lt;/b&gt; Community for high-growth founders and CEOs.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/hampton-ep477-sc"&gt;https://joinhampton.com/lex&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Lindy:&lt;/b&gt; No-code AI agent builder.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/lindy-ep477-sc"&gt;https://go.lindy.ai/lex&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;LMNT:&lt;/b&gt; Zero-sugar electrolyte drink mix.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/lmnt-ep477-sc"&gt;https://drinkLMNT.com/lex&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;OUTLINE:&lt;/b&gt;&lt;br /&gt;
-(00:00) &amp;#8211; Introduction&lt;br /&gt;
-(00:35) &amp;#8211; Sponsors, Comments, and Reflections&lt;br /&gt;
-(08:26) &amp;#8211; Misconceptions about China&lt;br /&gt;
-(12:57) &amp;#8211; Education in China&lt;br /&gt;
-(22:14) &amp;#8211; Economic reforms of Deng Xiaoping&lt;br /&gt;
-(27:33) &amp;#8211; Mayor economy and GDP growth race&lt;br /&gt;
-(41:20) &amp;#8211; Growing up in China&lt;br /&gt;
-(46:58) &amp;#8211; First time in the US&lt;br /&gt;
-(51:12) &amp;#8211; China&amp;#8217;s government vs business sector&lt;br /&gt;
-(54:46) &amp;#8211; Communism and capitalism&lt;br /&gt;
-(58:25) &amp;#8211; Jack Ma&lt;br /&gt;
-(1:04:37) &amp;#8211; China&amp;#8217;s view on innovation and copying ideas&lt;br /&gt;
-(1:11:15) &amp;#8211; DeepSeek moment&lt;br /&gt;
-(1:15:09) &amp;#8211; CHIPS Act&lt;br /&gt;
-(1:16:56) &amp;#8211; Tariffs and Trade&lt;br /&gt;
-(1:29:21) &amp;#8211; Immigration&lt;br /&gt;
-(1:34:08) &amp;#8211; Taiwan&lt;br /&gt;
-(1:39:54) &amp;#8211; One-child policy&lt;br /&gt;
-(1:47:51) &amp;#8211; China&amp;#8217;s economy collapse predictions&lt;br /&gt;
-(1:52:34) &amp;#8211; Advice for visiting China&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;PODCAST LINKS:&lt;/b&gt;&lt;br /&gt;
-&amp;#8211; Podcast Website: &lt;a href="https://lexfridman.com/podcast"&gt;https://lexfridman.com/podcast&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Apple Podcasts: &lt;a href="https://apple.co/2lwqZIr"&gt;https://apple.co/2lwqZIr&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Spotify: &lt;a href="https://open.spotify.com/episode/0khsY9d1AMeS7OltkoaCo6"&gt;https://open.spotify.com/episode/0khsY9d1AMeS7OltkoaCo6&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; RSS: &lt;a href="https://lexfridman.com/feed/podcast/"&gt;https://lexfridman.com/feed/podcast/&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Podcast Playlist: &lt;a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4"&gt;https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Clips Channel: &lt;a href="https://www.youtube.com/lexclips"&gt;https://www.youtube.com/lexclips&lt;/a&gt;&lt;/p&gt;</description>
-		<enclosure url="https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_keyu_jin.mp3" length="84441546" type="audio/mpeg" />
-		<ns2:episodeType>full</ns2:episodeType>
-		<ns2:duration>1:57:17</ns2:duration>
-		<ns4:pid>147755252</ns4:pid>
 	</item>
 	</channel>
 </rss>
