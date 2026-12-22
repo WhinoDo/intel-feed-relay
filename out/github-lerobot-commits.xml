@@ -4,7 +4,54 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-21T16:39:23Z</ns0:updated>
+  <ns0:updated>2026-12-22T12:40:59Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd" />
+    <ns0:title>
+        fix(eval): write the videos when the control rate is a float (#5786)
+    </ns0:title>
+    <ns0:updated>2026-12-22T12:40:59Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/281464522?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>clavis-systems</ns0:name>
+      <ns0:uri>https://github.com/clavis-systems</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(eval): write the videos when the control rate is a float (#5786)
+
+Co-authored-by: Emanuele Rizzan &amp;lt;281464522+clavis-systems@users.noreply.github.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/8ee7fb2e1db4b8ce519eae62963a524fd7e0a3c0</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8ee7fb2e1db4b8ce519eae62963a524fd7e0a3c0" />
+    <ns0:title>
+        fix(praxis): fall back when flex-attention inductor option is unavail…
+    </ns0:title>
+    <ns0:updated>2026-12-22T11:59:15Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/281177697?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>bobwei192-star</ns0:name>
+      <ns0:uri>https://github.com/bobwei192-star</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(praxis): fall back when flex-attention inductor option is unavailable (torch &amp;lt; 2.9) (#5793)
+
+`praxis_core/layers.py` compiles flex_attention at module import time with
+`options={&amp;quot;test_configs.force_filter_reduction_configs&amp;quot;: True}`. This inductor
+option only exists in torch &amp;gt;= 2.9, while package metadata declares
+`torch&amp;gt;=2.7`. On torch 2.8, `import lerobot.policies.praxis` (via the eager
+import in `lerobot/policies/__init__.py`) raises:
+
+    RuntimeError: Unexpected optimization option test_configs.force_filter_reduction_configs
+
+This wraps the dynamic compile in try/except and falls back to
+`torch.compile(flex_attention, dynamic=True)` when the option is not supported,
+restoring torch 2.7/2.8 compatibility while keeping the fixed reduction config
+on newer torch.&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/e7a398e1a91c0ff465f0ed907ca80631b4caf18c</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e7a398e1a91c0ff465f0ed907ca80631b4caf18c" />
@@ -806,69 +853,6 @@ last batch is capped), so they were left as empty, unloadable dataset
 directories. Create only min(num_envs, n_episodes) datasets.
 
 Fixes #5735&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/8912ef53d00283fb39fcceeeda51c014ad547f6a</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/8912ef53d00283fb39fcceeeda51c014ad547f6a" />
-    <ns0:title>
-        fix(eval): persist recording datasets across sequential batches in ev…
-    </ns0:title>
-    <ns0:updated>2026-12-14T18:24:54Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/78837732?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>pgeedh</ns0:name>
-      <ns0:uri>https://github.com/pgeedh</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(eval): persist recording datasets across sequential batches in eval_policy (#4538)
-
-* fix(eval): persist recording datasets across sequential batches in eval_policy
-
-Create the recording datasets once in eval_policy and pass them to each
-rollout, so sequential batches append to the same per-env dataset instead
-of failing with FileExistsError (#4530). Rebased on main, using main&amp;#39;s
-episode_ends as the episode boundary. Tests pass the dict pipeline as
-env_postprocessor.
-
-* fix(eval): address review feedback on recording across batches
-
-Record only the episodes requested on a partial last batch, push to the Hub
-only after the eval loop succeeds (finalize stays in finally), drop the
-redundant clear_episode_buffer calls, restore policy.train placement, and
-merge the four recording tests into one parametrized test.&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/d17a5dfc41676a18456321ee16e528816536b2d0</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d17a5dfc41676a18456321ee16e528816536b2d0" />
-    <ns0:title>
-        feat(processors): add get_step / get_steps / has_step to DataProcesso…
-    </ns0:title>
-    <ns0:updated>2026-12-14T17:07:44Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/38923282?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Maximellerbach</ns0:name>
-      <ns0:uri>https://github.com/Maximellerbach</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(processors): add get_step / get_steps / has_step to DataProcessorPipeline (#4765)
-
-* feat(processors): add get_step method + migration
-
-* refactor(processors): migrate remaining step lookups to get_step/get_steps
-
-* test(processors): use real pipelines in language processor factory test
-
-* refactor(processors): migrate the inference, planner, FastWAM and LongWAM step lookups to get_step
-
-* feat(processors): add DataProcessorPipeline.index and type steps as a list
-
-* refactor(processors): migrate the record keyboard lookup and the consent test to get_steps
-
----------
-
-Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
