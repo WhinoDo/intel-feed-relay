@@ -4,7 +4,25 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-22T12:40:59Z</ns0:updated>
+  <ns0:updated>2026-12-24T11:44:15Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/9f4476652dc4371618fcbe1607620e2e3b9e46a2</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/9f4476652dc4371618fcbe1607620e2e3b9e46a2" />
+    <ns0:title>
+        fix(train): require the training config in a selected local directory…
+    </ns0:title>
+    <ns0:updated>2026-12-24T11:44:15Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>zhangyue19921010</ns0:name>
+      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(train): require the training config in a selected local directory (#5605)
+
+Co-authored-by: Haoming Song &amp;lt;haomingsong24@gmail.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd" />
@@ -830,29 +848,6 @@ entry should say both sensors and both drivers.&lt;/pre&gt;
     </ns0:author>
     <ns0:content type="html">
       &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(tests): give zenoh query deadline test headroom for CI jitter (#5739)&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/e73a5481ac7ce4f76003420b225ca33ae963f3f4</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/e73a5481ac7ce4f76003420b225ca33ae963f3f4" />
-    <ns0:title>
-        fix(eval): don't create empty recording datasets for envs that record…
-    </ns0:title>
-    <ns0:updated>2026-12-15T10:31:53Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/78837732?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>pgeedh</ns0:name>
-      <ns0:uri>https://github.com/pgeedh</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(eval): don&amp;#39;t create empty recording datasets for envs that record no episode (#5736)
-
-When n_episodes is smaller than the batch size, eval_policy still created a
-recording dataset for every env. The extra envs never record an episode (the
-last batch is capped), so they were left as empty, unloadable dataset
-directories. Create only min(num_envs, n_episodes) datasets.
-
-Fixes #5735&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
