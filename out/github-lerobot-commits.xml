@@ -4,7 +4,85 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-24T11:44:15Z</ns0:updated>
+  <ns0:updated>2026-12-28T10:03:32Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/28f77e99b34ad1fd28c52a09a82aedcf83f4f430</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/28f77e99b34ad1fd28c52a09a82aedcf83f4f430" />
+    <ns0:title>
+        fix(datasets): flatten grouped action names in relative action stats …
+    </ns0:title>
+    <ns0:updated>2026-12-28T10:03:32Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>zhangyue19921010</ns0:name>
+      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): flatten grouped action names in relative action stats (#5814)
+
+* fix(datasets): flatten grouped action names in relative action stats
+
+## Summary / Motivation
+
+`recompute_stats` with `relative_action=true` raises `KeyError: slice(None, 14, None)` on datasets that group their action names, such as `{&amp;quot;motors&amp;quot;: [&amp;quot;left_waist&amp;quot;, ...]}`. The default `relative_exclude_joints` is enough to trigger it, so the documented command fails on `lerobot/aloha_sim_insertion_human`.
+
+## Related issues
+
+Related: #4587 fixed the same metadata in `make_policy`. #5469 also covers this call as part of a wider refactor of every `names` reader.
+
+## What changed
+
+Move the flattening rule of `make_policy` to `flatten_feature_names` and use it for the relative action stats too, so that training and offline stats exclude the same joints. Flat names, name-to-index mappings and missing names keep their behavior in `make_policy`.
+
+## How was this tested
+
+A CPU regression computes relative stats with grouped names and an excluded gripper. It raises the `KeyError` on the baseline and returns the expected means with the patch. The existing `make_policy` name tests and relative action tests pass. The CLI on `lerobot/aloha_sim_insertion_human` now completes and keeps the 2 grippers out of 14 dimensions absolute.
+
+## Checklist
+
+- [ ] Linting/formatting run (`pre-commit run -a`)
+- [ ] All tests pass locally (`pytest`)
+- [ ] Documentation updated
+- [ ] CI is green
+- [ ] Community Review: I have reviewed another contributor&amp;#39;s open PR.
+
+* fix(vla_jepa): keep the action names flattened by make_policy
+
+`set_dataset_feature_metadata` overwrote `action_feature_names` with the raw
+dataset names, so grouped names became `[&amp;quot;motors&amp;quot;]`. The excluded gripper was
+then relative in training but absolute in the relative action stats, and
+`resolved_gripper_dim` fell back to `gripper_dim`. `make_policy` already sets
+the flattened names, so drop the override.
+
+---------
+
+Co-authored-by: Haoming Song &amp;lt;haomingsong24@gmail.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/6e88a0a571678668b51a9dacc2d7446482c18b17</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6e88a0a571678668b51a9dacc2d7446482c18b17" />
+    <ns0:title>
+        fix(processor): preserve dataset_index in batch_to_transition (#5834)
+    </ns0:title>
+    <ns0:updated>2026-12-28T09:32:43Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/69956021?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>zhangyue19921010</ns0:name>
+      <ns0:uri>https://github.com/zhangyue19921010</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(processor): preserve dataset_index in batch_to_transition (#5834)
+
+Normalized values only have a meaning relative to the statistics of the
+dataset they came from. batch_to_transition dropped dataset_index, so
+processor steps could not tell which dataset a row of a mixed batch
+belongs to. Keep it in complementary data, as already done for
+episode_index and frame_index.
+
+Co-authored-by: Haoming Song &amp;lt;haomingsong24@gmail.com&amp;gt;&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/9f4476652dc4371618fcbe1607620e2e3b9e46a2</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/9f4476652dc4371618fcbe1607620e2e3b9e46a2" />
@@ -796,58 +874,6 @@ so the controller keeps its last valid target.
 ---------
 
 Co-authored-by: Ethan &amp;lt;dev@makermods.ai&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/00cd5bd68967ee0edc2abe6329c0c81eee067909</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/00cd5bd68967ee0edc2abe6329c0c81eee067909" />
-    <ns0:title>
-        docs(sensors): add lerobot_camera_kinect to third-party depth cameras…
-    </ns0:title>
-    <ns0:updated>2026-12-15T11:05:52Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/324140377?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>Sophia-Thickums</ns0:name>
-      <ns0:uri>https://github.com/Sophia-Thickums</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;docs(sensors): add lerobot_camera_kinect to third-party depth cameras (#5489)
-
-* docs(sensors): add lerobot_camera_kinect to third-party depth cameras
-
-The depth camera list runs through Berxel, ZED and OAK - all vendor SDKs, all
-costing multiples of a second-hand Kinect. There is no consumer depth sensor in
-it.
-
-lerobot_camera_kinect wraps the Microsoft Kinect v1 (Xbox 360) through
-libfreenect on open drivers: metric depth as (H,W,1) uint16 millimetres and RGB
-at 640x480, no vendor SDK and no CUDA, registered as the &amp;#39;kinect&amp;#39; camera type
-through the lerobot_camera_* package convention.
-
-It gives the same channel contract the RealSense plugin does - read(),
-read_depth(), read_latest(), read_latest_depth() - which is what the recording
-loop already expects.
-
-* docs(sensors): the Kinect plugin covers the v2 now, not just the v1
-
-The plugin gained Kinect v2 support (OpenNI2 through ctypes, no bindings to build), so the
-entry should say both sensors and both drivers.&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/b0b47b5d032285d09413f8b56dc8c1b9701c0d21</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/b0b47b5d032285d09413f8b56dc8c1b9701c0d21" />
-    <ns0:title>
-        fix(tests): give zenoh query deadline test headroom for CI jitter (#5…
-    </ns0:title>
-    <ns0:updated>2026-12-15T10:48:05Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/138571049?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>pkooij</ns0:name>
-      <ns0:uri>https://github.com/pkooij</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(tests): give zenoh query deadline test headroom for CI jitter (#5739)&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
