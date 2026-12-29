@@ -4,7 +4,49 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-28T10:03:32Z</ns0:updated>
+  <ns0:updated>2026-12-28T19:45:18Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/d7645932e3f6d4f21787c1a3ae95d8bf98ac362e</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d7645932e3f6d4f21787c1a3ae95d8bf98ac362e" />
+    <ns0:title>
+        fix(datasets): explain exhausted Hub rate limits for Lance reads (#5439)
+    </ns0:title>
+    <ns0:updated>2026-12-28T19:45:18Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/5351546?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>Xuanwo</ns0:name>
+      <ns0:uri>https://github.com/Xuanwo</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(datasets): explain exhausted Hub rate limits for Lance reads (#5439)
+
+* fix(datasets): surface Hub rate limits from Lance reads
+
+Lance maps HF object-store HTTP 429s to a bare OSError whose released OpenDAL text is &amp;quot;RateLimited (temporary)&amp;quot;. Metadata localization treated that as a missing meta table and fell through to &amp;quot;No dataset found&amp;quot;, while reader opens and batch reads exposed the raw error without naming the dataset or how to authenticate.
+
+Translate that marker at the Lance metadata, open, and read boundaries into HubRateLimitError, preserving the original exception as __cause__. Bare 429s and other OSErrors pass through unchanged, and the error survives DataLoader pickling.
+
+* fix(datasets): match exhausted Hub rate limits from Lance
+
+Lance&amp;#39;s RetryLayer marks an exhausted HF rate limit as &amp;quot;RateLimited (persistent)&amp;quot; instead of &amp;quot;(temporary)&amp;quot;. Match the RateLimited kind regardless of that suffix, keeping the HF URI gate so non-Hub rate limits keep their original error.
+
+Add temporary/persistent metadata coverage, a non-Hub S3 case, and a pickle round-trip for the dataset fields carried by HubRateLimitError.
+
+* refactor(datasets): share Hub rate-limit error handling
+
+Move HubRateLimitError and the HF rate-limit translation context manager to lerobot/utils/errors.py so streaming and other readers can reuse the same error surface. Keep Lance classification and HF URI gating intact.
+
+Consolidate coverage into metadata and reader tests: persistent marker, non-Hub passthrough, pickle round-trip, failed connect, bare 429, and rate-limited read.
+
+* fix(utils): let DataLoader re-raise Hub rate-limit errors
+
+DataLoader&amp;#39;s ExceptionWrapper reconstructs worker exceptions from the formatted message alone. Accept that single-argument form without rewriting the message so callers still receive HubRateLimitError, while keeping the structured two-argument construction and pickle behavior.
+
+Add a focused ExceptionWrapper.reraise regression covering the message, guidance, and pickle round-trip.
+
+* fix(datasets): name shared Hub rate-limit helpers for cross-module use&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/28f77e99b34ad1fd28c52a09a82aedcf83f4f430</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/28f77e99b34ad1fd28c52a09a82aedcf83f4f430" />
@@ -833,43 +875,6 @@ so the controller keeps its last valid target.
 * feat(scripts): register the Metal follower and leader
 
 * docs(metal): add the Metal guide
-
----------
-
-Co-authored-by: Ethan &amp;lt;dev@makermods.ai&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/81751d7ce7c1f08c1517f0260a7a20f194ec24b6</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/81751d7ce7c1f08c1517f0260a7a20f194ec24b6" />
-    <ns0:title>
-        fix(robots): reject non-finite MIT targets and fix reBot 102 leader s…
-    </ns0:title>
-    <ns0:updated>2026-12-15T11:09:27Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/43310667?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>IsaacSinn</ns0:name>
-      <ns0:uri>https://github.com/IsaacSinn</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;fix(robots): reject non-finite MIT targets and fix reBot 102 leader scaling (#5696)
-
-* fix(rebot_102_leader): support fractional joint_directions and centre the unwrap window
-
-joint_directions is a signed scale, but it was typed int, so a mapping such as -0.667 (a leader
-joint with more travel than the follower joint) could not be parsed.
-
-The unwrap window was centred on range*sign, which is the right raw angle only when |direction|
-is 1. With other scales its centre is off: for a -0.667 elbow onto [0, 180] the window ended at
-raw -270, so -271 unwrapped a full turn and the output jumped from 180 to 0. It is now centred
-on range/direction. A direction of 0 has no such centre and is rejected at construction; the
-default mappings give the same commands as before.
-
-* fix(robots): reject non-finite MIT joint targets
-
-clip_to_limits passed a NaN through and turned an infinite target into a joint
-limit, and MitController.set_target stored either. Both now raise ValueError,
-so the controller keeps its last valid target.
 
 ---------
 
