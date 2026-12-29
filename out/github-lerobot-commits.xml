@@ -4,7 +4,23 @@
   <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commits/main" />
   <ns0:link type="application/atom+xml" rel="self" href="https://github.com/huggingface/lerobot/commits/main.atom" />
   <ns0:title>Recent Commits to lerobot:main</ns0:title>
-  <ns0:updated>2026-12-28T19:45:18Z</ns0:updated>
+  <ns0:updated>2026-12-29T09:27:55Z</ns0:updated>
+  <ns0:entry>
+    <ns0:id>tag:github.com,2008:Grit::Commit/bba596a450a12705ae1641bd7e42354af137d54f</ns0:id>
+    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/bba596a450a12705ae1641bd7e42354af137d54f" />
+    <ns0:title>
+        chore(dependencies): update uv.lock (#5698)
+    </ns0:title>
+    <ns0:updated>2026-12-29T09:27:55Z</ns0:updated>
+    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/58737870?s=30&amp;v=4" />
+    <ns0:author>
+      <ns0:name>imstevenpmwork</ns0:name>
+      <ns0:uri>https://github.com/imstevenpmwork</ns0:uri>
+    </ns0:author>
+    <ns0:content type="html">
+      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(dependencies): update uv.lock (#5698)&lt;/pre&gt;
+    </ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:github.com,2008:Grit::Commit/d7645932e3f6d4f21787c1a3ae95d8bf98ac362e</ns0:id>
     <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/d7645932e3f6d4f21787c1a3ae95d8bf98ac362e" />
@@ -832,53 +848,6 @@ layout before merging, and fill in video info the first dataset lacks
 ---------
 
 Co-authored-by: Steven Palma &amp;lt;steven.palma@huggingface.co&amp;gt;&lt;/pre&gt;
-    </ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:github.com,2008:Grit::Commit/6ec496f347aa4a7b4da26542e29dfa200333f445</ns0:id>
-    <ns0:link type="text/html" rel="alternate" href="https://github.com/huggingface/lerobot/commit/6ec496f347aa4a7b4da26542e29dfa200333f445" />
-    <ns0:title>
-        feat(robots): add the MakerMods Metal Arm (#4369)
-    </ns0:title>
-    <ns0:updated>2026-12-15T13:18:51Z</ns0:updated>
-    <ns1:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/43310667?s=30&amp;v=4" />
-    <ns0:author>
-      <ns0:name>IsaacSinn</ns0:name>
-      <ns0:uri>https://github.com/IsaacSinn</ns0:uri>
-    </ns0:author>
-    <ns0:content type="html">
-      &lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(robots): add the MakerMods Metal Arm (#4369)
-
-* fix(rebot_102_leader): support fractional joint_directions and centre the unwrap window
-
-joint_directions is a signed scale, but it was typed int, so a mapping such as -0.667 (a leader
-joint with more travel than the follower joint) could not be parsed.
-
-The unwrap window was centred on range*sign, which is the right raw angle only when |direction|
-is 1. With other scales its centre is off: for a -0.667 elbow onto [0, 180] the window ended at
-raw -270, so -271 unwrapped a full turn and the output jumped from 180 to 0. It is now centred
-on range/direction. A direction of 0 has no such centre and is rejected at construction; the
-default mappings give the same commands as before.
-
-* fix(robots): reject non-finite MIT joint targets
-
-clip_to_limits passed a NaN through and turned an infinite target into a joint
-limit, and MitController.set_target stored either. Both now raise ValueError,
-so the controller keeps its last valid target.
-
-* feat(robots): add the Metal follower on the YAM MIT controller
-
-* feat(robots): add the bimanual Metal follower
-
-* feat(teleoperators): add the Metal leader and its bimanual pair
-
-* feat(scripts): register the Metal follower and leader
-
-* docs(metal): add the Metal guide
-
----------
-
-Co-authored-by: Ethan &amp;lt;dev@makermods.ai&amp;gt;&lt;/pre&gt;
     </ns0:content>
   </ns0:entry>
 </ns0:feed>
