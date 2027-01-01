@@ -5,7 +5,7 @@
 	<ns0:link href="https://lexfridman.com/feed/podcast/" rel="self" type="application/rss+xml" />
 	<link>https://lexfridman.com/</link>
 	<description>Conversations that explore technology, history, philosophy, physics, mathematics, biology, chemistry, engineering, AI, robotics, programming, music, film, art, sports, psychology, neuroscience, geopolitics, business, economics, religion, astronomy, and the human condition with people from all walks of life.</description>
-	<lastBuildDate>Mon, 21 Dec 2026 03:07:21 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 01:43:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<ns1:updatePeriod>hourly</ns1:updatePeriod>
 	<ns1:updateFrequency>1</ns1:updateFrequency>
@@ -33,6 +33,72 @@
 	<ns3:podping usesPodping="true" />
 	<ns3:guid>7eeae9d1-141e-5133-9e8f-6c1da695e40c</ns3:guid>
 	<ns4:subscribe feed="https://lexfridman.com/feed/podcast/" itunes="https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584" tunein="https://tunein.com/podcasts/Technology-Podcasts/Artificial-Intelligence-p1153019/" spotify="https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL" youtube="https://youtube.com/@lexfridman" />
+	<item>
+		<title>#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &amp; Privacy</title>
+		<link>https://lexfridman.com/bruce-schneier/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=bruce-schneier</link>
+		<pubDate>Thu, 31 Dec 2026 23:31:18 +0000</pubDate>
+		<guid isPermaLink="false">https://lexfridman.com/?p=7858</guid>
+		<comments>https://lexfridman.com/bruce-schneier/#respond</comments>
+		<ns5:commentRss>https://lexfridman.com/bruce-schneier/feed/</ns5:commentRss>
+		<ns6:comments>0</ns6:comments>
+		<category>Podcast</category>
+		<description>&lt;p&gt;Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&amp;#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.&lt;br /&gt;
+Thank you for listening ❤ Check out our sponsors: &lt;a href="https://lexfridman.com/sponsors/ep508-sc"&gt;https://lexfridman.com/sponsors/ep508-sc&lt;/a&gt;&lt;br /&gt;
+See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Transcript:&lt;/b&gt;&lt;br /&gt;
+&lt;a href="https://lexfridman.com/bruce-schneier-transcript"&gt;https://lexfridman.com/bruce-schneier-transcript&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;CONTACT LEX:&lt;/b&gt;&lt;br /&gt;
+&lt;b&gt;Feedback&lt;/b&gt; &amp;#8211; give feedback to Lex: &lt;a href="https://lexfridman.com/survey"&gt;https://lexfridman.com/survey&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;AMA&lt;/b&gt; &amp;#8211; submit questions, videos or call-in: &lt;a href="https://lexfridman.com/ama"&gt;https://lexfridman.com/ama&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Hiring&lt;/b&gt; &amp;#8211; join our team: &lt;a href="https://lexfridman.com/hiring"&gt;https://lexfridman.com/hiring&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Other&lt;/b&gt; &amp;#8211; other ways to get in touch: &lt;a href="https://lexfridman.com/contact"&gt;https://lexfridman.com/contact&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;EPISODE LINKS:&lt;/b&gt;&lt;br /&gt;
+Bruce&amp;#8217;s Website: &lt;a href="https://www.schneier.com"&gt;https://www.schneier.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;SPONSORS:&lt;/b&gt;&lt;br /&gt;
+To support this podcast, check out our sponsors &amp;#038; get discounts:&lt;br /&gt;
+&lt;b&gt;GiveDirectly:&lt;/b&gt; Direct donations to people living in extreme poverty.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/givedirectly-ep508-sc"&gt;https://givedirectly.org/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Crosby:&lt;/b&gt; AI law firm for commercial contracts.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/crosby-ep508-sc"&gt;https://crosby.ai/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Fin:&lt;/b&gt; AI agent for customer service.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/fin-ep508-sc"&gt;https://fin.ai/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;LMNT:&lt;/b&gt; Zero-sugar electrolyte drink mix.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/lmnt-ep508-sc"&gt;https://drinklmnt.com/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Blitzy:&lt;/b&gt; AI agent for large enterprise codebases.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/blitzy-ep508-sc"&gt;https://blitzy.com/lex&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;Perplexity:&lt;/b&gt; AI-powered answer engine.&lt;br /&gt;
+Go to &lt;a href="https://lexfridman.com/s/perplexity-ep508-sc"&gt;https://perplexity.ai/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;OUTLINE:&lt;/b&gt;&lt;br /&gt;
+(00:00) &amp;#8211; Introduction&lt;br /&gt;
+(00:45) &amp;#8211; Sponsors, Comments, and Reflections&lt;br /&gt;
+(08:46) &amp;#8211; AI and cybersecurity&lt;br /&gt;
+(17:43) &amp;#8211; NSA and credential stealing&lt;br /&gt;
+(24:06) &amp;#8211; Can AI break cryptography?&lt;br /&gt;
+(52:24) &amp;#8211; Encryption predictions for 2027&lt;br /&gt;
+(1:01:43) &amp;#8211; NSA power and secret hacking tools&lt;br /&gt;
+(1:11:26) &amp;#8211; Edward Snowden&lt;br /&gt;
+(1:16:03) &amp;#8211; Mass surveillance and privacy&lt;br /&gt;
+(1:29:00) &amp;#8211; Recent widespread system outages&lt;br /&gt;
+(1:38:26) &amp;#8211; AI existential risk&lt;br /&gt;
+(1:45:12) &amp;#8211; Security theater&lt;br /&gt;
+(1:52:52) &amp;#8211; Passwords&lt;br /&gt;
+(2:03:38) &amp;#8211; Bitcoin and cryptocurrency&lt;br /&gt;
+(2:06:54) &amp;#8211; Hacking social systems&lt;br /&gt;
+(2:16:07) &amp;#8211; Hacking political systems&lt;br /&gt;
+(2:25:04) &amp;#8211; Backdoors in hardware and software&lt;br /&gt;
+(2:40:21) &amp;#8211; What makes humans special&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;PODCAST LINKS:&lt;/b&gt;&lt;br /&gt;
+&amp;#8211; Podcast Website: &lt;a href="https://lexfridman.com/podcast"&gt;https://lexfridman.com/podcast&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Apple Podcasts: &lt;a href="https://apple.co/2lwqZIr"&gt;https://apple.co/2lwqZIr&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Spotify: &lt;a href="https://open.spotify.com/episode/5yn4U22zffL8WAqm7lul8P"&gt;https://open.spotify.com/episode/5yn4U22zffL8WAqm7lul8P&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; RSS: &lt;a href="https://lexfridman.com/feed/podcast/"&gt;https://lexfridman.com/feed/podcast/&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Podcast Playlist: &lt;a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4"&gt;https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4&lt;/a&gt;&lt;br /&gt;
+&amp;#8211; Clips Channel: &lt;a href="https://www.youtube.com/lexclips"&gt;https://www.youtube.com/lexclips&lt;/a&gt;&lt;/p&gt;</description>
+		<enclosure url="https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3" length="121047457" type="audio/mpeg" />
+		<ns2:episodeType>full</ns2:episodeType>
+		<ns2:duration>2:47:45</ns2:duration>
+		<ns4:pid>156808068</ns4:pid>
+	</item>
 	<item>
 		<title>#507 – Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming</title>
 		<link>https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=boris-cherny-katelyn-lesse</link>
@@ -2033,71 +2099,6 @@ Go to &lt;a href="https://lexfridman.com/s/shopify-ep479-sc"&gt;https://shopify.
 		<ns2:episodeType>full</ns2:episodeType>
 		<ns2:duration>1:59:30</ns2:duration>
 		<ns4:pid>148131647</ns4:pid>
-	</item>
-	<item>
-		<title>#478 – Scott Horton: The Case Against War and the Military Industrial Complex</title>
-		<link>https://lexfridman.com/scott-horton/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=scott-horton</link>
-		<pubDate>Sun, 24 Aug 2025 01:25:12 +0000</pubDate>
-		<guid isPermaLink="false">https://lexfridman.com/?p=6299</guid>
-		<comments>https://lexfridman.com/scott-horton/#respond</comments>
-		<ns5:commentRss>https://lexfridman.com/scott-horton/feed/</ns5:commentRss>
-		<ns6:comments>0</ns6:comments>
-		<category>Podcast</category>
-		<description>&lt;p&gt;Scott Horton is the director of the Libertarian Institute, editorial director of Antiwar.com, host of The Scott Horton Show, co-host of Provoked, and for the past three decades a staunch critic of U.S. military interventionism.&lt;br /&gt;
-Thank you for listening ❤ Check out our sponsors: &lt;a href="https://lexfridman.com/sponsors/ep478-sc"&gt;https://lexfridman.com/sponsors/ep478-sc&lt;/a&gt;&lt;br /&gt;
-See below for timestamps, and to give feedback, submit questions, contact Lex, etc.&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;CONTACT LEX:&lt;/b&gt;&lt;br /&gt;
-&lt;b&gt;Feedback&lt;/b&gt; &amp;#8211; give feedback to Lex: &lt;a href="https://lexfridman.com/survey"&gt;https://lexfridman.com/survey&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;AMA&lt;/b&gt; &amp;#8211; submit questions, videos or call-in: &lt;a href="https://lexfridman.com/ama"&gt;https://lexfridman.com/ama&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Hiring&lt;/b&gt; &amp;#8211; join our team: &lt;a href="https://lexfridman.com/hiring"&gt;https://lexfridman.com/hiring&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;Other&lt;/b&gt; &amp;#8211; other ways to get in touch: &lt;a href="https://lexfridman.com/contact"&gt;https://lexfridman.com/contact&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;EPISODE LINKS:&lt;/b&gt;&lt;br /&gt;
-Supplemental Notes &amp;#38; Corrections: &lt;a href="https://lexfridman.com/scott-horton-links-and-notes/"&gt;https://lexfridman.com/scott-horton-links-and-notes/&lt;/a&gt;&lt;br /&gt;
-Scott&amp;#8217;s X: &lt;a href="https://x.com/scotthortonshow"&gt;https://x.com/scotthortonshow&lt;/a&gt;&lt;br /&gt;
-Scott Horton Show: &lt;a href="https://youtube.com/@scotthortonshow"&gt;https://youtube.com/@scotthortonshow&lt;/a&gt;&lt;br /&gt;
-Provoked Show: &lt;a href="https://youtube.com/@Provoked_Show"&gt;https://youtube.com/@Provoked_Show&lt;/a&gt;&lt;br /&gt;
-Scott&amp;#8217;s Substack: &lt;a href="https://scotthortonshow.com/"&gt;https://scotthortonshow.com/&lt;/a&gt;&lt;br /&gt;
-Scott&amp;#8217;s Website: &lt;a href="https://scotthorton.org/"&gt;https://scotthorton.org/&lt;/a&gt;&lt;br /&gt;
-Scott&amp;#8217;s Books: &lt;a href="https://amzn.to/3T9Qg7y"&gt;https://amzn.to/3T9Qg7y&lt;/a&gt;&lt;br /&gt;
-Libertarian Institute: &lt;a href="https://libertarianinstitute.org/"&gt;https://libertarianinstitute.org/&lt;/a&gt;&lt;br /&gt;
-Antiwar.com: &lt;a href="https://antiwar.com/"&gt;https://antiwar.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;SPONSORS:&lt;/b&gt;&lt;br /&gt;
-To support this podcast, check out our sponsors &amp;#38; get discounts:&lt;br /&gt;
-&lt;b&gt;Allio Capital&lt;/b&gt;&lt;br /&gt;
-&lt;b&gt;Hampton:&lt;/b&gt; Community for high-growth founders and CEOs.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/hampton-ep478-sc"&gt;https://joinhampton.com/lex&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;BetterHelp:&lt;/b&gt; Online therapy and counseling.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/betterhelp-ep478-sc"&gt;https://betterhelp.com/lex&lt;/a&gt;&lt;br /&gt;
-&lt;b&gt;AG1:&lt;/b&gt; All-in-one daily nutrition drink.&lt;br /&gt;
-Go to &lt;a href="https://lexfridman.com/s/ag1-ep478-sc"&gt;https://drinkag1.com/lex&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;OUTLINE:&lt;/b&gt;&lt;br /&gt;
-(00:00) &amp;#8211; Introduction&lt;br /&gt;
-(00:35) &amp;#8211; Sponsors, Comments, and Reflections&lt;br /&gt;
-(09:14) &amp;#8211; From the Cold War to the War on Terror&lt;br /&gt;
-(1:02:13) &amp;#8211; Iraq War 1&lt;br /&gt;
-(1:30:17) &amp;#8211; Bin Laden&lt;br /&gt;
-(2:29:39) &amp;#8211; Afghanistan War&lt;br /&gt;
-(2:44:35) &amp;#8211; Iraq War 2&lt;br /&gt;
-(3:10:59) &amp;#8211; Military Industrial Complex&lt;br /&gt;
-(3:50:25) &amp;#8211; Scott&amp;#8217;s life story&lt;br /&gt;
-(4:20:15) &amp;#8211; Iraq War 2 (continued)&lt;br /&gt;
-(5:11:43) &amp;#8211; Syria&lt;br /&gt;
-(6:05:01) &amp;#8211; Iraq War 3&lt;br /&gt;
-(6:17:28) &amp;#8211; Somalia&lt;br /&gt;
-(6:22:56) &amp;#8211; Iran&lt;br /&gt;
-(7:12:41) &amp;#8211; Israel-Palestine&lt;br /&gt;
-(9:02:19) &amp;#8211; Cold War 2.0&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;PODCAST LINKS:&lt;/b&gt;&lt;br /&gt;
-&amp;#8211; Podcast Website: &lt;a href="https://lexfridman.com/podcast"&gt;https://lexfridman.com/podcast&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Apple Podcasts: &lt;a href="https://apple.co/2lwqZIr"&gt;https://apple.co/2lwqZIr&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Spotify: &lt;a href="https://open.spotify.com/episode/25UlC03uNpMImRen9GUtyc"&gt;https://open.spotify.com/episode/25UlC03uNpMImRen9GUtyc&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; RSS: &lt;a href="https://lexfridman.com/feed/podcast/"&gt;https://lexfridman.com/feed/podcast/&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Podcast Playlist: &lt;a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4"&gt;https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4&lt;/a&gt;&lt;br /&gt;
-&amp;#8211; Clips Channel: &lt;a href="https://www.youtube.com/lexclips"&gt;https://www.youtube.com/lexclips&lt;/a&gt;&lt;/p&gt;</description>
-		<enclosure url="https://media.blubrry.com/takeituneasy/content.blubrry.com/takeituneasy/lex_ai_scott_horton.mp3" length="457359694" type="audio/mpeg" />
-		<ns2:episodeType>full</ns2:episodeType>
-		<ns2:duration>10:35:13</ns2:duration>
-		<ns4:pid>147986052</ns4:pid>
 	</item>
 	</channel>
 </rss>
